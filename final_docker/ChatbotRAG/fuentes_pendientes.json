@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sarro_uc_pendiente",
+    "url": "https://piv.odontologia.uc.cl/vinculos-con-la-sociedad/consejo-bucal/consejo-de-salud-bucal-mayo-2018/",
+    "categoria_modelo": "Calculus",
+    "fecha_consulta": "2026-12-02",
+    "estado": "no_indexada_redireccion",
+    "url_destino_observada": "https://odontologia.uc.cl/extension-y-vinculacion/",
+    "motivo": "La consulta redirigió a Extensión y Vinculación; no se recuperó la entrevista sobre cálculo dental."
+  },
+  {
+    "id": "limpieza_frecuencia_sepa_pendiente",
+    "url": "https://www.cuidatusencias.es/prevencion/cada-cuanto-es-aconsejable-hacerse-una-limpieza-dental/",
+    "categoria_modelo": "Calculus",
+    "fecha_consulta": "2026-12-02",
+    "estado": "no_indexada_acceso_no_verificado",
+    "motivo": "La herramienta de consulta no recuperó el contenido; no se infiere un código HTTP concreto."
+  },
+  {
+    "id": "sarro_rapido_sepa_pendiente",
+    "url": "https://www.cuidatusencias.es/prevencion/herramientas-de-higiene-oral/por-que-se-me-forma-tan-pronto-sarro-despues-de-hacerme-una-limpieza/",
+    "categoria_modelo": "Calculus",
+    "fecha_consulta": "2026-12-02",
+    "estado": "no_indexada_acceso_no_verificado",
+    "motivo": "No se recuperó el cuerpo para verificarlo; no se incorporaron fragmentos de buscadores como contenido clínico."
+  },
+  {
+    "id": "hipodoncia_orphanet_pendiente",
+    "url": "https://www.orpha.net/es/disease/detail/2227",
+    "categoria_modelo": "Hypodontia",
+    "fecha_consulta": "2026-12-02",
+    "estado": "no_indexada_acceso_no_verificado",
+    "motivo": "No se pudo verificar directamente la página ni la explicación de ausencia de ficha."
+  }
+]

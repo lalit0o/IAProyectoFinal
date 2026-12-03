@@ -1,0 +1,45 @@
+{
+  "salud": {
+    "estado": "listo",
+    "clasificador_disponible": true,
+    "error_modelo": null,
+    "categorias": [
+      "Calculus",
+      "Caries",
+      "Gingivitis",
+      "Hypodontia",
+      "Tooth Discoloration",
+      "Mouth Ulcer"
+    ],
+    "configuracion_modelo": {
+      "architecture": "ConvNeXt-Small",
+      "input_size": 224,
+      "normalize_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "normalize_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "clases": {
+        "0": "Calculus",
+        "1": "Caries",
+        "2": "Gingivitis",
+        "3": "Hypodontia",
+        "4": "Tooth Discoloration",
+        "5": "Mouth Ulcer"
+      },
+      "origen_clases": "class_names"
+    }
+  },
+  "prediccion_http": 200,
+  "pesos_reales_cargados": true,
+  "clases_y_probabilidades_validas": true,
+  "archivos_originales_intactos": 350,
+  "sha256_checkpoint": "f2dd6fb2abc287d56fbaecf52b52a7c91d672a4c1556a409c742a04e64ff080d",
+  "segundos_prediccion_sintetica": 0.091,
+  "limite": "Imagen sintetica; comprueba funcionamiento, no precision clinica."
+}

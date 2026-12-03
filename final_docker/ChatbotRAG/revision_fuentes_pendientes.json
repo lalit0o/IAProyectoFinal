@@ -1,0 +1,204 @@
+{
+  "fecha_revision": "2026-12-02",
+  "alcance": "Revision de condiciones y pendientes; no se declara completa la coleccion ni se sustituyen textos por sintesis.",
+  "fuentes": [
+    {
+      "id": "aftas_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/000998.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "agenesia_cun_es",
+      "url": "https://www.cun.es/diccionario-medico/terminos/agenesia",
+      "estado_revision": "requiere_autorizacion_para_reutilizacion",
+      "politica_consultada": "https://www.cun.es/aviso-legal-web",
+      "nota": "El aviso reserva la reutilizacion y la inclusion en otras webs.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "clorhexidina_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a625015-es.html",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "cuidado_adultos_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/001957.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "decoloracion_infantil_mayo_es",
+      "url": "https://www.mayoclinic.org/es/healthy-lifestyle/infant-and-toddler-health/expert-answers/baby-teeth/faq-20057765",
+      "estado_revision": "requiere_autorizacion_para_reutilizacion",
+      "politica_consultada": "https://www.mayoclinic.org/about-this-site/terms-conditions-use-policy",
+      "nota": "La copia personal no equivale a autorizacion para distribuir el corpus.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "decoloracion_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/003065.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "estomatitis_herpetica_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/001383.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "gingivitis_cun_es",
+      "url": "https://www.cun.es/diccionario-medico/terminos/gingivitis",
+      "estado_revision": "requiere_autorizacion_para_reutilizacion",
+      "politica_consultada": "https://www.cun.es/aviso-legal-web",
+      "nota": "El aviso reserva la reutilizacion y la inclusion en otras webs.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "gingivitis_diagnostico_mayo_es",
+      "url": "https://www.mayoclinic.org/es/diseases-conditions/gingivitis/diagnosis-treatment/drc-20354459",
+      "estado_revision": "requiere_autorizacion_para_reutilizacion",
+      "politica_consultada": "https://www.mayoclinic.org/about-this-site/terms-conditions-use-policy",
+      "nota": "La copia personal no equivale a autorizacion para distribuir el corpus.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "gingivitis_imss_2017_es",
+      "url": "https://www.imss.gob.mx/prensa/archivo/201710/335",
+      "estado_revision": "pendiente_acceso_y_revision_historica",
+      "politica_consultada": "https://www.imss.gob.mx/aviso-legal",
+      "nota": "El aviso permite reproducir informacion; la descarga devolvio HTTP 403. Comunicado de 2017 con formulaciones que deben cotejarse con la distincion entre gingivitis y periodontitis.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "gingivitis_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/001056.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "gingivitis_sepa_es",
+      "url": "https://www.cuidatusencias.es/salud-bucal/tratamientos-para-la-gingivitis/",
+      "estado_revision": "permiso_no_verificado",
+      "politica_consultada": "https://www.cuidatusencias.es/aviso-legal/",
+      "nota": "El aviso reserva los derechos; no se verifico una licencia para incorporar el texto integro.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "gingivitis_sintomas_mayo_es",
+      "url": "https://www.mayoclinic.org/es/diseases-conditions/gingivitis/symptoms-causes/syc-20354453",
+      "estado_revision": "requiere_autorizacion_para_reutilizacion",
+      "politica_consultada": "https://www.mayoclinic.org/about-this-site/terms-conditions-use-policy",
+      "nota": "La copia personal no equivale a autorizacion para distribuir el corpus.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "hipodoncia_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/003061.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "limpiezas_sepa_es",
+      "url": "https://www.cuidatusencias.es/prevencion/que-tipos-de-limpiezas-dentales-existen-y-cual-necesitas-tu/",
+      "estado_revision": "permiso_no_verificado",
+      "politica_consultada": "https://www.cuidatusencias.es/aviso-legal/",
+      "nota": "El aviso reserva los derechos; no se verifico una licencia para incorporar el texto integro.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "oligodoncia_orphanet_es",
+      "url": "https://www.orpha.net/es/disease/detail/99798?mode=name&name=Agenesia+dental+selectiva",
+      "estado_revision": "pendiente_acceso_y_licencia",
+      "politica_consultada": null,
+      "nota": "No se pudo verificar acceso directo ni condiciones aplicables a la ficha.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "oligodoncia_scielo_2008_es",
+      "url": "https://ve.scielo.org/scielo.php?script=sci_arttext&pid=S0001-63652008000300019",
+      "estado_revision": "pendiente_licencia",
+      "politica_consultada": null,
+      "nota": "No atribuir una licencia al articulo por pertenecer a SciELO; verificarla en esta publicacion concreta.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "periodontitis_msd_es",
+      "url": "https://www.msdmanuals.com/es/hogar/breve-información-trastornos-bucales-y-dentales/enfermedades-periodontales/periodontitis",
+      "estado_revision": "requiere_permiso_reutilizacion",
+      "politica_consultada": "https://www.msdmanuals.com/es/hogar/content/permissions",
+      "nota": "Existe un procedimiento oficial para solicitar permiso.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "sarro_medlineplus_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/002044.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "trastornos_dentales_msd_es",
+      "url": "https://www.msdmanuals.com/es/hogar/trastornos-bucales-y-dentales/trastornos-dentales/introducción-a-los-trastornos-dentales",
+      "estado_revision": "requiere_permiso_reutilizacion",
+      "politica_consultada": "https://www.msdmanuals.com/es/hogar/content/permissions",
+      "nota": "Existe un procedimiento oficial para solicitar permiso.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "ulceras_medlineplus_001448_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/001448.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    },
+    {
+      "id": "ulceras_medlineplus_003059_es",
+      "url": "https://medlineplus.gov/spanish/ency/article/003059.htm",
+      "estado_revision": "requiere_autorizacion_para_copia_integra",
+      "politica_consultada": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+      "nota": "Enciclopedia A.D.A.M. o monografia de medicamentos; no es la introduccion de un tema de salud.",
+      "texto_original_incorporado": false,
+      "autorizacion_aportada_por_usuario": false
+    }
+  ]
+}

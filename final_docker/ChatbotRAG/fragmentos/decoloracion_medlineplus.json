@@ -1,0 +1,34 @@
+[
+  {
+    "id": "decoloracion_medlineplus_es_01_01",
+    "fuente_id": "decoloracion_medlineplus_es",
+    "titulo": "Dientes de colores anormales",
+    "seccion": "Consideraciones y causas",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003065.htm",
+    "categoria_modelo": "Tooth Discoloration",
+    "categorias_modelo": [
+      "Tooth Discoloration"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "La decoloración puede afectar uno o varios dientes, formar manchas o líneas y ser temporal o permanente. Entre los factores descritos están alimentos y bebidas pigmentantes, tabaco, higiene insuficiente, medicamentos, alteraciones hereditarias del esmalte, exposición excesiva a fluoruro y daño al nervio dental. Una mancha no permite elegir una causa específica sin evaluación."
+  },
+  {
+    "id": "decoloracion_medlineplus_es_02_01",
+    "fuente_id": "decoloracion_medlineplus_es",
+    "titulo": "Dientes de colores anormales",
+    "seccion": "Cuidados y evaluación",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003065.htm",
+    "categoria_modelo": "Tooth Discoloration",
+    "categorias_modelo": [
+      "Tooth Discoloration"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "La higiene puede ayudar cuando la tinción se relaciona con alimentos o limpieza insuficiente. Debe consultarse si el cambio carece de causa aparente o persiste pese a limpiar bien los dientes. El profesional revisa antecedentes, evolución, dieta y medicamentos y decide qué exploraciones o tratamiento corresponden. No toda decoloración se resuelve con blanqueamiento."
+  }
+]

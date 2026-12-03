@@ -1,4 +1,33 @@
-# React + TypeScript + Vite
+# Frontend dental
+
+Desde `Front/`, instalar respetando el archivo de versiones y arrancar:
+
+```powershell
+npx --yes pnpm@10 install --frozen-lockfile
+npm run dev
+```
+
+La API se ejecuta por separado; ver `Backend/README.md`. Por defecto se usa
+`http://localhost:8000`; se puede configurar `VITE_API_URL` antes de arrancar Vite.
+Si faltan los pesos del clasificador, la página muestra el error de la API y deja
+de esperar. Después del análisis, «Entender el resultado» abre el chat educativo
+con la categoría del modelo. El botón permanece junto a la imagen para reabrirlo.
+La API debe tener preparadas las dependencias del RAG, E5 y Ollama con Qwen;
+consulta las instrucciones de `Backend/README.md`.
+
+El chat muestra respuestas verificadas y sus fuentes, o reconoce que no dispone
+de información suficiente. El historial solo se conserva en la pantalla mientras
+se mantiene el mismo resultado; cada pregunta se procesa de forma independiente.
+Al cambiar, eliminar o volver a analizar la imagen se reinicia el chat.
+
+Comprobaciones:
+
+```powershell
+npm run build
+npm run lint
+```
+
+## Notas de la plantilla React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "hipodoncia_medlineplus_es_01_01",
+    "fuente_id": "hipodoncia_medlineplus_es",
+    "titulo": "Retraso o ausencia en la formación de los dientes",
+    "seccion": "Consideraciones",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003061.htm",
+    "categoria_modelo": "Hypodontia",
+    "categorias_modelo": [
+      "Hypodontia"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "alcance": "Guía amplia de erupción y desarrollo; retraso eruptivo no equivale a agenesia.",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "La edad de aparición de los dientes varía. Un retraso en salir y la ausencia de un diente que nunca se desarrolló son situaciones distintas; una fotografía no permite establecer por sí sola cuál ocurre."
+  },
+  {
+    "id": "hipodoncia_medlineplus_es_02_01",
+    "fuente_id": "hipodoncia_medlineplus_es",
+    "titulo": "Retraso o ausencia en la formación de los dientes",
+    "seccion": "Evaluación profesional",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003061.htm",
+    "categoria_modelo": "Hypodontia",
+    "categorias_modelo": [
+      "Hypodontia"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "alcance": "Guía amplia de erupción y desarrollo; retraso eruptivo no equivale a agenesia.",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "El profesional examina boca y encías, pregunta por la erupción y los antecedentes familiares y puede pedir radiografías. La ficha recomienda consultar si un bebé no ha desarrollado ningún diente a los nueve meses. También describe diversas afecciones asociadas al desarrollo dental; enumerarlas no implica que un niño concreto las presente."
+  },
+  {
+    "id": "hipodoncia_medlineplus_es_03_01",
+    "fuente_id": "hipodoncia_medlineplus_es",
+    "titulo": "Retraso o ausencia en la formación de los dientes",
+    "seccion": "Manejo",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003061.htm",
+    "categoria_modelo": "Hypodontia",
+    "categorias_modelo": [
+      "Hypodontia"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "alcance": "Guía amplia de erupción y desarrollo; retraso eruptivo no equivale a agenesia.",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "Cuando faltan dientes que no se desarrollaron, pueden valorarse opciones odontológicas u ortodóncicas. La elección requiere evaluación individual."
+  }
+]

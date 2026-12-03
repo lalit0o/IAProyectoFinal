@@ -1,0 +1,36 @@
+[
+  {
+    "id": "gingivitis_sepa_es_01_01",
+    "fuente_id": "gingivitis_sepa_es",
+    "titulo": "Tratamientos para la gingivitis",
+    "seccion": "Atención profesional y hábitos",
+    "institucion": "SEPA: Cuida tus encías",
+    "url": "https://www.cuidatusencias.es/salud-bucal/tratamientos-para-la-gingivitis/",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "fecha_publicacion": "2024-10-23",
+    "ultima_revision_fuente": null,
+    "texto": "La gingivitis puede revertirse con el tratamiento adecuado. La profilaxis profesional retira placa y sarro cerca de las encías y entre los dientes. Después debe mantenerse una higiene cotidiana cuidadosa, con pasta fluorada e hilo dental."
+  },
+  {
+    "id": "gingivitis_sepa_es_02_01",
+    "fuente_id": "gingivitis_sepa_es",
+    "titulo": "Tratamientos para la gingivitis",
+    "seccion": "Complementos del tratamiento",
+    "institucion": "SEPA: Cuida tus encías",
+    "url": "https://www.cuidatusencias.es/salud-bucal/tratamientos-para-la-gingivitis/",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "fecha_publicacion": "2024-10-23",
+    "ultima_revision_fuente": null,
+    "texto": "Los enjuagues antisépticos se presentan como posibles complementos, no como sustitutos de la limpieza y del control profesional. También se abordan factores como tabaco y alimentación. El artículo no permite elegir un producto, dosis o duración personalizada para el usuario del chat."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gingivitis_cun_es_01_01",
+    "fuente_id": "gingivitis_cun_es",
+    "titulo": "Gingivitis",
+    "seccion": "Diferencia frente a periodontitis",
+    "institucion": "Clínica Universidad de Navarra",
+    "url": "https://www.cun.es/diccionario-medico/terminos/gingivitis",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "La gingivitis afecta a la encía y puede revertirse al retirar su causa. No implica por sí misma destrucción del hueso alveolar ni del ligamento periodontal. Esa afectación de estructuras profundas distingue la periodontitis. No toda gingivitis progresa a periodontitis."
+  },
+  {
+    "id": "gingivitis_cun_es_02_01",
+    "fuente_id": "gingivitis_cun_es",
+    "titulo": "Gingivitis",
+    "seccion": "Factores y sangrado",
+    "institucion": "Clínica Universidad de Navarra",
+    "url": "https://www.cun.es/diccionario-medico/terminos/gingivitis",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "La placa acumulada favorece la inflamación. También influyen cambios hormonales, enfermedades sistémicas y determinados medicamentos. El tabaco puede ocultar el sangrado por su efecto sobre los vasos sanguíneos. Por ello, la ausencia de sangrado no permite descartar por sí sola un problema gingival."
+  }
+]

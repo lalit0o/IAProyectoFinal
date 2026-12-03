@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ulceras_medlineplus_003059_es_01_01",
+    "fuente_id": "ulceras_medlineplus_003059_es",
+    "titulo": "Úlceras bucales: causas, cuidados y consulta",
+    "seccion": "Causas y diferencias",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003059.htm",
+    "categoria_modelo": "Mouth Ulcer",
+    "categorias_modelo": [
+      "Mouth Ulcer"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2025-07-28",
+    "grupo_contraste": "persistencia_ulceras",
+    "texto": "Una llaga puede relacionarse con mordeduras, quemaduras, dientes afilados o aparatos mal ajustados. También existen causas infecciosas, sistémicas y medicamentosas. Las aftas no son contagiosas; el herpes labial sí puede transmitirse. La categoría visual de úlcera no identifica automáticamente ninguna de esas causas."
+  },
+  {
+    "id": "ulceras_medlineplus_003059_es_02_01",
+    "fuente_id": "ulceras_medlineplus_003059_es",
+    "titulo": "Úlceras bucales: causas, cuidados y consulta",
+    "seccion": "Cuándo contactar a un profesional",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/003059.htm",
+    "categoria_modelo": "Mouth Ulcer",
+    "categorias_modelo": [
+      "Mouth Ulcer"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2025-07-28",
+    "grupo_contraste": "persistencia_ulceras",
+    "texto": "Esta ficha aconseja consultar si una úlcera persiste más de dos semanas, aparece tras iniciar un medicamento o se acompaña de fiebre, erupción, babeo o dificultad para tragar. También destaca inmunosupresión y placas blancas extensas. El profesional examina boca y lengua y pregunta por la historia clínica. Dos semanas es el criterio de esta página; no debe reemplazarse por el plazo de otra ficha sin aclarar la diferencia."
+  }
+]

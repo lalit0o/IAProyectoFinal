@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cuidado_adultos_medlineplus_es_01_01",
+    "fuente_id": "cuidado_adultos_medlineplus_es",
+    "titulo": "Cuidado dental en adultos",
+    "seccion": "Limpieza profesional",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/001957.htm",
+    "categoria_modelo": "Calculus",
+    "categorias_modelo": [
+      "Calculus",
+      "Gingivitis",
+      "Caries"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "La placa y el sarro favorecen problemas dentales y gingivales. La limpieza realizada por un dentista o higienista incluye raspado y pulimento para retirar depósitos, también en zonas difíciles de alcanzar en casa. Los exámenes periódicos pueden incluir radiografías."
+  },
+  {
+    "id": "cuidado_adultos_medlineplus_es_02_01",
+    "fuente_id": "cuidado_adultos_medlineplus_es",
+    "titulo": "Cuidado dental en adultos",
+    "seccion": "Cuidados cotidianos",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/001957.htm",
+    "categoria_modelo": "Calculus",
+    "categorias_modelo": [
+      "Calculus",
+      "Gingivitis",
+      "Caries"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "Cepillarse, usar hilo dental, mantener limpios los aparatos dentales y evitar tabaco forman parte del cuidado diario. El profesional puede indicar qué cepillo, pasta o herramienta interdental conviene utilizar. El uso demasiado vigoroso del hilo puede lesionar la encía. La frecuencia de controles puede ser mayor cuando existen problemas gingivales."
+  }
+]

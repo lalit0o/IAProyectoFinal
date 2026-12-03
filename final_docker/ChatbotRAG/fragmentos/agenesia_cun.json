@@ -1,0 +1,19 @@
+[
+  {
+    "id": "agenesia_cun_es_01_01",
+    "fuente_id": "agenesia_cun_es",
+    "titulo": "Agenesia",
+    "seccion": "Definición general",
+    "institucion": "Clínica Universidad de Navarra",
+    "url": "https://www.cun.es/diccionario-medico/terminos/agenesia",
+    "categoria_modelo": "Hypodontia",
+    "categorias_modelo": [
+      "Hypodontia"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "tecnico",
+    "alcance": "Definición general; no es una guía específica de hipodoncia.",
+    "ultima_revision_fuente": null,
+    "texto": "Agenesia significa que una estructura no llegó a formarse durante el desarrollo. Es distinto de perder una estructura que antes existía. En aplasia comenzó a formarse un esbozo que no progresó; en hipoplasia la estructura sí se formó, pero con desarrollo insuficiente.\n\nEsta entrada define un concepto general aplicable a distintos órganos. No permite interpretar como agenesia cualquier espacio entre dientes, extracción previa o retraso en la erupción; la ausencia de formación dental requiere valoración odontológica."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gingivitis_diagnostico_mayo_es_01_01",
+    "fuente_id": "gingivitis_diagnostico_mayo_es",
+    "titulo": "Gingivitis: diagnóstico y tratamiento",
+    "seccion": "Diagnóstico",
+    "institucion": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/es/diseases-conditions/gingivitis/diagnosis-treatment/drc-20354459",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "La evaluación incluye antecedentes médicos y dentales, observación de placa e inflamación y medición de los espacios entre encía y diente. Pueden utilizarse radiografías donde se sospeche pérdida ósea. Si se necesita atención especializada, el dentista puede derivar a un periodoncista."
+  },
+  {
+    "id": "gingivitis_diagnostico_mayo_es_02_01",
+    "fuente_id": "gingivitis_diagnostico_mayo_es",
+    "titulo": "Gingivitis: diagnóstico y tratamiento",
+    "seccion": "Tratamiento y consulta",
+    "institucion": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/es/diseases-conditions/gingivitis/diagnosis-treatment/drc-20354459",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "La atención profesional y la higiene diaria buscan revertir la inflamación y evitar problemas mayores. Se revisan factores que favorecen la enfermedad y se planifican controles. Es útil preguntar qué hallazgos se observaron, si existe daño del soporte dental y qué cuidados o seguimiento se recomiendan para ese caso."
+  }
+]

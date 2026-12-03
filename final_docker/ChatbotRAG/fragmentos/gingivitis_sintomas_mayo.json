@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gingivitis_sintomas_mayo_es_01_01",
+    "fuente_id": "gingivitis_sintomas_mayo_es",
+    "titulo": "Gingivitis: síntomas y causas",
+    "seccion": "Descripción general",
+    "institucion": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/es/diseases-conditions/gingivitis/symptoms-causes/syc-20354453",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "La gingivitis es una enfermedad gingival leve que puede producir irritación, enrojecimiento, hinchazón y sangrado alrededor de los dientes. La gingivitis por sí misma no causa pérdida de hueso. Sin tratamiento puede progresar a periodontitis, una afección más grave."
+  },
+  {
+    "id": "gingivitis_sintomas_mayo_es_02_01",
+    "fuente_id": "gingivitis_sintomas_mayo_es",
+    "titulo": "Gingivitis: síntomas y causas",
+    "seccion": "Síntomas y prevención",
+    "institucion": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/es/diseases-conditions/gingivitis/symptoms-causes/syc-20354453",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": null,
+    "texto": "Las encías pueden sangrar fácilmente al cepillarse y verse inflamadas. El cuidado diario, el hilo dental y las revisiones profesionales ayudan a prevenir o revertir la gingivitis. Una categoría obtenida de una fotografía no sustituye la valoración de las encías ni determina cuánto soporte dental se conserva."
+  }
+]

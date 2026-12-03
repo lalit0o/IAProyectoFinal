@@ -3,15 +3,23 @@ from fastapi.middleware.cors import CORSMiddleware
 
 import torch
 import torch.nn as nn
-from torchvision import transforms
 from torchvision.models import convnext_small
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 import io
+import logging
+import os
 from pathlib import Path
+from Backend.configuracion_modelo import configuracion_checkpoint, crear_transformacion
+from Backend.chat import router as chat_router
 
-BASE_DIR = Path(__file__).parent
+logger = logging.getLogger(__name__)
+
+BASE_DIR = Path(__file__).resolve().parent
+RUTA_MODELO = Path(os.environ.get("DENTAL_MODEL_PATH", str(BASE_DIR / "oral_disease_model.pth"))).expanduser().resolve()
+error_modelo = None
 
 app = FastAPI()
+app.include_router(chat_router)
 
 # ==========================
 # CORS
@@ -19,6 +27,7 @@ app = FastAPI()
 
 origins = [
     "http://localhost:5173",
+    "http://127.0.0.1:5173",
 ]
 
 app.add_middleware(
@@ -39,21 +48,15 @@ CLASES = {
     2: "Gingivitis",
     3: "Hypodontia",
     4: "Tooth Discoloration",
-    5: "Ulcers"
+    5: "Mouth Ulcer"
 }
 
 # ==========================
 # Transformaciones
 # ==========================
 
-transformacion = transforms.Compose([
-    transforms.Resize((224, 224)),
-    transforms.ToTensor(),
-    transforms.Normalize(
-        mean=[0.485, 0.456, 0.406],
-        std=[0.229, 0.224, 0.225]
-    ),
-])
+configuracion = configuracion_checkpoint({})
+transformacion = crear_transformacion(configuracion)
 
 # ==========================
 # Arquitectura del modelo
@@ -62,7 +65,7 @@ transformacion = transforms.Compose([
 class OralDiseaseModel(nn.Module):
     def __init__(self, num_classes=6):
         super().__init__()
-        self.model = convnext_small()
+        self.model = convnext_small(weights=None)
         in_features = self.model.classifier[-1].in_features
         self.model.classifier[-1] = nn.Linear(in_features, num_classes)
 
@@ -74,23 +77,40 @@ class OralDiseaseModel(nn.Module):
 # ==========================
 
 try:
+    if not RUTA_MODELO.is_file():
+        raise FileNotFoundError(f"No se encontraron los pesos entrenados en {RUTA_MODELO}")
     ckpt = torch.load(
-        BASE_DIR / "oral_disease_model.pth",
+        RUTA_MODELO,
         map_location="cpu",
-        weights_only=False
+        weights_only=True
     )
 
-    num_classes = ckpt.get("num_classes", 6)
+    configuracion = configuracion_checkpoint(ckpt)
+    num_classes = 6
+    CLASES = configuracion["clases"]
+    transformacion = crear_transformacion(configuracion)
 
     modelo = OralDiseaseModel(num_classes=num_classes)
-    modelo.load_state_dict(ckpt["model_state_dict"])
+    modelo.load_state_dict(ckpt["model_state_dict"], strict=True)
     modelo.eval()
 
     print(f"Modelo cargado correctamente ({num_classes} clases)")
 
 except Exception as e:
+    error_modelo = str(e)
     print(f"Error cargando modelo: {e}")
     modelo = None
+
+
+@app.get("/salud")
+def salud():
+    return {
+        "estado": "listo" if modelo is not None else "clasificador_no_disponible",
+        "clasificador_disponible": modelo is not None,
+        "error_modelo": error_modelo,
+        "categorias": list(CLASES.values()),
+        "configuracion_modelo": configuracion,
+    }
 
 # ==========================
 # Endpoint de predicción
@@ -101,11 +121,11 @@ async def predecir(file: UploadFile = File(...)):
 
     if modelo is None:
         raise HTTPException(
-            status_code=500,
-            detail="El modelo no fue cargado correctamente."
+            status_code=503,
+            detail="El clasificador no está disponible. Falta cargar sus pesos entrenados."
         )
 
-    if not file.content_type.startswith("image/"):
+    if not (file.content_type or "").startswith("image/"):
         raise HTTPException(
             status_code=400,
             detail="El archivo enviado no es una imagen."
@@ -155,9 +175,14 @@ async def predecir(file: UploadFile = File(...)):
             "probabilidades": probabilidades_por_clase
         }
 
-    except Exception as e:
-
+    except (UnidentifiedImageError, Image.DecompressionBombError):
+        raise HTTPException(
+            status_code=400,
+            detail="El archivo enviado no es una imagen válida."
+        )
+    except Exception:
+        logger.exception("Error procesando la imagen")
         raise HTTPException(
             status_code=500,
-            detail=f"Error procesando la imagen: {str(e)}"
+            detail="Error interno procesando la imagen."
         )

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decoloracion_infantil_mayo_es_01_01",
+    "fuente_id": "decoloracion_infantil_mayo_es",
+    "titulo": "Dientes de leche decolorados: ¿es motivo de preocupación?",
+    "seccion": "Posibles causas",
+    "institucion": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/es/healthy-lifestyle/infant-and-toddler-health/expert-answers/baby-teeth/faq-20057765",
+    "categoria_modelo": "Tooth Discoloration",
+    "categorias_modelo": [
+      "Tooth Discoloration"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "alcance": "Dentición primaria; no extrapolar todos los detalles a adultos.",
+    "fecha_publicacion": "2026-03-21",
+    "ultima_revision_fuente": null,
+    "texto": "Los dientes de leche pueden cambiar de color por acumulación de placa, medicamentos con hierro, alteraciones del esmalte o una lesión dental. Un diente puede oscurecerse tras un traumatismo debido a cambios en su interior. La evaluación profesional determina la causa y su significado para la salud del niño."
+  },
+  {
+    "id": "decoloracion_infantil_mayo_es_02_01",
+    "fuente_id": "decoloracion_infantil_mayo_es",
+    "titulo": "Dientes de leche decolorados: ¿es motivo de preocupación?",
+    "seccion": "Cuidado y revisión",
+    "institucion": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/es/healthy-lifestyle/infant-and-toddler-health/expert-answers/baby-teeth/faq-20057765",
+    "categoria_modelo": "Tooth Discoloration",
+    "categorias_modelo": [
+      "Tooth Discoloration"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "alcance": "Dentición primaria; no extrapolar todos los detalles a adultos.",
+    "fecha_publicacion": "2026-03-21",
+    "ultima_revision_fuente": null,
+    "texto": "La guía desaconseja acostar al bebé con biberón y añadir azúcar al chupete. Recomienda comenzar las visitas dentales después de aparecer el primer diente o al cumplir un año. La apariencia por sí sola no determina el tratamiento que necesita un niño."
+  }
+]

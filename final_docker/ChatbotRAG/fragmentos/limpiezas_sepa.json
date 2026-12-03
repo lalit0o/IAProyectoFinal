@@ -1,0 +1,38 @@
+[
+  {
+    "id": "limpiezas_sepa_es_01_01",
+    "fuente_id": "limpiezas_sepa_es",
+    "titulo": "¿Qué tipos de limpiezas dentales existen y cuál necesitas tú?",
+    "seccion": "Profilaxis profesional",
+    "institucion": "SEPA: Cuida tus encías",
+    "url": "https://www.cuidatusencias.es/prevencion/que-tipos-de-limpiezas-dentales-existen-y-cual-necesitas-tu/",
+    "categoria_modelo": "Calculus",
+    "categorias_modelo": [
+      "Calculus",
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "fecha_publicacion": "2025-07-03",
+    "ultima_revision_fuente": null,
+    "texto": "La limpieza convencional retira placa, sarro situado por encima de la encía y manchas superficiales. Puede emplear ultrasonidos y pulido."
+  },
+  {
+    "id": "limpiezas_sepa_es_02_01",
+    "fuente_id": "limpiezas_sepa_es",
+    "titulo": "¿Qué tipos de limpiezas dentales existen y cuál necesitas tú?",
+    "seccion": "Raspado y mantenimiento periodontal",
+    "institucion": "SEPA: Cuida tus encías",
+    "url": "https://www.cuidatusencias.es/prevencion/que-tipos-de-limpiezas-dentales-existen-y-cual-necesitas-tu/",
+    "categoria_modelo": "Calculus",
+    "categorias_modelo": [
+      "Calculus",
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "fecha_publicacion": "2025-07-03",
+    "ultima_revision_fuente": null,
+    "texto": "El raspado y alisado radicular elimina depósitos y bacterias bajo la encía y alrededor de las raíces. Se utiliza en el tratamiento periodontal y puede realizarse con anestesia local en una o varias sesiones. Después puede requerirse mantenimiento con revisiones y limpiezas individualizadas. La elección entre profilaxis y tratamiento periodontal depende de una evaluación profesional; no se determina únicamente por el aspecto de una fotografía."
+  }
+]

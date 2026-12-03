@@ -1,0 +1,40 @@
+[
+  {
+    "id": "oligodoncia_scielo_2008_es_01_01",
+    "fuente_id": "oligodoncia_scielo_2008_es",
+    "titulo": "Oligodoncia: Estudio radiográfico de un caso clínico",
+    "seccion": "Definiciones utilizadas en este artículo",
+    "institucion": "Acta Odontológica Venezolana; SciELO Venezuela",
+    "url": "https://ve.scielo.org/scielo.php?script=sci_arttext&pid=S0001-63652008000300019",
+    "categoria_modelo": "Hypodontia",
+    "categorias_modelo": [
+      "Hypodontia"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "tecnico",
+    "localizador": "Vol. 46, n.º 3; Introducción y Conclusión",
+    "fecha_publicacion": "2008-12",
+    "ultima_revision_fuente": null,
+    "grupo_contraste": "umbral_hipodoncia",
+    "texto": "El artículo de 2008 llama hipodoncia o anodoncia parcial a la ausencia de hasta seis dientes y oligodoncia a más de seis. Esa convención no coincide exactamente con publicaciones que sitúan la oligodoncia desde seis ausencias. Una respuesta sobre seis dientes debe indicar qué definición utiliza su fuente."
+  },
+  {
+    "id": "oligodoncia_scielo_2008_es_02_01",
+    "fuente_id": "oligodoncia_scielo_2008_es",
+    "titulo": "Oligodoncia: Estudio radiográfico de un caso clínico",
+    "seccion": "Evaluación radiográfica",
+    "institucion": "Acta Odontológica Venezolana; SciELO Venezuela",
+    "url": "https://ve.scielo.org/scielo.php?script=sci_arttext&pid=S0001-63652008000300019",
+    "categoria_modelo": "Hypodontia",
+    "categorias_modelo": [
+      "Hypodontia"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "tecnico",
+    "localizador": "Vol. 46, n.º 3; Introducción y Conclusión",
+    "fecha_publicacion": "2008-12",
+    "ultima_revision_fuente": null,
+    "grupo_contraste": "umbral_hipodoncia",
+    "texto": "El trabajo presenta un caso familiar y utiliza radiografías panorámicas para complementar la evaluación clínica y localizar piezas ausentes. Un caso clínico no establece por sí solo prevalencias poblacionales ni el tratamiento apropiado para otras personas."
+  }
+]

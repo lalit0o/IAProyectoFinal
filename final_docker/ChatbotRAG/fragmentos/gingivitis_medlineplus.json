@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gingivitis_medlineplus_es_01_01",
+    "fuente_id": "gingivitis_medlineplus_es",
+    "titulo": "Gingivitis",
+    "seccion": "Causas y síntomas",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/001056.htm",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "La gingivitis inflama las encías. La placa y el sarro favorecen su irritación. Entre los factores asociados están higiene insuficiente, tabaquismo, cambios hormonales, diabetes no controlada y ciertos medicamentos. Puede haber encías rojas, hinchadas, sensibles, sangrado al cepillarse o mal aliento. La presencia de un síntoma aislado no identifica su causa."
+  },
+  {
+    "id": "gingivitis_medlineplus_es_02_01",
+    "fuente_id": "gingivitis_medlineplus_es",
+    "titulo": "Gingivitis",
+    "seccion": "Pruebas y exámenes",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/001056.htm",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "El dentista examina encías, placa y sarro. Puede solicitar radiografías para valorar las estructuras que sostienen los dientes; no todas las personas necesitan pruebas adicionales."
+  },
+  {
+    "id": "gingivitis_medlineplus_es_03_01",
+    "fuente_id": "gingivitis_medlineplus_es",
+    "titulo": "Gingivitis",
+    "seccion": "Tratamiento y prevención",
+    "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+    "url": "https://medlineplus.gov/spanish/ency/article/001056.htm",
+    "categoria_modelo": "Gingivitis",
+    "categorias_modelo": [
+      "Gingivitis"
+    ],
+    "tipo_contenido": "síntesis verificada; no transcripción literal",
+    "nivel": "pacientes",
+    "ultima_revision_fuente": "2026-02-05",
+    "texto": "El manejo busca retirar placa y sarro mediante limpieza profesional y mejorar la higiene en casa. La guía recomienda cepillado, hilo dental y controles profesionales; su frecuencia puede variar según la situación periodontal."
+  }
+]
