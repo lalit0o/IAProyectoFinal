@@ -64,3 +64,23 @@ results/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Material local de desarrollo: no publicar en nuevas entregas.
+/diseno_front/
+/Pruebas/
+**/test_*.py
+/Backend/requirements-test.txt
+/Informe_Trabajo/evidencias/
+/Informe_Trabajo/Bateria_*/
+/Informe_Trabajo/Paquete_Revision_Odontologica_*/
+/Informe_Trabajo/Revision_Documental_Odontologica_IA_v1/*.json
+/final_docker/ChatbotRAG/resultados/
+/final_docker/ChatbotRAG/historial/
+/final_docker/ChatbotRAG/originales_html/
+/final_docker/ChatbotRAG/pruebas_agentes/
+/final_docker/ChatbotRAG/evaluar_*.py
+/final_docker/ChatbotRAG/casos_*.json
+/final_docker/ChatbotRAG/comparar_abstenciones.py
+/final_docker/ChatbotRAG/comparar_busqueda.py
+/final_docker/ChatbotRAG/preguntas_evaluacion.json
+/final_docker/ChatbotRAG/revisar_depuracion.py

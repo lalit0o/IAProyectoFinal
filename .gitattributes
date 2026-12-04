@@ -1,10 +1,6 @@
 # Conservar los bytes de las evidencias y fuentes registradas por SHA-256.
 Informe_Trabajo/** -text -whitespace
 final_docker/ChatbotRAG/** -text whitespace=cr-at-eol
-Pruebas/** -text whitespace=cr-at-eol
 Backend/chat.py -text whitespace=cr-at-eol
-# Los archivos originales y resultados se mantienen literales, sin formatear.
-final_docker/ChatbotRAG/originales_html/** -text -whitespace
-final_docker/ChatbotRAG/resultados/** -text -whitespace
+# Conservar literalmente los fragmentos utilizados por la aplicación.
 final_docker/ChatbotRAG/fragmentos/** -text -whitespace
-final_docker/ChatbotRAG/historial/** -text -whitespace

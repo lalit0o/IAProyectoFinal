@@ -1,3 +1,7 @@
+Los scripts de pruebas y las evidencias citados en este documento son material
+local de desarrollo y no se distribuyen en esta entrega del repositorio.
+El código y los datos necesarios para ejecutar la aplicación sí se conservan.
+
 Desde la raíz del repositorio, preparar el entorno separado y ejecutar:
 
 ```powershell
