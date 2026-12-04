@@ -22,3 +22,6 @@ export const nombresCategorias: Record<string, string> = {
     Hypodontia: 'Hipodoncia', 'Mouth Ulcer': 'Úlcera bucal', Ulcers: 'Úlcera bucal',
     'Tooth Discoloration': 'Decoloración dental',
 };
+
+export type Fase = 'inicio' | 'imagen' | 'analizando' | 'resultado' | 'chat';
+export type Prediccion = { categoria: string; nombre: string; puntuacion: number };

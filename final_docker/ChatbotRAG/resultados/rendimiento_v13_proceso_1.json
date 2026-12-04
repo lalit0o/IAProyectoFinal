@@ -1,0 +1,41 @@
+{
+  "id": "I01",
+  "pregunta": "¿Qué es una caries dental?",
+  "categoria": "Caries",
+  "esperada": true,
+  "publica": {
+    "respuesta": "La caries es el daño en la superficie o esmalte de un diente causado por bacterias que fabrican ácido.",
+    "informacion_suficiente": true,
+    "categoria_modelo": "Caries",
+    "fuentes": [
+      {
+        "fuente_id": "caries_medlineplus_es",
+        "titulo": "Caries",
+        "institucion": "MedlinePlus (NLM/NIH)",
+        "url": "https://medlineplus.gov/spanish/toothdecay.html"
+      },
+      {
+        "fuente_id": "nidcr_caries_es",
+        "titulo": "La caries dental",
+        "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+        "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
+      }
+    ],
+    "evidencias": [
+      {
+        "fragmento_id": "caries_medlineplus_es_01_01",
+        "cita": "La caries es el daño en la superficie o esmalte de un diente. Ocurre cuando bacterias en la boca fabrican ácido que ataca el esmalte."
+      },
+      {
+        "fragmento_id": "nidcr_caries_es_01_01",
+        "cita": "La caries dental es el daño que le puede ocurrir a un diente cuando las bacterias que causan caries que se encuentran en la boca producen ácidos que atacan la superficie del diente o esmalte."
+      }
+    ]
+  },
+  "coincide_suficiencia": true,
+  "segundos_busqueda": 0.039068199999746867,
+  "segundos_carga_generador_reportados_por_ollama": 0.0050406,
+  "error": null,
+  "segundos_consulta": 5.762306200000239,
+  "segundos_preparacion_proceso": 28.21994099999938
+}

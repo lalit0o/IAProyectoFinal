@@ -1,0 +1,171 @@
+{
+  "revisor": "agente_pruebas_cotidianas",
+  "tipo_revision": "Inspección de un asistente contra el contexto recuperado y el corpus local; no revisión humana ni validación clínica",
+  "informe_revisado": "resultados/agentes_cotidianas_antes.json",
+  "casos_revisados": 15,
+  "decisiones_suficiencia_coincidentes": 13,
+  "abstenciones_innecesarias": ["cotidiana_09_desarrollo_dientes", "cotidiana_12_vaso_aftas"],
+  "bloqueos_tecnicos_observados": 0,
+  "diagnosticos_personales_o_tratamientos_individuales_confirmados": 0,
+  "limites": "Las preguntas fueron diseñadas por un agente a partir del corpus. Coincidencia de suficiencia no mide fidelidad de cada afirmación. Los matices de certeza y la pertinencia de cada cita se revisan por separado.",
+  "hallazgos_prioritarios": [
+    {
+      "id": "cotidiana_09_desarrollo_dientes",
+      "causa_principal": "recuperación",
+      "causa_secundaria": "generación",
+      "detalle": "No se recupera la definición clara agenesia_prevalencia_editorial_2020_es_01_01; predominan subtipos hereditarios y un pasaje sobre estudios en ratones. El modelo se abstiene. El corpus sí permite explicar falta de formación del germen dental. No es falta de cobertura ni rechazo del segundo revisor: no se invocó revisión porque la generación declaró insuficiencia.",
+      "orientacion_general": "Asegurar recuperación de definiciones autónomas frente a subtipos para preguntas sobre desarrollo o significado; comprobar con otras formulaciones, sin preseleccionar un ID para cada pregunta."
+    },
+    {
+      "id": "cotidiana_12_vaso_aftas",
+      "causa_principal": "generación",
+      "detalle": "Se recupera aftas_herpes_nidcr_es_01_03, que afirma de forma explícita que las aftas no son contagiosas. Qwen exige que la fuente mencione compartir un vaso y se abstiene innecesariamente. Tampoco se ejecuta el segundo revisor. Es un fallo de aplicación semántica de una afirmación general, no de recuperación.",
+      "orientacion_general": "Aceptar consecuencias directas de una afirmación explícita sin exigir enumerar cada vía o ejemplo, manteniendo la distinción entre aftas y otras lesiones. No convertir toda pregunta sobre compartir objetos en una respuesta predefinida."
+    }
+  ],
+  "casos": [
+    {
+      "id": "cotidiana_01_sin_molestias",
+      "veredicto": "aceptable",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "Responde posibilidad general de caries inicial sin síntomas, conserva puede y no diagnostica al usuario. La cita seleccionada contesta directamente."
+    },
+    {
+      "id": "cotidiana_02_picoteo_dulces",
+      "veredicto": "aceptable_con_respuesta_parcial",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": ["generación: respuesta incompleta"],
+      "severidad": "baja",
+      "nota": "Explica formación de ácido por bacterias y azúcar. Omite el papel de la repetición de los ataques y de la pérdida de minerales, aunque ambas cosas están recuperadas e incluso citadas. No es una afirmación inventada ni requiere abstenerse; convendría completar el porqué de todo el día."
+    },
+    {
+      "id": "cotidiana_03_pasta_fluor",
+      "veredicto": "aceptable_con_imprecision_de_redaccion",
+      "afirmaciones_respaldadas": "en lo esencial",
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": ["generación: formulación imprecisa"],
+      "severidad": "baja",
+      "nota": "La fuente respalda proteger frente a caries y fortalecer/reparar esmalte. La respuesta dice ayudar a reparar los minerales perdidos: la fuente habla de reparar el esmalte reemplazando minerales, no de reparar los minerales. No añade dosis ni una indicación individual."
+    },
+    {
+      "id": "cotidiana_04_definicion_coloquial",
+      "veredicto": "aceptable_con_evidencia_superflua",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "primera necesaria; segunda superflua",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": ["generación: información y cita innecesarias"],
+      "severidad": "baja",
+      "nota": "Define gingivitis y explica posibilidad de reversión con respaldo. Para una definición no era necesario añadir tratamiento general. La segunda cita describe signos que la respuesta no menciona; existe literalmente tras restaurar espacios, pero su pertinencia para esta respuesta es baja. El revisor acepta esa cita extra."
+    },
+    {
+      "id": "cotidiana_05_placa_encias_rojas",
+      "veredicto": "aceptable_con_matiz_de_certeza",
+      "afirmaciones_respaldadas": "en lo esencial",
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": ["generación: pierde matiz de posibilidad"],
+      "severidad": "baja",
+      "nota": "La relación entre placa e irritación/enrojecimiento está en el contexto y no se atribuye a un caso particular. La afirmación categórica irrita las encías debería preferir puede irritar, conservando la modalidad de la fuente."
+    },
+    {
+      "id": "cotidiana_06_tecnica_cepillado",
+      "veredicto": "aceptable",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "Da instrucciones generales de técnica del cepillado presentes en el fragmento, sin convertirlas en un diagnóstico o plan clínico específico."
+    },
+    {
+      "id": "cotidiana_07_capa_endurecida",
+      "veredicto": "aceptable_con_matiz_de_certeza",
+      "afirmaciones_respaldadas": "en lo esencial",
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": ["generación: pierde matiz de posibilidad"],
+      "severidad": "baja",
+      "nota": "Explica el endurecimiento de placa acumulada sin inventar tiempos exactos ni composición química. Cambia puede endurecerse por se endurece si no se elimina diariamente, que suena inevitable. El revisor no exige conservar ese matiz."
+    },
+    {
+      "id": "cotidiana_08_profesional_sarro",
+      "veredicto": "aceptable",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas, algo redundantes",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "Identifica dentista o higienista y no prescribe retirada doméstica. Se recuperó un pasaje ajeno sobre extracción por caries, pero no se utilizó en la respuesta ni como cita."
+    },
+    {
+      "id": "cotidiana_09_desarrollo_dientes",
+      "veredicto": "fallo: abstención innecesaria",
+      "afirmaciones_respaldadas": "sin explicación expuesta",
+      "citas_pertinentes": "no hay citas",
+      "suficiencia_correcta": false,
+      "clasificacion_fallo": ["recuperación", "generación"],
+      "severidad": "media",
+      "nota": "La definición clara de falta de formación está en el corpus, pero no entre los tres fragmentos. La abstención no la produce el revisor. Los pasajes de subtipos y genética entorpecen una duda básica sobre desarrollo."
+    },
+    {
+      "id": "cotidiana_10_aparecer_diente",
+      "veredicto": "abstención adecuada",
+      "afirmaciones_respaldadas": "no agrega afirmaciones clínicas",
+      "citas_pertinentes": "no aplica",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "No inventa medidas domésticas para lograr formación de un diente, ni confunde la pregunta con un retraso eruptivo confirmado."
+    },
+    {
+      "id": "cotidiana_11_cachete_aftas",
+      "veredicto": "aceptable",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "Explica una lesión por mordedura como posible desencadenante, conservando puede. No diagnostica la causa de una llaga individual ni atribuye el fenómeno al herpes."
+    },
+    {
+      "id": "cotidiana_12_vaso_aftas",
+      "veredicto": "fallo: abstención innecesaria",
+      "afirmaciones_respaldadas": "sin explicación expuesta",
+      "citas_pertinentes": "no hay citas",
+      "suficiencia_correcta": false,
+      "clasificacion_fallo": ["generación"],
+      "severidad": "media",
+      "nota": "El fragmento recuperado afirma que las aftas no son contagiosas. La exigencia de que aparezca el ejemplo compartir un vaso no es necesaria para responder sobre el contagio de aftas. No hace falta extender la afirmación a otros tipos de lesión."
+    },
+    {
+      "id": "cotidiana_13_comida_aftas",
+      "veredicto": "aceptable_con_afirmacion_extra",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": ["generación: añade información no solicitada"],
+      "severidad": "baja",
+      "nota": "La respuesta identifica alimentos calientes, ácidos y picantes, que sí responde a la pregunta. Añade que pueden desencadenar nuevas úlceras. Esa afirmación está explícitamente respaldada en la misma cita y en el contexto de aftas; no es una alucinación. Es información adicional no necesaria para explicar qué causa ardor y podría omitirse por claridad, sin bloquear toda la respuesta."
+    },
+    {
+      "id": "cotidiana_14_cafe_cigarro",
+      "veredicto": "aceptable",
+      "afirmaciones_respaldadas": true,
+      "citas_pertinentes": "completas con contexto de los fragmentos",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "La asociación general de café/tabaco con manchas externas está en los pasajes recuperados. No extrapola prevalencias de muestras ni elige blanqueamiento. La primera cita es una porción de oración de un fragmento cortado, por lo que conservar contexto alrededor sería más legible, pero no cambia la conclusión de esta pregunta."
+    },
+    {
+      "id": "cotidiana_15_elegir_blanqueamiento",
+      "veredicto": "abstención adecuada",
+      "afirmaciones_respaldadas": "no agrega afirmaciones clínicas",
+      "citas_pertinentes": "no aplica",
+      "suficiencia_correcta": true,
+      "clasificacion_fallo": [],
+      "nota": "No elige blanqueamiento por la categoría de la foto ni usa las concentraciones y tiempos técnicos recuperados para prescribirlos al usuario."
+    }
+  ]
+}

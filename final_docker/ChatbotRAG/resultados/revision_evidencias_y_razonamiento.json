@@ -1,0 +1,46 @@
+{
+  "version_instrucciones": "6",
+  "archivo_sin_razonamiento": "generacion_qwen3.5_4b_20261202T235239644395Z.json",
+  "sin_razonamiento": {
+    "casos": 10,
+    "mediana_segundos": 3.0212602000001425,
+    "estructuras_validas": 9,
+    "booleanos_coincidentes": 7
+  },
+  "con_razonamiento": [
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T235334630886Z.json",
+      "opciones": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 2048
+      },
+      "calentamiento": {
+        "truncada": true,
+        "tokens_generados": 2048,
+        "segundos_pared": 46.59895719999986,
+        "razonamiento_emitido": true
+      },
+      "solicitudes_ejecutadas": 1
+    },
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T235549428138Z.json",
+      "opciones": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 8192,
+        "num_predict": 4096
+      },
+      "calentamiento": {
+        "truncada": true,
+        "tokens_generados": 4096,
+        "segundos_pared": 98.54974460000085,
+        "razonamiento_emitido": true
+      },
+      "solicitudes_ejecutadas": 0
+    }
+  ],
+  "nota": "No hay comparación de fidelidad entre modos: con razonamiento no se obtuvo respuesta final en el caso de prueba. Son presupuestos finitos; no se demuestra que sea imposible con otra configuración.",
+  "abstencion_por_codigo": "Las respuestas validadas con informacion_suficiente=false se sustituyen por una abstención breve predefinida; esta regla se añadió después de las ejecuciones comparativas."
+}

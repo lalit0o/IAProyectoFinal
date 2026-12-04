@@ -1,108 +1,86 @@
-import { useEffect, useRef, useState } from 'react';
-import type { ChangeEvent, MouseEvent } from 'react';
+﻿import { useEffect, useRef, useState } from 'react';
+import Header from './components/Header';
+import Subida from './components/Subida';
+import PanelImagen from './components/PanelImagen';
+import Resultado from './components/Resultado';
+import Chat from './components/Chat';
+import { analizarImagen } from './services/api';
+import type { Fase, Prediccion } from './types/types';
 import './App.css';
-import Modal from './components/Modal';
-import ModalResultado from './components/ModalResultado';
-import ChatResultado from './components/ChatResultado';
-import type { ApiResponse } from './types/types';
 
 export default function App() {
-  const [modal, setModal] = useState(true);
-  const [imagen, setImagen] = useState<File | null>(null);
-  const [preview, setPreview] = useState<string | null>(null);
-  const [data, setData] = useState<ApiResponse | null>(null);
-  const [isSubmit, setIsSubmit] = useState(false);
-  const [modalRes, setModalRes] = useState(false);
-  const [chatAbierto, setChatAbierto] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const analisis = useRef<AbortController | null>(null);
+  const [archivo, setArchivo] = useState<File | null>(null);
+  const [url, setUrl] = useState('');
+  const [fase, setFase] = useState<Fase>('inicio');
+  const [predicciones, setPredicciones] = useState<Prediccion[]>([]);
+  const [error, setError] = useState('');
+  const peticion = useRef<AbortController | null>(null);
 
-  useEffect(() => () => { analisis.current?.abort(); }, []);
-  useEffect(() => () => { if (preview) URL.revokeObjectURL(preview); }, [preview]);
+  useEffect(() => () => { peticion.current?.abort(); peticion.current = null; }, []);
+  useEffect(() => () => { if (url) URL.revokeObjectURL(url); }, [url]);
 
-  function reiniciarResultado() {
-    analisis.current?.abort();
-    analisis.current = null;
-    setData(null);
-    setModalRes(false);
-    setChatAbierto(false);
-    setError(null);
-    setIsSubmit(false);
+  function elegir(nuevo: File) {
+    peticion.current?.abort();
+    peticion.current = null;
+    setArchivo(nuevo);
+    setUrl(URL.createObjectURL(nuevo));
+    setPredicciones([]);
+    setError('');
+    setFase('imagen');
   }
 
-  function handleChange(e: ChangeEvent<HTMLInputElement>) {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    reiniciarResultado();
-    setImagen(file);
-    setPreview(URL.createObjectURL(file));
-    e.target.value = '';
+  function reiniciar() {
+    peticion.current?.abort();
+    peticion.current = null;
+    setArchivo(null);
+    setUrl('');
+    setPredicciones([]);
+    setError('');
+    setFase('inicio');
   }
 
-  function handleEliminar() {
-    reiniciarResultado();
-    setImagen(null);
-    setPreview(null);
-  }
-
-  async function handleSubmit(e: MouseEvent<HTMLButtonElement>) {
-    e.preventDefault();
-    if (!imagen || isSubmit) return;
-    reiniciarResultado();
-    const controller = new AbortController();
-    analisis.current = controller;
-    setIsSubmit(true);
-    const formData = new FormData();
-    formData.append('file', imagen);
+  async function analizar() {
+    if (!archivo || peticion.current) return;
+    const control = new AbortController();
+    peticion.current = control;
+    setError('');
+    setPredicciones([]);
+    setFase('analizando');
     try {
-      const base = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/$/, '');
-      const res = await fetch(`${base}/predecir/`, { method: 'POST', body: formData, signal: controller.signal });
-      const salida = await res.json();
-      if (!res.ok) throw new Error(typeof salida.detail === 'string' ? salida.detail : 'No se pudo analizar la imagen.');
-      if (analisis.current !== controller) return;
-      setData(salida);
-      setModalRes(true);
-    } catch (fallo) {
-      if (analisis.current === controller && !controller.signal.aborted)
-        setError(fallo instanceof Error ? fallo.message : 'No se pudo conectar con el servidor.');
+      const lista = await analizarImagen(archivo, control.signal);
+      if (control.signal.aborted || peticion.current !== control) return;
+      setPredicciones(lista);
+      setFase('resultado');
+    } catch (e) {
+      if (control.signal.aborted || peticion.current !== control) return;
+      setError(e instanceof Error ? e.message : 'No pudimos analizar la imagen. Inténtalo de nuevo.');
+      setFase('imagen');
     } finally {
-      if (analisis.current === controller) {
-        analisis.current = null;
-        setIsSubmit(false);
-      }
+      if (peticion.current === control) peticion.current = null;
     }
   }
 
-  function abrirChat() { setModalRes(false); setChatAbierto(true); }
-  const boton = 'rounded-lg bg-blue-700 px-6 py-2 font-semibold text-white shadow-md hover:bg-blue-800 disabled:opacity-50';
+  const paso = fase === 'inicio' ? 0 : fase === 'imagen' || fase === 'analizando' ? 1 : 2;
+  const conResultado = fase === 'resultado' || fase === 'chat';
 
   return <>
-    <div className="min-h-screen bg-white text-slate-900">
-      <main className="flex flex-col items-center gap-10 px-6 py-10">
-        {error && <p role="alert" className="text-red-700">{error}</p>}
-        <div className="flex w-full max-w-5xl flex-col items-center gap-6 rounded-[40px] border-4 border-dashed border-blue-300 bg-blue-100 px-6 py-12 shadow-xl">
-          <p className="text-center text-2xl font-bold">Para empezar, sube una imagen</p>
-          <label className={`${boton} cursor-pointer`}>Subir Imagen
-            <input type="file" accept="image/*" className="sr-only" onChange={handleChange} />
-          </label>
-        </div>
-        {preview && <div className="flex w-full max-w-5xl flex-col items-center gap-4 rounded-[40px] border-4 border-dashed border-blue-400 bg-blue-100 p-6">
-          <h1 className="text-2xl font-bold">Imagen subida</h1>
-          <img className="max-h-96 max-w-full rounded-2xl object-contain" src={preview} alt="Imagen dental seleccionada" width={400} height={400} />
-          <div className="flex flex-wrap justify-center gap-4">
-            <button type="button" className={boton} disabled={isSubmit} onClick={handleSubmit}>Analizar Imagen</button>
-            <button type="button" className={boton} onClick={handleEliminar}>Eliminar Imagen</button>
-          </div>
-          {isSubmit && <p role="status">Analizando imagen…</p>}
-          {data && <div className="flex flex-wrap justify-center gap-3">
-            <button type="button" className="rounded-lg border border-blue-700 px-5 py-2" onClick={() => setModalRes(true)}>Ver resultado</button>
-            <button type="button" className={boton} onClick={abrirChat}>Entender el resultado</button>
-          </div>}
-        </div>}
-      </main>
-    </div>
-    {modal && <Modal setModal={setModal} />}
-    {data && modalRes && <ModalResultado data={data} setModal={setModalRes} entender={abrirChat} />}
-    {data && <ChatResultado categoria={data.diagnostico} abierto={chatAbierto} cerrar={() => setChatAbierto(false)} />}
+    <Header paso={paso} />
+    <main className="contenido">
+      {fase === 'inicio' ? <Subida onElegir={elegir} /> : <div className="columnas">
+        <PanelImagen url={url} compacta={conResultado} fase={fase} predicciones={predicciones}
+          onAnalizar={() => void analizar()} onReiniciar={reiniciar} />
+        {fase === 'imagen' && <section className="tarjeta principal centrada">
+          <h2>Imagen lista para analizar</h2>
+          <p className="suave">Revisa que la foto se vea nítida y presiona «Analizar imagen».</p>
+          {error && <p className="error" role="alert">{error}</p>}
+        </section>}
+        {fase === 'analizando' && <section className="tarjeta principal centrada" role="status">
+          <div className="girando" /><p><strong>Analizando tu imagen…</strong></p>
+        </section>}
+        {fase === 'resultado' && <Resultado predicciones={predicciones} onEntender={() => setFase('chat')} />}
+        {conResultado && <Chat oculto={fase !== 'chat'} categoria={predicciones[0].categoria}
+          onCerrar={() => setFase('resultado')} />}
+      </div>}
+    </main>
   </>;
 }

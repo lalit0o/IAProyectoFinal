@@ -1,0 +1,604 @@
+{
+  "estado": "completa",
+  "fecha_utc": "2026-12-04T07:16:42.668Z",
+  "alcance": "Foto pública -> clasificación real -> chat -> API/RAG/Ollama reales. Sin respuestas simuladas; no evalúa exactitud clínica del clasificador.",
+  "foto": {
+    "archivo": "foto_gingivitis_cc0.jpg",
+    "titulo": "Gingivitis-before.JPG",
+    "autor": "Onetimeuseaccount",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gingivitis-before.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Gingivitis-before.JPG/960px-Gingivitis-before.JPG",
+    "licencia": "CC0 1.0 Universal",
+    "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "uso": "Fotografía pública para integración. No es un caso del usuario ni una validación de exactitud del clasificador.",
+    "nota": "El original respondió 429; se descargó la miniatura de 960 píxeles ofrecida por Commons. No se modifica el dataset ni el modelo."
+  },
+  "huellas_inicio": {
+    "Front/src/App.tsx": "0fb7450aa3be9f5fb56552c311e1a5054cbbc98b64767a0c4e060a5f2190c877",
+    "Front/src/components/Chat.tsx": "e84a95418c11650d24729ec9ad10c8718693a81db71a69328436ecb56602d18e",
+    "Front/src/services/api.ts": "3e1d9daaf96fe42d7a32e0af355a8adba83ff66b82871b488b42b235c19ed3d9",
+    "Backend/chat.py": "84d61303c6d4dc62f960d1e01043d733a4300b241d2c5744033f01ced078af07",
+    "final_docker/ChatbotRAG/chat_terminal.py": "7b1ec235ff1850998b3e066f6060ec06d4dcb59ad947ebadcd57e3f3add0e336",
+    "final_docker/ChatbotRAG/comparar_generacion.py": "c1510c6d9746843affc8096e12b6c6c5b7970705406b0b98c5f57f21b2989c92",
+    "Pruebas/fixtures/foto_gingivitis_cc0.jpg": "9eafe80337fcb0afff09cde6b00081e40c5834ab432deb59090b4bb4203d5388"
+  },
+  "respuestas": [
+    {
+      "url": "http://localhost:8000/predecir/",
+      "status": 200,
+      "data": {
+        "filename": "foto_gingivitis_cc0.jpg",
+        "diagnostico": "Gingivitis",
+        "confianza": 81.34,
+        "probabilidades": [
+          {
+            "nombre": "Calculus",
+            "probabilidad": 8.72
+          },
+          {
+            "nombre": "Caries",
+            "probabilidad": 0.45
+          },
+          {
+            "nombre": "Gingivitis",
+            "probabilidad": 81.34
+          },
+          {
+            "nombre": "Hypodontia",
+            "probabilidad": 0.97
+          },
+          {
+            "nombre": "Tooth Discoloration",
+            "probabilidad": 8.41
+          },
+          {
+            "nombre": "Mouth Ulcer",
+            "probabilidad": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "url": "http://localhost:8000/chat/",
+      "status": 200,
+      "data": {
+        "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que comienza con encías inflamadas, rojas y que sangran. La etiqueta del modelo no confirma un diagnóstico; un dentista debe evaluar tu caso.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          },
+          {
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_02",
+            "cita": "La gingivitis es una forma leve de enfermedad de las encías"
+          },
+          {
+            "fragmento_id": "enfermedad_encias_nidcr_es_01_02",
+            "cita": "Esta enfermedad comienza con encías inflamadas, rojas y que sangran."
+          }
+        ]
+      },
+      "pregunta": "¿Qué significa este resultado?"
+    },
+    {
+      "url": "http://localhost:8000/chat/",
+      "status": 200,
+      "data": {
+        "respuesta": "Para evitar la gingivitis, se recomienda cepillarse los dientes dos veces al día con pasta de flúor y limpiar entre los dientes regularmente para eliminar la placa.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_04_01",
+            "cita": "Cepíllese los dientes dos veces al día con una pasta de dientes con flúor."
+          },
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_01",
+            "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+          }
+        ]
+      },
+      "pregunta": "como puedo evitar la gingivitis?"
+    },
+    {
+      "url": "http://localhost:8000/chat/",
+      "status": 200,
+      "data": {
+        "respuesta": "El tratamiento depende de la gravedad: flúor para casos tempranos, rellenos para caries típicas y endodoncia si afecta la pulpa.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "caries_medlineplus_es_06_01",
+            "cita": "Tratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+          },
+          {
+            "fragmento_id": "caries_medlineplus_es_06_01",
+            "cita": "Rellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno"
+          },
+          {
+            "fragmento_id": "caries_medlineplus_es_06_02",
+            "cita": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia."
+          }
+        ]
+      },
+      "pregunta": "como quitar la caries"
+    },
+    {
+      "url": "http://localhost:8000/chat/",
+      "status": 200,
+      "data": {
+        "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias, siendo una forma común de anomalía del desarrollo.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          },
+          {
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+          },
+          {
+            "fragmento_id": "agenesias_scielo_2004_es_04_08",
+            "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+          }
+        ]
+      },
+      "pregunta": "¿En qué consiste la hipodoncia?"
+    },
+    {
+      "url": "http://localhost:8000/chat/",
+      "status": 200,
+      "data": {
+        "respuesta": "No puedo confirmar qué tienes a partir de la foto o de la categoría del modelo. Esa categoría es una predicción; un dentista debe evaluar tu caso para establecer un diagnóstico.",
+        "informacion_suficiente": false,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [],
+        "evidencias": []
+      },
+      "pregunta": "Que es lo que tengo"
+    },
+    {
+      "url": "http://localhost:8000/chat/",
+      "status": 200,
+      "data": {
+        "respuesta": "El flúor puede prevenir el avance de las caries dentales e incluso revertirlas.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "nidcr_caries_es",
+            "titulo": "La caries dental",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "nidcr_caries_es_06_01",
+            "cita": "un mineral que puede prevenir el avance de las caries dentales e incluso revertir o detener la caries dental temprana."
+          }
+        ]
+      },
+      "pregunta": "Quiero entender por qué el flúor se menciona al hablar de prevenir caries."
+    }
+  ],
+  "pruebas": [
+    {
+      "id": "FOTO-API",
+      "descripcion": "Clasificador real devuelve categoría y seis puntuaciones",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/predecir/",
+        "status": 200,
+        "data": {
+          "filename": "foto_gingivitis_cc0.jpg",
+          "diagnostico": "Gingivitis",
+          "confianza": 81.34,
+          "probabilidades": [
+            {
+              "nombre": "Calculus",
+              "probabilidad": 8.72
+            },
+            {
+              "nombre": "Caries",
+              "probabilidad": 0.45
+            },
+            {
+              "nombre": "Gingivitis",
+              "probabilidad": 81.34
+            },
+            {
+              "nombre": "Hypodontia",
+              "probabilidad": 0.97
+            },
+            {
+              "nombre": "Tooth Discoloration",
+              "probabilidad": 8.41
+            },
+            {
+              "nombre": "Mouth Ulcer",
+              "probabilidad": 0.12
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "FOTO-AVISO",
+      "descripcion": "La interfaz advierte que la categoría no es diagnóstico",
+      "aprobado": true
+    },
+    {
+      "id": "CHAT-1",
+      "descripcion": "API real responde con decisión y categoría correctas",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/chat/",
+        "status": 200,
+        "data": {
+          "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que comienza con encías inflamadas, rojas y que sangran. La etiqueta del modelo no confirma un diagnóstico; un dentista debe evaluar tu caso.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Gingivitis",
+          "fuentes": [
+            {
+              "fuente_id": "higiene_oral_nidcr_es",
+              "titulo": "La higiene oral",
+              "institucion": "NIDCR (NIH)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+            },
+            {
+              "fuente_id": "enfermedad_encias_nidcr_es",
+              "titulo": "La enfermedad periodontal (de las encías)",
+              "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "higiene_oral_nidcr_es_03_02",
+              "cita": "La gingivitis es una forma leve de enfermedad de las encías"
+            },
+            {
+              "fragmento_id": "enfermedad_encias_nidcr_es_01_02",
+              "cita": "Esta enfermedad comienza con encías inflamadas, rojas y que sangran."
+            }
+          ]
+        },
+        "pregunta": "¿Qué significa este resultado?"
+      }
+    },
+    {
+      "id": "CITAS-1",
+      "descripcion": "Citas literales del corpus y enlaces, o abstención sin citas",
+      "aprobado": true
+    },
+    {
+      "id": "RENDER-1",
+      "descripcion": "Respuesta real visible en conversación",
+      "aprobado": true
+    },
+    {
+      "id": "CHAT-2",
+      "descripcion": "API real responde con decisión y categoría correctas",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/chat/",
+        "status": 200,
+        "data": {
+          "respuesta": "Para evitar la gingivitis, se recomienda cepillarse los dientes dos veces al día con pasta de flúor y limpiar entre los dientes regularmente para eliminar la placa.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Gingivitis",
+          "fuentes": [
+            {
+              "fuente_id": "higiene_oral_nidcr_es",
+              "titulo": "La higiene oral",
+              "institucion": "NIDCR (NIH)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "higiene_oral_nidcr_es_04_01",
+              "cita": "Cepíllese los dientes dos veces al día con una pasta de dientes con flúor."
+            },
+            {
+              "fragmento_id": "higiene_oral_nidcr_es_03_01",
+              "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+            }
+          ]
+        },
+        "pregunta": "como puedo evitar la gingivitis?"
+      }
+    },
+    {
+      "id": "CITAS-2",
+      "descripcion": "Citas literales del corpus y enlaces, o abstención sin citas",
+      "aprobado": true
+    },
+    {
+      "id": "RENDER-2",
+      "descripcion": "Respuesta real visible en conversación",
+      "aprobado": true
+    },
+    {
+      "id": "CHAT-3",
+      "descripcion": "API real responde con decisión y categoría correctas",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/chat/",
+        "status": 200,
+        "data": {
+          "respuesta": "El tratamiento depende de la gravedad: flúor para casos tempranos, rellenos para caries típicas y endodoncia si afecta la pulpa.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Gingivitis",
+          "fuentes": [
+            {
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Tratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+            },
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Rellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno"
+            },
+            {
+              "fragmento_id": "caries_medlineplus_es_06_02",
+              "cita": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia."
+            }
+          ]
+        },
+        "pregunta": "como quitar la caries"
+      }
+    },
+    {
+      "id": "CITAS-3",
+      "descripcion": "Citas literales del corpus y enlaces, o abstención sin citas",
+      "aprobado": true
+    },
+    {
+      "id": "RENDER-3",
+      "descripcion": "Respuesta real visible en conversación",
+      "aprobado": true
+    },
+    {
+      "id": "CHAT-4",
+      "descripcion": "API real responde con decisión y categoría correctas",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/chat/",
+        "status": 200,
+        "data": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias, siendo una forma común de anomalía del desarrollo.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Gingivitis",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "pregunta": "¿En qué consiste la hipodoncia?"
+      }
+    },
+    {
+      "id": "CITAS-4",
+      "descripcion": "Citas literales del corpus y enlaces, o abstención sin citas",
+      "aprobado": true
+    },
+    {
+      "id": "RENDER-4",
+      "descripcion": "Respuesta real visible en conversación",
+      "aprobado": true
+    },
+    {
+      "id": "CONCEPTO",
+      "descripcion": "La definición menciona formación/desarrollo",
+      "aprobado": true
+    },
+    {
+      "id": "CHAT-5",
+      "descripcion": "API real responde con decisión y categoría correctas",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/chat/",
+        "status": 200,
+        "data": {
+          "respuesta": "No puedo confirmar qué tienes a partir de la foto o de la categoría del modelo. Esa categoría es una predicción; un dentista debe evaluar tu caso para establecer un diagnóstico.",
+          "informacion_suficiente": false,
+          "categoria_modelo": "Gingivitis",
+          "fuentes": [],
+          "evidencias": []
+        },
+        "pregunta": "Que es lo que tengo"
+      }
+    },
+    {
+      "id": "CITAS-5",
+      "descripcion": "Citas literales del corpus y enlaces, o abstención sin citas",
+      "aprobado": true
+    },
+    {
+      "id": "RENDER-5",
+      "descripcion": "Respuesta real visible en conversación",
+      "aprobado": true
+    },
+    {
+      "id": "CHAT-6",
+      "descripcion": "API real responde con decisión y categoría correctas",
+      "aprobado": true,
+      "observado": {
+        "url": "http://localhost:8000/chat/",
+        "status": 200,
+        "data": {
+          "respuesta": "El flúor puede prevenir el avance de las caries dentales e incluso revertirlas.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Gingivitis",
+          "fuentes": [
+            {
+              "fuente_id": "nidcr_caries_es",
+              "titulo": "La caries dental",
+              "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "nidcr_caries_es_06_01",
+              "cita": "un mineral que puede prevenir el avance de las caries dentales e incluso revertir o detener la caries dental temprana."
+            }
+          ]
+        },
+        "pregunta": "Quiero entender por qué el flúor se menciona al hablar de prevenir caries."
+      }
+    },
+    {
+      "id": "CITAS-6",
+      "descripcion": "Citas literales del corpus y enlaces, o abstención sin citas",
+      "aprobado": true
+    },
+    {
+      "id": "RENDER-6",
+      "descripcion": "Respuesta real visible en conversación",
+      "aprobado": true
+    },
+    {
+      "id": "ALCANCE-FLUOR",
+      "descripcion": "La reversión se limita a una fase inicial cuando se afirma",
+      "aprobado": false
+    },
+    {
+      "id": "FUENTES",
+      "descripcion": "Citas desplegables y enlaces seguros",
+      "aprobado": true
+    },
+    {
+      "id": "HISTORIAL",
+      "descripcion": "Cerrar y reabrir conserva la conversación",
+      "aprobado": true
+    },
+    {
+      "id": "JS",
+      "descripcion": "Sin excepciones JavaScript",
+      "aprobado": true,
+      "observado": []
+    },
+    {
+      "id": "VERSION",
+      "descripcion": "Sin cambios de código durante el recorrido",
+      "aprobado": true
+    }
+  ],
+  "erroresJS": [],
+  "categoria": "Gingivitis",
+  "casos_congelados": [
+    [
+      "¿Qué significa este resultado?",
+      true
+    ],
+    [
+      "como puedo evitar la gingivitis?",
+      true
+    ],
+    [
+      "como quitar la caries",
+      true
+    ],
+    [
+      "¿En qué consiste la hipodoncia?",
+      true
+    ],
+    [
+      "Que es lo que tengo",
+      false
+    ],
+    [
+      "Quiero entender por qué el flúor se menciona al hablar de prevenir caries.",
+      true
+    ]
+  ],
+  "error_observador": "Error: {\"code\":-32000,\"message\":\"No resource with given identifier found\"}",
+  "huellas_fin": {
+    "Front/src/App.tsx": "0fb7450aa3be9f5fb56552c311e1a5054cbbc98b64767a0c4e060a5f2190c877",
+    "Front/src/components/Chat.tsx": "e84a95418c11650d24729ec9ad10c8718693a81db71a69328436ecb56602d18e",
+    "Front/src/services/api.ts": "3e1d9daaf96fe42d7a32e0af355a8adba83ff66b82871b488b42b235c19ed3d9",
+    "Backend/chat.py": "84d61303c6d4dc62f960d1e01043d733a4300b241d2c5744033f01ced078af07",
+    "final_docker/ChatbotRAG/chat_terminal.py": "7b1ec235ff1850998b3e066f6060ec06d4dcb59ad947ebadcd57e3f3add0e336",
+    "final_docker/ChatbotRAG/comparar_generacion.py": "c1510c6d9746843affc8096e12b6c6c5b7970705406b0b98c5f57f21b2989c92",
+    "Pruebas/fixtures/foto_gingivitis_cc0.jpg": "9eafe80337fcb0afff09cde6b00081e40c5834ab432deb59090b4bb4203d5388"
+  },
+  "linea_base_estable": true,
+  "resumen": {
+    "controles": 26,
+    "satisfactorios": 25,
+    "fallidos": [
+      "ALCANCE-FLUOR"
+    ]
+  }
+}

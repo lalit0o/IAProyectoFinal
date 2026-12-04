@@ -9,6 +9,7 @@ from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from Backend.categorias import normalizar_categoria
+from final_docker.ChatbotRAG.comparar_generacion import RespuestaOllamaInvalida, limite_consulta
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -78,7 +79,7 @@ def respuesta_publica(informe, categoria):
         else:
             detalle = "No se pudo comprobar el formato o las citas de la explicación. Inténtalo de nuevo."
         raise HTTPException(502, detalle)
-    from final_docker.ChatbotRAG.comparar_generacion import RESPUESTA_INSUFICIENTE, validar_respuesta
+    from final_docker.ChatbotRAG.comparar_generacion import RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, validar_respuesta
     fragmentos = informe["fragmentos"]
     if validar_respuesta(validada, fragmentos):
         raise HTTPException(502, "No se pudo verificar la explicación. Intenta con otra pregunta.")
@@ -97,14 +98,17 @@ def respuesta_publica(informe, categoria):
             if not any(s.url == f["url"] for s in fuentes):
                 fuentes.append(Fuente(fuente_id=f["fuente_id"], titulo=f["titulo"],
                                       institucion=f["institucion"], url=f["url"]))
+    abstencion = (RESPUESTA_DIAGNOSTICO_PERSONAL if resultado.get("motivo_abstencion") == "diagnostico_personal"
+                  else RESPUESTA_INSUFICIENTE)
     return RespuestaChat(
-        respuesta=validada["respuesta"] if validada["informacion_suficiente"] else RESPUESTA_INSUFICIENTE,
+        respuesta=validada["respuesta"] if validada["informacion_suficiente"] else abstencion,
         informacion_suficiente=validada["informacion_suficiente"], categoria_modelo=categoria,
         fuentes=fuentes, evidencias=evidencias,
     )
 
 
 @router.post("/chat/", response_model=RespuestaChat)
+@limite_consulta(segundos=600)
 def chat(peticion: PreguntaChat):
     # La categoría del buscador es mutable. Mantener el bloqueo hasta terminar
     # evita mezclar categorías y saturar el modelo local con varias peticiones.
@@ -119,6 +123,11 @@ def chat(peticion: PreguntaChat):
         return respuesta_publica(informe, peticion.categoria_modelo)
     except HTTPException:
         raise
+    except TimeoutError:
+        raise HTTPException(504, "La respuesta tardó demasiado. Intenta de nuevo en un momento.")
+    except RespuestaOllamaInvalida:
+        logger.exception("Respuesta inválida de Ollama")
+        raise HTTPException(502, "El chat recibió una respuesta inválida del modelo local. Intenta de nuevo.")
     except (ImportError, OSError, RuntimeError):
         logger.exception("RAG local no disponible")
         raise HTTPException(503, "El chat no está disponible. Comprueba que Ollama y los modelos locales estén preparados.")

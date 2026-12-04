@@ -1,0 +1,422 @@
+{
+  "estado": "completa",
+  "alcance": "Piloto exploratorio de una pregunta con contexto fijo; solo cambia criterio genérico en mensaje de usuario.",
+  "registros": [
+    {
+      "variante": "antes",
+      "consulta": {
+        "pregunta": "¿En qué consiste la hipodoncia?",
+        "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+            "similitud": 0.8986572623252869,
+            "puntuacion_fusion": 0.03432626949220312,
+            "puntuacion_reordenada": 1.6054318104306238,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8728224039077759,
+            "puntuacion_fusion": 0.035927492802162286,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8865284323692322,
+            "puntuacion_fusion": 0.035178257042253525,
+            "puntuacion_reordenada": 1.629145893535224,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "respuesta": {
+            "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+              },
+              {
+                "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+              },
+              {
+                "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 4.048142200001166,
+          "segundos_carga": 0.0055032,
+          "segundos_evaluacion_prompt": 0.465139,
+          "segundos_generacion": 3.448894,
+          "tokens_generados": 169,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 1.0702934000000823
+        },
+        "segundos_busqueda": 0.0020541999983834103,
+        "segundos_total": 5.120731199996953
+      },
+      "status": 200,
+      "publica": {
+        "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Calculus",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          },
+          {
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+          },
+          {
+            "fragmento_id": "agenesias_scielo_2004_es_04_08",
+            "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+          }
+        ]
+      }
+    },
+    {
+      "variante": "criterio",
+      "consulta": {
+        "pregunta": "¿En qué consiste la hipodoncia?",
+        "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+            "similitud": 0.8986572623252869,
+            "puntuacion_fusion": 0.03432626949220312,
+            "puntuacion_reordenada": 1.6054318104306238,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8728224039077759,
+            "puntuacion_fusion": 0.035927492802162286,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8865284323692322,
+            "puntuacion_fusion": 0.035178257042253525,
+            "puntuacion_reordenada": 1.629145893535224,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "respuesta": {
+            "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+              },
+              {
+                "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+              },
+              {
+                "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 4.105670000000828,
+          "segundos_carga": 0.0059985,
+          "segundos_evaluacion_prompt": 0.517943999,
+          "segundos_generacion": 3.458169,
+          "tokens_generados": 169,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5361424000002444
+        },
+        "segundos_busqueda": 0.00022670000180369243,
+        "segundos_total": 4.642253600002732
+      },
+      "status": 200,
+      "publica": {
+        "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Calculus",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          },
+          {
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+          },
+          {
+            "fragmento_id": "agenesias_scielo_2004_es_04_08",
+            "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+          }
+        ]
+      }
+    }
+  ]
+}

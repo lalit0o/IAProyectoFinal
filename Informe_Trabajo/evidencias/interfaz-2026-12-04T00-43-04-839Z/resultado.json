@@ -1,0 +1,119 @@
+{
+  "plan": "PT-RAG-001",
+  "casos": [
+    "CP-28",
+    "CP-29"
+  ],
+  "fecha": "2026-12-04T00:43:04.851Z",
+  "alcance": "Navegador real headless con fetch simulado. No valida respuestas del LLM ni exactitud del clasificador.",
+  "pruebas": [
+    {
+      "id": "CP29-foco",
+      "descripcion": "El chat recibe foco en la pregunta",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-espera",
+      "descripcion": "Muestra espera y bloquea envío duplicado",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-doble",
+      "descripcion": "Enter repetido no duplica la petición",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-reabrir",
+      "descripcion": "Cerrar/reabrir conserva petición pendiente",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-fuentes",
+      "descripcion": "Muestra enlaces seguros y evidencias",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-citas",
+      "descripcion": "Puede desplegar las citas de respaldo",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-tab",
+      "descripcion": "Tab lleva al botón Enviar o permanece dentro del diálogo",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-shift-tab",
+      "descripcion": "Shift+Tab desde el primer control mantiene el foco dentro",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-restauracion",
+      "descripcion": "Al cerrar se restaura un foco útil",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-error",
+      "descripcion": "Error HTTP conserva el texto para reintentar",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-reintento",
+      "descripcion": "Un reintento correcto elimina el error",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-json",
+      "descripcion": "El error no JSON se explica sin detalles técnicos",
+      "aprobado": true,
+      "observado": true
+    }
+  ],
+  "erroresJS": [],
+  "error": "Error: {\"exceptionId\":1,\"text\":\"Uncaught\",\"lineNumber\":0,\"columnNumber\":46,\"scriptId\":\"70\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"70\",\"url\":\"\",\"lineNumber\":0,\"columnNumber\":46}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"TypeError\",\"description\":\"TypeError: Cannot read properties of null (reading 'textContent')\\n    at <anonymous>:1:47\",\"objectId\":\"-799878496019685083.2.2\"}}\n    at ev (D:\\IA_ProyectoFinal\\IAProyectoFinal\\Pruebas\\probar_interfaz_rag.cjs:47:34)\n    at async until (D:\\IA_ProyectoFinal\\IAProyectoFinal\\Pruebas\\probar_interfaz_rag.cjs:50:63)\n    at async D:\\IA_ProyectoFinal\\IAProyectoFinal\\Pruebas\\probar_interfaz_rag.cjs:131:38",
+  "diagnostico": {
+    "pregunta": "Respuesta incompleta",
+    "activo": "pregunta-chat",
+    "boton": true,
+    "estado": {
+      "categoria": "Gingivitis",
+      "modo": "incompleta",
+      "llamadas": [
+        {
+          "pregunta": "Pregunta de prueba",
+          "categoria_modelo": "Gingivitis"
+        },
+        {
+          "pregunta": "Pregunta con error",
+          "categoria_modelo": "Gingivitis"
+        },
+        {
+          "pregunta": "Pregunta con error",
+          "categoria_modelo": "Gingivitis"
+        },
+        {
+          "pregunta": "Pregunta con JSON inválido",
+          "categoria_modelo": "Gingivitis"
+        },
+        {
+          "pregunta": "Respuesta incompleta",
+          "categoria_modelo": "Gingivitis"
+        }
+      ],
+      "abortos": 0,
+      "liberar": {}
+    },
+    "body": "🦷\nDETECCIÓN DE ENFERMEDADES BUCALES MEDIANTE IMÁGENES UTILIZANDO\nREDES NEURONALES CONVOLUCIONALES\n\nPara empezar, sube una imagen\n\nSubir Imagen\nImagen subida\nAnalizar Imagen\nEliminar Imagen\nVer resultado\nEntender el resultado\nEntender el resultado\n\nCategoría del modelo: Gingivitis\n\nCerrar\nEste chat es educativo. La categoría de la foto es una predicción del modelo y no confirma un diagnóstico. Responde con las fuentes disponibles; no sustituye la valoración de un dentista.\n\nHaz preguntas completas: cada mensaje se responde por separado.\n\nTú: Pregunta de prueba\n\nRespuesta educativa de prueba Gingivitis\n\nFuentes utilizadas\n\nFuente de prueba — Fixture\nVer citas de respaldo\n\nTú: Pregunta con error\n\nRespuesta educativa de prueba Gingivitis\n\nFuentes utilizadas\n\nFuente de prueba — Fixture\nVer citas de respaldo\n\nBuscando en las fuentes y revisando la respuesta… La primera consulta puede tardar.\n\nTu pregunta\nEnviar\nSistema de detección de caries mediante IA"
+  }
+}

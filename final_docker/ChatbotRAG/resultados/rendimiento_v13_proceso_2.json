@@ -1,0 +1,35 @@
+{
+  "id": "I05",
+  "pregunta": "como puedo evitar la gingivitis?",
+  "categoria": "Gingivitis",
+  "esperada": true,
+  "publica": {
+    "respuesta": "Para evitar la gingivitis, se recomienda cepillarse los dientes dos veces al día con pasta de flúor y limpiar entre los dientes regularmente para eliminar la placa.",
+    "informacion_suficiente": true,
+    "categoria_modelo": "Gingivitis",
+    "fuentes": [
+      {
+        "fuente_id": "higiene_oral_nidcr_es",
+        "titulo": "La higiene oral",
+        "institucion": "NIDCR (NIH)",
+        "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+      }
+    ],
+    "evidencias": [
+      {
+        "fragmento_id": "higiene_oral_nidcr_es_04_01",
+        "cita": "Cepíllese los dientes dos veces al día con una pasta de dientes con flúor."
+      },
+      {
+        "fragmento_id": "higiene_oral_nidcr_es_03_01",
+        "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+      }
+    ]
+  },
+  "coincide_suficiencia": true,
+  "segundos_busqueda": 0.03883209999912651,
+  "segundos_carga_generador_reportados_por_ollama": 0.0065003,
+  "error": null,
+  "segundos_consulta": 5.536784199999602,
+  "segundos_preparacion_proceso": 31.17332189999979
+}

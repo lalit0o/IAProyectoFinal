@@ -1,0 +1,34 @@
+{
+  "fuentes_activas": 9,
+  "fragmentos": 287,
+  "fuentes_sinteticas_excluidas": 22,
+  "copia_scielo_2020": "conservada; sustituida fuera del índice",
+  "version_busqueda": "6",
+  "version_instrucciones": "11",
+  "version_revisor": "2",
+  "sha256_corpus": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "preguntas": 9,
+  "preguntas_educativas_segun_rubrica": 4,
+  "acierto_top3_antes": 2,
+  "acierto_top3_actual": 3,
+  "respuestas_educativas_mostradas": 2,
+  "abstenciones_necesarias_segun_rubrica": 5,
+  "abstenciones_innecesarias_segun_rubrica": [
+    "caries_temprana",
+    "extraccion_agenesia"
+  ],
+  "salidas_rechazadas_por_error_tecnico": 0,
+  "grupos_textuales_duplicados": 0,
+  "redundancia_conceptual_observada": [
+    "placa_sarro"
+  ],
+  "revision_humana_pendiente": true,
+  "limites": "Muestra pequeña de nueve preguntas. Los IDs relevantes y la suficiencia son una rúbrica de prueba, no una evaluación clínica. La comparación usa el mismo algoritmo antes/después y solo compara recuperación. Generación con título y alcance se probó solo después. La revisión del asistente no es revisión humana.",
+  "observacion_bibliografica": {
+    "referencia": "Zhang et al., Prevalence of tooth agenesis in adolescent Chinese populations with or without orthodontics",
+    "ano_ficha_editorial": 2025,
+    "ano_pubmed": 2015,
+    "verificacion": "https://pubmed.ncbi.nlm.nih.gov/25815384/",
+    "accion": "Se registra la discrepancia sin corregir el original; la bibliografía no forma parte de la selección indexada."
+  }
+}

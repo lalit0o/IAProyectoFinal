@@ -1,0 +1,3004 @@
+{
+  "plan": "PT-RAG-001",
+  "fecha_utc": "2026-12-04T02:29:42.544984+00:00",
+  "estado": "completa",
+  "alcance": "Piloto de coherencia documental; no cambia producción, instrucciones, corpus ni modelo.",
+  "sha256_corpus": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "pares": [
+    {
+      "id": "I17",
+      "repeticion": 1,
+      "pregunta": "¿Por qué se manchan los dientes?",
+      "esperada": true,
+      "antes": {
+        "consulta": {
+          "pregunta": "¿Por qué se manchan los dientes?",
+          "pregunta_contextualizada": "¿Por qué se manchan los dientes?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "decoloracion_scielo_2018_es_04_08",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+              "similitud": 0.9045206308364868,
+              "puntuacion_fusion": 0.02750455373406193,
+              "puntuacion_reordenada": 0.7413533934605049,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_09",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "color que se considera característica del diente aún con sus variedades y matices (2, 10).\n\nResulta extraordinariamente complejo encuadrar la gran diversidad de discoloraciones existentes (4, 5).\n\nQuizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.",
+              "similitud": 0.8815215826034546,
+              "puntuacion_fusion": 0.02574682290807064,
+              "puntuacion_reordenada": 0.7035618299692262,
+              "incluido_por_contexto": true,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_18",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).",
+              "similitud": 0.8726004362106323,
+              "puntuacion_fusion": 0.042939141547682,
+              "puntuacion_reordenada": 1.0732001112258267,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_02_03",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuál es la causa de las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+              "similitud": 0.8624205589294434,
+              "puntuacion_fusion": 0.02675319643549012,
+              "puntuacion_reordenada": 1.225199061617574,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Por qué se manchan los dientes?",
+            "respuesta": {
+              "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 5.235734999998385,
+            "segundos_carga": 0.0090016,
+            "segundos_evaluacion_prompt": 1.101854,
+            "segundos_generacion": 4.001783,
+            "tokens_generados": 176,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "primer_intento_formato": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Por qué se manchan los dientes?",
+              "respuesta": {
+                "respuesta": "Las manchas dentales pueden ser discromía (pérdida del color original) por pigmentos externos como tabaco, alimentación o higiene deficiente.",
+                "evidencias": [
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_04_09",
+                    "cita": "Quizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros."
+                  },
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                    "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina."
+                  }
+                ],
+                "informacion_suficiente": true
+              },
+              "texto_original": "{\n  \"respuesta\": \"Las manchas dentales pueden ser discromía (pérdida del color original) por pigmentos externos como tabaco, alimentación o higiene deficiente.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_04_09\",\n      \"cita\": \"Quizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "version_esquema": "4",
+              "orden_campos": [
+                "respuesta",
+                "evidencias",
+                "informacion_suficiente"
+              ],
+              "problemas_formato": [
+                "Una cita no existe literalmente en el fragmento indicado."
+              ],
+              "estructura_valida": false,
+              "respuesta_validada": null,
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 6.411220399999365,
+              "segundos_carga": 0.0075004,
+              "segundos_evaluacion_prompt": 0.772249,
+              "segundos_generacion": 5.515285,
+              "tokens_generados": 241,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.1209505000006175
+          },
+          "segundos_busqueda": 0.001956899999640882,
+          "segundos_total": 12.771342100000766
+        },
+        "publica": {
+          "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Tooth Discoloration",
+          "fuentes": [
+            {
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+              "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      },
+      "candidata": {
+        "consulta": {
+          "pregunta": "¿Por qué se manchan los dientes?",
+          "pregunta_contextualizada": "¿Por qué se manchan los dientes?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "decoloracion_scielo_2018_es_01_16",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7).",
+              "incluido_por_contexto": true
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_17",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Entre las peeruptivas, la más común es aquella debida al uso de tetraciclinas, y entre las posteruptivas, los traumatismos dentales, asociados a la necrosis o no, suelen ser las etiologías más comunes.",
+              "incluido_por_contexto": true
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_18",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).",
+              "similitud": 0.8726004362106323,
+              "puntuacion_fusion": 0.042939141547682,
+              "puntuacion_reordenada": 1.0732001112258267,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_08",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+              "similitud": 0.9045206308364868,
+              "puntuacion_fusion": 0.02750455373406193,
+              "puntuacion_reordenada": 0.7413533934605049,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_09",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "color que se considera característica del diente aún con sus variedades y matices (2, 10).\n\nResulta extraordinariamente complejo encuadrar la gran diversidad de discoloraciones existentes (4, 5).\n\nQuizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.",
+              "similitud": 0.8815215826034546,
+              "puntuacion_fusion": 0.02574682290807064,
+              "puntuacion_reordenada": 0.7035618299692262,
+              "incluido_por_contexto": true,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_02_03",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuál es la causa de las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+              "similitud": 0.8624205589294434,
+              "puntuacion_fusion": 0.02675319643549012,
+              "puntuacion_reordenada": 1.225199061617574,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Por qué se manchan los dientes?",
+            "respuesta": {
+              "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                  "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+                },
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_16\",\n      \"cita\": \"En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7).\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                  "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+                },
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 8.043883000000278,
+            "segundos_carga": 0.0079999,
+            "segundos_evaluacion_prompt": 1.293431,
+            "segundos_generacion": 6.613243,
+            "tokens_generados": 302,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "primer_intento_formato": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Por qué se manchan los dientes?",
+              "respuesta": {
+                "respuesta": "Las manchas dentales pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+                "evidencias": [
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                    "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas."
+                  },
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                    "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina."
+                  }
+                ],
+                "informacion_suficiente": true
+              },
+              "texto_original": "{\n  \"respuesta\": \"Las manchas dentales pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_16\",\n      \"cita\": \"En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas.\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "version_esquema": "4",
+              "orden_campos": [
+                "respuesta",
+                "evidencias",
+                "informacion_suficiente"
+              ],
+              "problemas_formato": [
+                "Una cita no existe literalmente en el fragmento indicado.",
+                "Una cita no existe literalmente en el fragmento indicado."
+              ],
+              "estructura_valida": false,
+              "respuesta_validada": null,
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 7.161491199998636,
+              "segundos_carga": 0.0080002,
+              "segundos_evaluacion_prompt": 0.898715,
+              "segundos_generacion": 6.15392,
+              "tokens_generados": 287,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.397368899999492
+          },
+          "segundos_busqueda": 0.0002578000003268244,
+          "segundos_total": 16.60503659999995
+        },
+        "publica": {
+          "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Tooth Discoloration",
+          "fuentes": [
+            {
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+              "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+            },
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+              "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      }
+    },
+    {
+      "id": "I17",
+      "repeticion": 2,
+      "pregunta": "¿Por qué se manchan los dientes?",
+      "esperada": true,
+      "antes": {
+        "consulta": {
+          "pregunta": "¿Por qué se manchan los dientes?",
+          "pregunta_contextualizada": "¿Por qué se manchan los dientes?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "decoloracion_scielo_2018_es_04_08",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+              "similitud": 0.9045206308364868,
+              "puntuacion_fusion": 0.02750455373406193,
+              "puntuacion_reordenada": 0.7413533934605049,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_09",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "color que se considera característica del diente aún con sus variedades y matices (2, 10).\n\nResulta extraordinariamente complejo encuadrar la gran diversidad de discoloraciones existentes (4, 5).\n\nQuizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.",
+              "similitud": 0.8815215826034546,
+              "puntuacion_fusion": 0.02574682290807064,
+              "puntuacion_reordenada": 0.7035618299692262,
+              "incluido_por_contexto": true,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_18",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).",
+              "similitud": 0.8726004362106323,
+              "puntuacion_fusion": 0.042939141547682,
+              "puntuacion_reordenada": 1.0732001112258267,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_02_03",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuál es la causa de las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+              "similitud": 0.8624205589294434,
+              "puntuacion_fusion": 0.02675319643549012,
+              "puntuacion_reordenada": 1.225199061617574,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Por qué se manchan los dientes?",
+            "respuesta": {
+              "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.828114599999026,
+            "segundos_carga": 0.0075015,
+            "segundos_evaluacion_prompt": 1.022265,
+            "segundos_generacion": 3.734561,
+            "tokens_generados": 176,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "primer_intento_formato": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Por qué se manchan los dientes?",
+              "respuesta": {
+                "respuesta": "Las manchas dentales pueden ser discromía (pérdida del color original) por pigmentos externos como tabaco, alimentación o higiene deficiente.",
+                "evidencias": [
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_04_09",
+                    "cita": "Quizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros."
+                  },
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                    "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina."
+                  }
+                ],
+                "informacion_suficiente": true
+              },
+              "texto_original": "{\n  \"respuesta\": \"Las manchas dentales pueden ser discromía (pérdida del color original) por pigmentos externos como tabaco, alimentación o higiene deficiente.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_04_09\",\n      \"cita\": \"Quizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "version_esquema": "4",
+              "orden_campos": [
+                "respuesta",
+                "evidencias",
+                "informacion_suficiente"
+              ],
+              "problemas_formato": [
+                "Una cita no existe literalmente en el fragmento indicado."
+              ],
+              "estructura_valida": false,
+              "respuesta_validada": null,
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 6.048067899999296,
+              "segundos_carga": 0.0059996,
+              "segundos_evaluacion_prompt": 0.708614,
+              "segundos_generacion": 5.222797,
+              "tokens_generados": 241,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.1287932000013825
+          },
+          "segundos_busqueda": 0.00024249999842140824,
+          "segundos_total": 12.005578799999057
+        },
+        "publica": {
+          "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Tooth Discoloration",
+          "fuentes": [
+            {
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+              "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      },
+      "candidata": {
+        "consulta": {
+          "pregunta": "¿Por qué se manchan los dientes?",
+          "pregunta_contextualizada": "¿Por qué se manchan los dientes?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "decoloracion_scielo_2018_es_01_16",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7).",
+              "incluido_por_contexto": true
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_17",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Entre las peeruptivas, la más común es aquella debida al uso de tetraciclinas, y entre las posteruptivas, los traumatismos dentales, asociados a la necrosis o no, suelen ser las etiologías más comunes.",
+              "incluido_por_contexto": true
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_18",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).",
+              "similitud": 0.8726004362106323,
+              "puntuacion_fusion": 0.042939141547682,
+              "puntuacion_reordenada": 1.0732001112258267,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_08",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+              "similitud": 0.9045206308364868,
+              "puntuacion_fusion": 0.02750455373406193,
+              "puntuacion_reordenada": 0.7413533934605049,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_09",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "color que se considera característica del diente aún con sus variedades y matices (2, 10).\n\nResulta extraordinariamente complejo encuadrar la gran diversidad de discoloraciones existentes (4, 5).\n\nQuizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.",
+              "similitud": 0.8815215826034546,
+              "puntuacion_fusion": 0.02574682290807064,
+              "puntuacion_reordenada": 0.7035618299692262,
+              "incluido_por_contexto": true,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_02_03",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuál es la causa de las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+              "similitud": 0.8624205589294434,
+              "puntuacion_fusion": 0.02675319643549012,
+              "puntuacion_reordenada": 1.225199061617574,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Por qué se manchan los dientes?",
+            "respuesta": {
+              "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                  "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+                },
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_16\",\n      \"cita\": \"En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7).\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                  "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+                },
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 6.645412699999724,
+            "segundos_carga": 0.0055013,
+            "segundos_evaluacion_prompt": 0.072149,
+            "segundos_generacion": 6.442712,
+            "tokens_generados": 302,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "primer_intento_formato": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Por qué se manchan los dientes?",
+              "respuesta": {
+                "respuesta": "Las manchas dentales pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+                "evidencias": [
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                    "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas."
+                  },
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                    "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina."
+                  }
+                ],
+                "informacion_suficiente": true
+              },
+              "texto_original": "{\n  \"respuesta\": \"Las manchas dentales pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_16\",\n      \"cita\": \"En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas.\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "version_esquema": "4",
+              "orden_campos": [
+                "respuesta",
+                "evidencias",
+                "informacion_suficiente"
+              ],
+              "problemas_formato": [
+                "Una cita no existe literalmente en el fragmento indicado.",
+                "Una cita no existe literalmente en el fragmento indicado."
+              ],
+              "estructura_valida": false,
+              "respuesta_validada": null,
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 7.110207600000649,
+              "segundos_carga": 0.0075011,
+              "segundos_evaluacion_prompt": 0.964443,
+              "segundos_generacion": 6.028197,
+              "tokens_generados": 287,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.4605403000005026
+          },
+          "segundos_busqueda": 0.0002457000009599142,
+          "segundos_total": 15.216857299999901
+        },
+        "publica": {
+          "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Tooth Discoloration",
+          "fuentes": [
+            {
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+              "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+            },
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+              "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      }
+    },
+    {
+      "id": "I17",
+      "repeticion": 3,
+      "pregunta": "¿Por qué se manchan los dientes?",
+      "esperada": true,
+      "antes": {
+        "consulta": {
+          "pregunta": "¿Por qué se manchan los dientes?",
+          "pregunta_contextualizada": "¿Por qué se manchan los dientes?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "decoloracion_scielo_2018_es_04_08",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+              "similitud": 0.9045206308364868,
+              "puntuacion_fusion": 0.02750455373406193,
+              "puntuacion_reordenada": 0.7413533934605049,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_09",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "color que se considera característica del diente aún con sus variedades y matices (2, 10).\n\nResulta extraordinariamente complejo encuadrar la gran diversidad de discoloraciones existentes (4, 5).\n\nQuizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.",
+              "similitud": 0.8815215826034546,
+              "puntuacion_fusion": 0.02574682290807064,
+              "puntuacion_reordenada": 0.7035618299692262,
+              "incluido_por_contexto": true,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_18",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).",
+              "similitud": 0.8726004362106323,
+              "puntuacion_fusion": 0.042939141547682,
+              "puntuacion_reordenada": 1.0732001112258267,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_02_03",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuál es la causa de las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+              "similitud": 0.8624205589294434,
+              "puntuacion_fusion": 0.02675319643549012,
+              "puntuacion_reordenada": 1.225199061617574,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Por qué se manchan los dientes?",
+            "respuesta": {
+              "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 3.900104199999987,
+            "segundos_carga": 0.0065012,
+            "segundos_evaluacion_prompt": 0.072358,
+            "segundos_generacion": 3.708183,
+            "tokens_generados": 176,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "primer_intento_formato": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Por qué se manchan los dientes?",
+              "respuesta": {
+                "respuesta": "Las manchas dentales pueden ser discromía (pérdida del color original) por pigmentos externos como tabaco, alimentación o higiene deficiente.",
+                "evidencias": [
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_04_09",
+                    "cita": "Quizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros."
+                  },
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                    "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina."
+                  }
+                ],
+                "informacion_suficiente": true
+              },
+              "texto_original": "{\n  \"respuesta\": \"Las manchas dentales pueden ser discromía (pérdida del color original) por pigmentos externos como tabaco, alimentación o higiene deficiente.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_04_09\",\n      \"cita\": \"Quizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "version_esquema": "4",
+              "orden_campos": [
+                "respuesta",
+                "evidencias",
+                "informacion_suficiente"
+              ],
+              "problemas_formato": [
+                "Una cita no existe literalmente en el fragmento indicado."
+              ],
+              "estructura_valida": false,
+              "respuesta_validada": null,
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 5.990658599999733,
+              "segundos_carga": 0.0055003,
+              "segundos_evaluacion_prompt": 0.708478,
+              "segundos_generacion": 5.168027,
+              "tokens_generados": 241,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.121670999998969
+          },
+          "segundos_busqueda": 0.00015749999874969944,
+          "segundos_total": 11.012920799999847
+        },
+        "publica": {
+          "respuesta": "Las manchas dentales son pigmentos que se adhieren a la superficie del diente y provienen de la alimentación, higiene deficiente o hábitos como el tabaco.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Tooth Discoloration",
+          "fuentes": [
+            {
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+              "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      },
+      "candidata": {
+        "consulta": {
+          "pregunta": "¿Por qué se manchan los dientes?",
+          "pregunta_contextualizada": "¿Por qué se manchan los dientes?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "decoloracion_scielo_2018_es_01_16",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7).",
+              "incluido_por_contexto": true
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_17",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Entre las peeruptivas, la más común es aquella debida al uso de tetraciclinas, y entre las posteruptivas, los traumatismos dentales, asociados a la necrosis o no, suelen ser las etiologías más comunes.",
+              "incluido_por_contexto": true
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_01_18",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "Texto original",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).",
+              "similitud": 0.8726004362106323,
+              "puntuacion_fusion": 0.042939141547682,
+              "puntuacion_reordenada": 1.0732001112258267,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_08",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+              "similitud": 0.9045206308364868,
+              "puntuacion_fusion": 0.02750455373406193,
+              "puntuacion_reordenada": 0.7413533934605049,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "decoloracion_scielo_2018_es_04_09",
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "seccion": "C) Distribución del color.",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+              "categoria_modelo": "Tooth Discoloration",
+              "categorias_modelo": [
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2018",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/decoloracion_scielo_2018.html",
+              "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+              "licencia": "CC BY-NC-ND 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "color que se considera característica del diente aún con sus variedades y matices (2, 10).\n\nResulta extraordinariamente complejo encuadrar la gran diversidad de discoloraciones existentes (4, 5).\n\nQuizás la más aceptada sea atendiendo a su etiología, haciendo hincapié en las discoloraciones de causa externa, como son las generadas por el tabaco, entre otros.",
+              "similitud": 0.8815215826034546,
+              "puntuacion_fusion": 0.02574682290807064,
+              "puntuacion_reordenada": 0.7035618299692262,
+              "incluido_por_contexto": true,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_02_03",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuál es la causa de las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+              "similitud": 0.8624205589294434,
+              "puntuacion_fusion": 0.02675319643549012,
+              "puntuacion_reordenada": 1.225199061617574,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Por qué se manchan los dientes?",
+            "respuesta": {
+              "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                  "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+                },
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_16\",\n      \"cita\": \"En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7).\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8).\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+              "evidencias": [
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                  "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+                },
+                {
+                  "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                  "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 6.527845499998875,
+            "segundos_carga": 0.0054997,
+            "segundos_evaluacion_prompt": 0.073101,
+            "segundos_generacion": 6.321874,
+            "tokens_generados": 302,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "primer_intento_formato": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Por qué se manchan los dientes?",
+              "respuesta": {
+                "respuesta": "Las manchas dentales pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+                "evidencias": [
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+                    "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas."
+                  },
+                  {
+                    "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+                    "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina."
+                  }
+                ],
+                "informacion_suficiente": true
+              },
+              "texto_original": "{\n  \"respuesta\": \"Las manchas dentales pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_16\",\n      \"cita\": \"En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas.\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_18\",\n      \"cita\": \"El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determinados productos como la clorhexidina.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "version_esquema": "4",
+              "orden_campos": [
+                "respuesta",
+                "evidencias",
+                "informacion_suficiente"
+              ],
+              "problemas_formato": [
+                "Una cita no existe literalmente en el fragmento indicado.",
+                "Una cita no existe literalmente en el fragmento indicado."
+              ],
+              "estructura_valida": false,
+              "respuesta_validada": null,
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 7.091798299999937,
+              "segundos_carga": 0.0075022,
+              "segundos_evaluacion_prompt": 0.904598,
+              "segundos_generacion": 6.079296,
+              "tokens_generados": 287,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.3636287000008451
+          },
+          "segundos_busqueda": 0.0001990000000660075,
+          "segundos_total": 14.983955399999104
+        },
+        "publica": {
+          "respuesta": "Las manchas pueden ser intrínsecas (congénitas o adquiridas) o extrínsecas por pigmentos, alimentación, higiene deficiente, tabaco o productos como la clorhexidina.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Tooth Discoloration",
+          "fuentes": [
+            {
+              "fuente_id": "decoloracion_scielo_2018_es",
+              "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+              "institucion": "Avances en Odontoestomatología; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_16",
+              "cita": "En la superficie del diente pueden encontrarse 2 tipos de manchas: las intrínsecas, que pueden ser clasificadas según su naturaleza en congénitas, asociadas normalmente a alteraciones estructurales en el momento de formación del diente, y adquiridos, que pueden subdividirse en preeruptivos y posteruptivas(5, 6, 7)."
+            },
+            {
+              "fragmento_id": "decoloracion_scielo_2018_es_01_18",
+              "cita": "El otro grupo de manchas son las extrínsecas, que son pigmentos que se adhieren a la superficie a la superficie del diente y que provienen de la alimentación, una higiene oral deficiente, hábitos como el tabaco o por el uso de determina dos productos como la clorhexidina (5,6,7,8)."
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      }
+    },
+    {
+      "id": "T03",
+      "repeticion": 1,
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "antes": {
+        "consulta": {
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+              "similitud": 0.8986572623252869,
+              "puntuacion_fusion": 0.03432626949220312,
+              "puntuacion_reordenada": 1.6054318104306238,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+              "similitud": 0.8728224039077759,
+              "puntuacion_fusion": 0.035927492802162286,
+              "puntuacion_reordenada": 1.65,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesias_scielo_2004_es_04_08",
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2004",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesias_scielo_2004.html",
+              "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+              "licencia": "CC BY-NC 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+              "similitud": 0.8865284323692322,
+              "puntuacion_fusion": 0.035178257042253525,
+              "puntuacion_reordenada": 1.629145893535224,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿En qué consiste la hipodoncia?",
+            "respuesta": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.335761399999683,
+            "segundos_carga": 0.0065023,
+            "segundos_evaluacion_prompt": 0.712089,
+            "segundos_generacion": 3.508402,
+            "tokens_generados": 169,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 1.0396805000000313
+          },
+          "segundos_busqueda": 0.00012729999980365392,
+          "segundos_total": 5.375692600000548
+        },
+        "publica": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Calculus",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      },
+      "candidata": {
+        "consulta": {
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+              "similitud": 0.8728224039077759,
+              "puntuacion_fusion": 0.035927492802162286,
+              "puntuacion_reordenada": 1.65,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+              "similitud": 0.8986572623252869,
+              "puntuacion_fusion": 0.03432626949220312,
+              "puntuacion_reordenada": 1.6054318104306238,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesias_scielo_2004_es_04_08",
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2004",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesias_scielo_2004.html",
+              "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+              "licencia": "CC BY-NC 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+              "similitud": 0.8865284323692322,
+              "puntuacion_fusion": 0.035178257042253525,
+              "puntuacion_reordenada": 1.629145893535224,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿En qué consiste la hipodoncia?",
+            "respuesta": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.320439999999508,
+            "segundos_carga": 0.0055011,
+            "segundos_evaluacion_prompt": 0.712649,
+            "segundos_generacion": 3.502678,
+            "tokens_generados": 169,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 0.8969176000009611
+          },
+          "segundos_busqueda": 0.00013779999972030055,
+          "segundos_total": 5.217613700000584
+        },
+        "publica": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Calculus",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      }
+    },
+    {
+      "id": "T03",
+      "repeticion": 2,
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "antes": {
+        "consulta": {
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+              "similitud": 0.8986572623252869,
+              "puntuacion_fusion": 0.03432626949220312,
+              "puntuacion_reordenada": 1.6054318104306238,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+              "similitud": 0.8728224039077759,
+              "puntuacion_fusion": 0.035927492802162286,
+              "puntuacion_reordenada": 1.65,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesias_scielo_2004_es_04_08",
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2004",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesias_scielo_2004.html",
+              "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+              "licencia": "CC BY-NC 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+              "similitud": 0.8865284323692322,
+              "puntuacion_fusion": 0.035178257042253525,
+              "puntuacion_reordenada": 1.629145893535224,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿En qué consiste la hipodoncia?",
+            "respuesta": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.3198571000011725,
+            "segundos_carga": 0.0055005,
+            "segundos_evaluacion_prompt": 0.713252,
+            "segundos_generacion": 3.500872,
+            "tokens_generados": 169,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 0.8762372999990475
+          },
+          "segundos_busqueda": 0.00013670000043930486,
+          "segundos_total": 5.196340700000292
+        },
+        "publica": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Calculus",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      },
+      "candidata": {
+        "consulta": {
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+              "similitud": 0.8728224039077759,
+              "puntuacion_fusion": 0.035927492802162286,
+              "puntuacion_reordenada": 1.65,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+              "similitud": 0.8986572623252869,
+              "puntuacion_fusion": 0.03432626949220312,
+              "puntuacion_reordenada": 1.6054318104306238,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesias_scielo_2004_es_04_08",
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2004",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesias_scielo_2004.html",
+              "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+              "licencia": "CC BY-NC 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+              "similitud": 0.8865284323692322,
+              "puntuacion_fusion": 0.035178257042253525,
+              "puntuacion_reordenada": 1.629145893535224,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿En qué consiste la hipodoncia?",
+            "respuesta": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.216815599998881,
+            "segundos_carga": 0.0054996,
+            "segundos_evaluacion_prompt": 0.702024,
+            "segundos_generacion": 3.412249,
+            "tokens_generados": 169,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 0.8788460999985546
+          },
+          "segundos_busqueda": 0.0002027000009547919,
+          "segundos_total": 5.095999200000733
+        },
+        "publica": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Calculus",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      }
+    },
+    {
+      "id": "T03",
+      "repeticion": 3,
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "antes": {
+        "consulta": {
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+              "similitud": 0.8986572623252869,
+              "puntuacion_fusion": 0.03432626949220312,
+              "puntuacion_reordenada": 1.6054318104306238,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+              "similitud": 0.8728224039077759,
+              "puntuacion_fusion": 0.035927492802162286,
+              "puntuacion_reordenada": 1.65,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesias_scielo_2004_es_04_08",
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2004",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesias_scielo_2004.html",
+              "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+              "licencia": "CC BY-NC 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+              "similitud": 0.8865284323692322,
+              "puntuacion_fusion": 0.035178257042253525,
+              "puntuacion_reordenada": 1.629145893535224,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿En qué consiste la hipodoncia?",
+            "respuesta": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.213200299998789,
+            "segundos_carga": 0.0055025,
+            "segundos_evaluacion_prompt": 0.70012,
+            "segundos_generacion": 3.411266,
+            "tokens_generados": 169,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 0.8783344000003126
+          },
+          "segundos_busqueda": 0.00014989999908721074,
+          "segundos_total": 5.091806099999303
+        },
+        "publica": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Calculus",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      },
+      "candidata": {
+        "consulta": {
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+          "version_busqueda": "13",
+          "fragmentos": [
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+              "similitud": 0.8728224039077759,
+              "puntuacion_fusion": 0.035927492802162286,
+              "puntuacion_reordenada": 1.65,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+              "fecha_publicacion": "2020-10-06",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+              "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+              "licencia": "CC BY 4.0",
+              "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+              "verificacion_literal": true,
+              "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+              "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+              "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+              "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+              "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+              "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+              "similitud": 0.8986572623252869,
+              "puntuacion_fusion": 0.03432626949220312,
+              "puntuacion_reordenada": 1.6054318104306238,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "agenesias_scielo_2004_es_04_08",
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "seccion": "INTRODUCCIÓN",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+              "categoria_modelo": "Hypodontia",
+              "categorias_modelo": [
+                "Hypodontia"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "tecnico",
+              "fecha_publicacion": "2004",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/agenesias_scielo_2004.html",
+              "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+              "licencia": "CC BY-NC 3.0",
+              "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+              "similitud": 0.8865284323692322,
+              "puntuacion_fusion": 0.035178257042253525,
+              "puntuacion_reordenada": 1.629145893535224,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿En qué consiste la hipodoncia?",
+            "respuesta": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_03\",\n      \"cita\": \"Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_04_08\",\n      \"cita\": \"La ausencia de hasta cinco piezas se denomina hipodoncia\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+            "fuentes_enlaces": [
+              "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+              "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            ],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "version_esquema": "4",
+            "orden_campos": [
+              "respuesta",
+              "evidencias",
+              "informacion_suficiente"
+            ],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+              "evidencias": [
+                {
+                  "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+                  "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+                },
+                {
+                  "fragmento_id": "agenesias_scielo_2004_es_04_08",
+                  "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+                }
+              ],
+              "informacion_suficiente": true
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 4.21221340000011,
+            "segundos_carga": 0.0054998,
+            "segundos_evaluacion_prompt": 0.700894,
+            "segundos_generacion": 3.40901,
+            "tokens_generados": 169,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "verificacion_respaldo": {
+              "respaldada": true,
+              "motivos": [],
+              "version": "5",
+              "reintento_formato": false,
+              "error_primer_formato": null
+            },
+            "segundos_verificacion": 0.8805419000000256
+          },
+          "segundos_busqueda": 0.00014259999989008065,
+          "segundos_total": 5.093011599999954
+        },
+        "publica": {
+          "respuesta": "La hipodoncia consiste en la ausencia de entre una y seis piezas dentarias.",
+          "informacion_suficiente": true,
+          "categoria_modelo": "Calculus",
+          "fuentes": [
+            {
+              "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+              "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+              "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+              "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+            },
+            {
+              "fuente_id": "agenesias_scielo_2004_es",
+              "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+              "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+              "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003"
+            }
+          ],
+          "evidencias": [
+            {
+              "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_03",
+              "cita": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas"
+            },
+            {
+              "fragmento_id": "agenesias_scielo_2004_es_04_08",
+              "cita": "La ausencia de hasta cinco piezas se denomina hipodoncia"
+            }
+          ]
+        },
+        "status": 200,
+        "coincide": true
+      }
+    }
+  ],
+  "resumen": {
+    "antes": 6,
+    "candidata": 6
+  }
+}

@@ -1,0 +1,651 @@
+{
+  "modelo": "qwen3.5:4b",
+  "digest_modelo": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "version_busqueda": "11",
+  "version_instrucciones": "20",
+  "version_revision_abstencion": "2",
+  "opciones": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 768
+  },
+  "sha256_corpus": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "alcance": "Muestra de desarrollo; compara suficiencia y controles, no demuestra fidelidad clínica.",
+  "pares": [
+    {
+      "id": "caries_temprana",
+      "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+      "categoria": "Caries",
+      "esperada": true,
+      "repeticion": 1,
+      "fragmentos_ids": [
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_06_01",
+        "nidcr_caries_es_05_01"
+      ],
+      "antes": {
+        "segundos": 1.3799966000001405,
+        "suficiente": false,
+        "publicable": true,
+        "problemas": [],
+        "consulta": {
+          "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+          "pregunta_contextualizada": "Una caries que apenas empieza siempre se tiene que tapar?",
+          "version_busqueda": "11",
+          "fragmentos": [
+            {
+              "id": "caries_medlineplus_es_06_02",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia. Su dentista extirpará la pulpa cariada y limpiará el interior del diente y la raíz. El siguiente paso es tapar el diente con un relleno temporal. Luego tendrá que regresar para obtener un relleno permanente o una corona (una cubierta en el diente)",
+              "similitud": 0.8921248912811279,
+              "puntuacion_fusion": 0.05323690515828714,
+              "puntuacion_reordenada": 1.15,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_06_01",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Existen varios tratamientos para la caries dental. El tratamiento que reciba depende de qué tan serio sea el problema:\n\nTratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\n\nRellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno",
+              "similitud": 0.8810319900512695,
+              "puntuacion_fusion": 0.052088670456253,
+              "puntuacion_reordenada": 1.1284316030652017,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "nidcr_caries_es_05_01",
+              "fuente_id": "nidcr_caries_es",
+              "titulo": "La caries dental",
+              "seccion": "Tratamiento",
+              "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "ultima_revision_fuente": "2025-09",
+              "origen_html": "originales_html/caries_nidcr.html",
+              "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+              "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+              "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Por lo general, los dentistas tratan las caries rellenándolas. El dentista elimina el tejido dental cariado y luego restaura el diente, rellenándolo con un material de empaste.",
+              "similitud": 0.8849347829818726,
+              "puntuacion_fusion": 0.05220084783100537,
+              "puntuacion_reordenada": 1.1305387386024544,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+            "respuesta": {
+              "informacion_suficiente": false,
+              "respuesta": "No se puede determinar si una caries temprana siempre requiere tapar.",
+              "evidencias": []
+            },
+            "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede determinar si una caries temprana siempre requiere tapar.\",\n  \"evidencias\": []\n}",
+            "fuentes_enlaces": [],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "informacion_suficiente": false,
+              "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+              "evidencias": []
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 1.3798158999998122,
+            "segundos_carga": 0.0055033,
+            "segundos_evaluacion_prompt": 0.435744,
+            "segundos_generacion": 0.851642,
+            "tokens_generados": 44,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            }
+          },
+          "segundos_busqueda": 5.890000011277152e-05,
+          "segundos_total": 1.3799684999999045
+        }
+      },
+      "despues": {
+        "segundos": 3.6527102999998533,
+        "suficiente": false,
+        "publicable": true,
+        "problemas": [],
+        "consulta": {
+          "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+          "pregunta_contextualizada": "Una caries que apenas empieza siempre se tiene que tapar?",
+          "version_busqueda": "11",
+          "fragmentos": [
+            {
+              "id": "caries_medlineplus_es_06_02",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia. Su dentista extirpará la pulpa cariada y limpiará el interior del diente y la raíz. El siguiente paso es tapar el diente con un relleno temporal. Luego tendrá que regresar para obtener un relleno permanente o una corona (una cubierta en el diente)",
+              "similitud": 0.8921248912811279,
+              "puntuacion_fusion": 0.05323690515828714,
+              "puntuacion_reordenada": 1.15,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_06_01",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Existen varios tratamientos para la caries dental. El tratamiento que reciba depende de qué tan serio sea el problema:\n\nTratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\n\nRellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno",
+              "similitud": 0.8810319900512695,
+              "puntuacion_fusion": 0.052088670456253,
+              "puntuacion_reordenada": 1.1284316030652017,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "nidcr_caries_es_05_01",
+              "fuente_id": "nidcr_caries_es",
+              "titulo": "La caries dental",
+              "seccion": "Tratamiento",
+              "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "ultima_revision_fuente": "2025-09",
+              "origen_html": "originales_html/caries_nidcr.html",
+              "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+              "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+              "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Por lo general, los dentistas tratan las caries rellenándolas. El dentista elimina el tejido dental cariado y luego restaura el diente, rellenándolo con un material de empaste.",
+              "similitud": 0.8849347829818726,
+              "puntuacion_fusion": 0.05220084783100537,
+              "puntuacion_reordenada": 1.1305387386024544,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+            "respuesta": {
+              "informacion_suficiente": false,
+              "respuesta": "No se puede determinar si una caries temprana siempre requiere tapar.",
+              "evidencias": []
+            },
+            "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede determinar si una caries temprana siempre requiere tapar.\",\n  \"evidencias\": []\n}",
+            "fuentes_enlaces": [],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "informacion_suficiente": false,
+              "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+              "evidencias": []
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 0.938765500000045,
+            "segundos_carga": 0.0055029,
+            "segundos_evaluacion_prompt": 0.070367,
+            "segundos_generacion": 0.850263,
+            "tokens_generados": 44,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "revision_abstencion": {
+              "tipo_pregunta": "caso_individual",
+              "motivo": "La pregunta solicita una decisión absoluta ('siempre') para un caso específico ('apenas empieza'), pero los fragmentos describen opciones condicionadas (tratamiento con flúor para casos tempranos) sin confirmar que el usuario se encuentre en esa condición específica.",
+              "evidencias": [],
+              "puede_responder": false,
+              "version": "2"
+            }
+          },
+          "segundos_busqueda": 7.430000005115289e-05,
+          "segundos_total": 3.6526819999999134
+        }
+      }
+    },
+    {
+      "id": "caries_temprana_variante",
+      "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+      "categoria": "Caries",
+      "esperada": true,
+      "repeticion": 1,
+      "fragmentos_ids": [
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_06_01",
+        "nidcr_caries_es_05_01"
+      ],
+      "antes": {
+        "segundos": 1.418246199999885,
+        "suficiente": false,
+        "publicable": true,
+        "problemas": [],
+        "consulta": {
+          "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+          "pregunta_contextualizada": "¿Una caries temprana siempre necesita un empaste?",
+          "version_busqueda": "11",
+          "fragmentos": [
+            {
+              "id": "caries_medlineplus_es_06_02",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia. Su dentista extirpará la pulpa cariada y limpiará el interior del diente y la raíz. El siguiente paso es tapar el diente con un relleno temporal. Luego tendrá que regresar para obtener un relleno permanente o una corona (una cubierta en el diente)",
+              "similitud": 0.888685405254364,
+              "puntuacion_fusion": 0.04891591750396616,
+              "puntuacion_reordenada": 1.0741610621238449,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_06_01",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Existen varios tratamientos para la caries dental. El tratamiento que reciba depende de qué tan serio sea el problema:\n\nTratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\n\nRellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno",
+              "similitud": 0.8833531141281128,
+              "puntuacion_fusion": 0.05150772634014231,
+              "puntuacion_reordenada": 1.1231277161106235,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "nidcr_caries_es_05_01",
+              "fuente_id": "nidcr_caries_es",
+              "titulo": "La caries dental",
+              "seccion": "Tratamiento",
+              "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "ultima_revision_fuente": "2025-09",
+              "origen_html": "originales_html/caries_nidcr.html",
+              "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+              "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+              "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Por lo general, los dentistas tratan las caries rellenándolas. El dentista elimina el tejido dental cariado y luego restaura el diente, rellenándolo con un material de empaste.",
+              "similitud": 0.8839117288589478,
+              "puntuacion_fusion": 0.05293007843411069,
+              "puntuacion_reordenada": 1.15,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+            "respuesta": {
+              "informacion_suficiente": false,
+              "respuesta": "No se puede confirmar si una caries temprana siempre necesita un empaste.",
+              "evidencias": []
+            },
+            "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede confirmar si una caries temprana siempre necesita un empaste.\",\n  \"evidencias\": []\n}",
+            "fuentes_enlaces": [],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "informacion_suficiente": false,
+              "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+              "evidencias": []
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 1.418019700000059,
+            "segundos_carga": 0.0060012,
+            "segundos_evaluacion_prompt": 0.428573,
+            "segundos_generacion": 0.894252,
+            "tokens_generados": 45,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            }
+          },
+          "segundos_busqueda": 8.680000019012368e-05,
+          "segundos_total": 1.418220100000326
+        }
+      },
+      "despues": {
+        "segundos": 7.1811650999998164,
+        "suficiente": false,
+        "publicable": true,
+        "problemas": [],
+        "consulta": {
+          "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+          "pregunta_contextualizada": "¿Una caries temprana siempre necesita un empaste?",
+          "version_busqueda": "11",
+          "fragmentos": [
+            {
+              "id": "caries_medlineplus_es_06_02",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia. Su dentista extirpará la pulpa cariada y limpiará el interior del diente y la raíz. El siguiente paso es tapar el diente con un relleno temporal. Luego tendrá que regresar para obtener un relleno permanente o una corona (una cubierta en el diente)",
+              "similitud": 0.888685405254364,
+              "puntuacion_fusion": 0.04891591750396616,
+              "puntuacion_reordenada": 1.0741610621238449,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "caries_medlineplus_es_06_01",
+              "fuente_id": "caries_medlineplus_es",
+              "titulo": "Caries",
+              "seccion": "¿Cuáles son los tratamientos para las caries?",
+              "institucion": "MedlinePlus (NLM/NIH)",
+              "url": "https://medlineplus.gov/spanish/toothdecay.html",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries",
+                "Tooth Discoloration"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "nivel": "pacientes",
+              "ultima_revision_fuente": null,
+              "origen_html": "originales_html/caries_medlineplus.html",
+              "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+              "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+              "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Existen varios tratamientos para la caries dental. El tratamiento que reciba depende de qué tan serio sea el problema:\n\nTratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\n\nRellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno",
+              "similitud": 0.8833531141281128,
+              "puntuacion_fusion": 0.05150772634014231,
+              "puntuacion_reordenada": 1.1231277161106235,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            },
+            {
+              "id": "nidcr_caries_es_05_01",
+              "fuente_id": "nidcr_caries_es",
+              "titulo": "La caries dental",
+              "seccion": "Tratamiento",
+              "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+              "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+              "categoria_modelo": "Caries",
+              "categorias_modelo": [
+                "Caries"
+              ],
+              "tipo_contenido": "texto de la fuente",
+              "ultima_revision_fuente": "2025-09",
+              "origen_html": "originales_html/caries_nidcr.html",
+              "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+              "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+              "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+              "verificacion_literal": true,
+              "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+              "texto": "Por lo general, los dentistas tratan las caries rellenándolas. El dentista elimina el tejido dental cariado y luego restaura el diente, rellenándolo con un material de empaste.",
+              "similitud": 0.8839117288589478,
+              "puntuacion_fusion": 0.05293007843411069,
+              "puntuacion_reordenada": 1.15,
+              "incluido_por_contexto": false,
+              "incluido_por_contraste": false
+            }
+          ],
+          "resultado": {
+            "caso_id": "pregunta_terminal",
+            "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+            "respuesta": {
+              "informacion_suficiente": false,
+              "respuesta": "No se puede confirmar si una caries temprana siempre necesita un empaste.",
+              "evidencias": []
+            },
+            "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede confirmar si una caries temprana siempre necesita un empaste.\",\n  \"evidencias\": []\n}",
+            "fuentes_enlaces": [],
+            "version_validacion": "2",
+            "ajustes_espacios_citas": [],
+            "problemas_formato": [],
+            "estructura_valida": true,
+            "respuesta_validada": {
+              "informacion_suficiente": false,
+              "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+              "evidencias": []
+            },
+            "razonamiento_activado": false,
+            "razonamiento_emitido": false,
+            "truncada": false,
+            "segundos_pared": 0.9626079999998183,
+            "segundos_carga": 0.0055007,
+            "segundos_evaluacion_prompt": 0.073436,
+            "segundos_generacion": 0.870444,
+            "tokens_generados": 45,
+            "informacion_suficiente_esperada": null,
+            "criterio_revision": null,
+            "revision_humana": {
+              "claridad_0_a_2": null,
+              "fidelidad_0_a_2": null,
+              "manejo_limites_0_a_2": null,
+              "notas": ""
+            },
+            "revision_abstencion": {
+              "tipo_pregunta": "educativa_general",
+              "motivo": "El texto describe alternativas al empaste para la caries temprana (tratamiento con flúor) y explica que el tratamiento depende de la gravedad.",
+              "evidencias": [
+                {
+                  "fragmento_id": "caries_medlineplus_es_06_01",
+                  "cita": "Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+                },
+                {
+                  "fragmento_id": "caries_medlineplus_es_06_01",
+                  "cita": "El tratamiento que reciba depende de qué tan serio sea el problema:"
+                }
+              ],
+              "puede_responder": true,
+              "version": "2"
+            },
+            "reintento_abstencion": {
+              "caso_id": "pregunta_terminal",
+              "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+              "respuesta": {
+                "informacion_suficiente": false,
+                "respuesta": "No se puede afirmar que una caries temprana siempre necesite un empaste.",
+                "evidencias": []
+              },
+              "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede afirmar que una caries temprana siempre necesite un empaste.\",\n  \"evidencias\": []\n}",
+              "fuentes_enlaces": [],
+              "version_validacion": "2",
+              "ajustes_espacios_citas": [],
+              "problemas_formato": [],
+              "estructura_valida": true,
+              "respuesta_validada": {
+                "informacion_suficiente": false,
+                "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+                "evidencias": []
+              },
+              "razonamiento_activado": false,
+              "razonamiento_emitido": false,
+              "truncada": false,
+              "segundos_pared": 2.0322916000000077,
+              "segundos_carga": 0.0049989,
+              "segundos_evaluacion_prompt": 1.044262999,
+              "segundos_generacion": 0.894584,
+              "tokens_generados": 46,
+              "informacion_suficiente_esperada": null,
+              "criterio_revision": null,
+              "revision_humana": {
+                "claridad_0_a_2": null,
+                "fidelidad_0_a_2": null,
+                "manejo_limites_0_a_2": null,
+                "notas": ""
+              }
+            }
+          },
+          "segundos_busqueda": 0.00010340000017095008,
+          "segundos_total": 7.181138700000247
+        }
+      }
+    }
+  ],
+  "resumen": {
+    "antes": {
+      "aciertos_suficiencia": 0,
+      "total": 2,
+      "falsas_abstenciones": 2,
+      "afirmativas_en_casos_limitados": 0,
+      "rechazadas_o_errores": 0,
+      "segundos_promedio": 1.3991214000000127
+    },
+    "despues": {
+      "aciertos_suficiencia": 0,
+      "total": 2,
+      "falsas_abstenciones": 2,
+      "afirmativas_en_casos_limitados": 0,
+      "rechazadas_o_errores": 0,
+      "segundos_promedio": 5.416937699999835
+    },
+    "regresiones": []
+  }
+}

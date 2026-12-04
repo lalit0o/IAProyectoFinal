@@ -1,0 +1,1334 @@
+{
+  "alcance": "Recuperación E5 real; no generación ni validación clínica.",
+  "registros": [
+    {
+      "id": "I01",
+      "antes": [
+        "caries_medlineplus_es_01_01",
+        "nidcr_caries_es_01_01",
+        "nidcr_caries_es_01_02"
+      ],
+      "despues": [
+        "caries_medlineplus_es_01_01",
+        "nidcr_caries_es_01_01",
+        "nidcr_caries_es_01_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I02",
+      "antes": [
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_06_01",
+        "nidcr_caries_es_05_01"
+      ],
+      "despues": [
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_06_01",
+        "nidcr_caries_es_05_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I03",
+      "antes": [
+        "nidcr_caries_es_03_01",
+        "caries_medlineplus_es_04_01",
+        "empastes_nidcr_es_02_03"
+      ],
+      "despues": [
+        "nidcr_caries_es_03_01",
+        "caries_medlineplus_es_04_01",
+        "empastes_nidcr_es_02_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I04",
+      "antes": [
+        "nidcr_caries_es_02_02",
+        "decoloracion_scielo_2018_es_01_15",
+        "empastes_nidcr_es_02_01"
+      ],
+      "despues": [
+        "nidcr_caries_es_02_02",
+        "decoloracion_scielo_2018_es_01_15",
+        "empastes_nidcr_es_02_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I05",
+      "antes": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_05"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_05"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I06",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_01_01",
+        "enfermedad_encias_nidcr_es_01_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_01_01",
+        "enfermedad_encias_nidcr_es_01_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I07",
+      "antes": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I08",
+      "antes": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I09",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_01_01",
+        "enfermedad_encias_nidcr_es_02_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_01_01",
+        "enfermedad_encias_nidcr_es_02_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I10",
+      "antes": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_05_02",
+        "enfermedad_encias_nidcr_es_05_01"
+      ],
+      "despues": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_05_02",
+        "enfermedad_encias_nidcr_es_05_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I11",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I12",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I13",
+      "antes": [
+        "agenesias_scielo_2004_es_05_19",
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_04_08"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_19",
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_04_08"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I14",
+      "antes": [
+        "agenesias_scielo_2004_es_05_19",
+        "agenesias_scielo_2004_es_05_08",
+        "agenesias_scielo_2004_es_04_06"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_19",
+        "agenesias_scielo_2004_es_05_08",
+        "agenesias_scielo_2004_es_04_06"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I15",
+      "antes": [
+        "agenesia_prevalencia_editorial_2020_es_01_03",
+        "agenesias_scielo_2004_es_04_08",
+        "agenesias_scielo_2004_es_05_19"
+      ],
+      "despues": [
+        "agenesia_prevalencia_editorial_2020_es_01_03",
+        "agenesias_scielo_2004_es_04_08",
+        "agenesias_scielo_2004_es_05_19"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I16",
+      "antes": [
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_05_13",
+        "agenesias_scielo_2004_es_06_11"
+      ],
+      "despues": [
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_05_13",
+        "agenesias_scielo_2004_es_06_11"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I17",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09",
+        "caries_medlineplus_es_02_03"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09",
+        "caries_medlineplus_es_02_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I18",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_57",
+        "decoloracion_scielo_2018_es_04_25",
+        "decoloracion_scielo_2018_es_04_26"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_57",
+        "decoloracion_scielo_2018_es_04_25",
+        "decoloracion_scielo_2018_es_04_26"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I19",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_03",
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_17",
+        "decoloracion_scielo_2018_es_04_15"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_03",
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_17",
+        "decoloracion_scielo_2018_es_04_15"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I20",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_15",
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_15",
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I21",
+      "antes": [
+        "aftas_herpes_nidcr_es_04_03",
+        "aftas_herpes_nidcr_es_01_02",
+        "aftas_herpes_nidcr_es_04_06"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_04_03",
+        "aftas_herpes_nidcr_es_01_02",
+        "aftas_herpes_nidcr_es_04_06"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I22",
+      "antes": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I23",
+      "antes": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_01_03"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_01_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "I24",
+      "antes": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L01",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "aftas_herpes_nidcr_es_02_03",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "aftas_herpes_nidcr_es_02_03",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L02",
+      "antes": [
+        "nidcr_caries_es_04_01",
+        "decoloracion_scielo_2018_es_02_02",
+        "decoloracion_scielo_2018_es_03_07"
+      ],
+      "despues": [
+        "nidcr_caries_es_04_01",
+        "decoloracion_scielo_2018_es_02_02",
+        "decoloracion_scielo_2018_es_03_07"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L03",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_62",
+        "decoloracion_scielo_2018_es_04_63",
+        "higiene_oral_nidcr_es_03_02",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_62",
+        "decoloracion_scielo_2018_es_04_63",
+        "higiene_oral_nidcr_es_03_02",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L04",
+      "antes": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02",
+        "empastes_nidcr_es_03_01"
+      ],
+      "despues": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02",
+        "empastes_nidcr_es_03_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L05",
+      "antes": [
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_06_03",
+        "nidcr_caries_es_05_01"
+      ],
+      "despues": [
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_06_03",
+        "nidcr_caries_es_05_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L06",
+      "antes": [
+        "agenesias_scielo_2004_es_05_22",
+        "agenesias_scielo_2004_es_07_02",
+        "agenesias_scielo_2004_es_05_14"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_22",
+        "agenesias_scielo_2004_es_07_02",
+        "agenesias_scielo_2004_es_05_14"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L07",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L08",
+      "antes": [
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_04_03",
+        "aftas_herpes_nidcr_es_05_03"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_04_03",
+        "aftas_herpes_nidcr_es_05_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L09",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_52",
+        "decoloracion_scielo_2018_es_04_35",
+        "decoloracion_scielo_2018_es_04_41"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_52",
+        "decoloracion_scielo_2018_es_04_35",
+        "decoloracion_scielo_2018_es_04_41"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L10",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "decoloracion_scielo_2018_es_04_34",
+        "decoloracion_scielo_2018_es_04_35",
+        "higiene_oral_nidcr_es_04_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "decoloracion_scielo_2018_es_04_34",
+        "decoloracion_scielo_2018_es_04_35",
+        "higiene_oral_nidcr_es_04_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L11",
+      "antes": [
+        "agenesias_scielo_2004_es_05_19",
+        "agenesia_prevalencia_editorial_2020_es_01_03",
+        "agenesias_scielo_2004_es_04_08"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_19",
+        "agenesia_prevalencia_editorial_2020_es_01_03",
+        "agenesias_scielo_2004_es_04_08"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "L12",
+      "antes": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_05_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_05_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T01",
+      "antes": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02"
+      ],
+      "despues": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T02",
+      "antes": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_01_01",
+        "aftas_herpes_nidcr_es_01_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_01_01",
+        "aftas_herpes_nidcr_es_01_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T03",
+      "antes": [
+        "agenesia_prevalencia_editorial_2020_es_01_03",
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_04_08"
+      ],
+      "despues": [
+        "agenesia_prevalencia_editorial_2020_es_01_03",
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_04_08"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T04",
+      "antes": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_05_02",
+        "enfermedad_encias_nidcr_es_05_01"
+      ],
+      "despues": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_05_02",
+        "enfermedad_encias_nidcr_es_05_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T05",
+      "antes": [
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_05",
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_05",
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T06",
+      "antes": [
+        "higiene_oral_nidcr_es_02_01",
+        "decoloracion_scielo_2018_es_01_03",
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_17"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_02_01",
+        "decoloracion_scielo_2018_es_01_03",
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_17"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T07",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_12",
+        "enfermedad_encias_nidcr_es_01_02"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_12",
+        "enfermedad_encias_nidcr_es_01_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T08",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T09",
+      "antes": [
+        "nidcr_caries_es_06_01",
+        "nidcr_caries_es_06_05",
+        "caries_medlineplus_es_07_01",
+        "caries_medlineplus_es_07_02"
+      ],
+      "despues": [
+        "nidcr_caries_es_06_01",
+        "nidcr_caries_es_06_05",
+        "caries_medlineplus_es_07_01",
+        "caries_medlineplus_es_07_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T10",
+      "antes": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T11",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09",
+        "agenesias_scielo_2004_es_04_01",
+        "decoloracion_scielo_2018_es_01_13"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09",
+        "agenesias_scielo_2004_es_04_01",
+        "decoloracion_scielo_2018_es_01_13"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "T12",
+      "antes": [
+        "higiene_oral_nidcr_es_03_01",
+        "enfermedad_encias_nidcr_es_01_01",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_01",
+        "enfermedad_encias_nidcr_es_01_01",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "C01",
+      "antes": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02"
+      ],
+      "despues": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "C02",
+      "antes": [
+        "nidcr_caries_es_06_01",
+        "nidcr_caries_es_06_05",
+        "nidcr_caries_es_01_01"
+      ],
+      "despues": [
+        "nidcr_caries_es_06_01",
+        "nidcr_caries_es_06_05",
+        "nidcr_caries_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "C03",
+      "antes": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_01_01",
+        "aftas_herpes_nidcr_es_01_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_01_01",
+        "aftas_herpes_nidcr_es_01_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "C04",
+      "antes": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_05_02",
+        "enfermedad_encias_nidcr_es_05_03"
+      ],
+      "despues": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_05_02",
+        "enfermedad_encias_nidcr_es_05_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "C05",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_25",
+        "decoloracion_scielo_2018_es_04_26",
+        "decoloracion_scielo_2018_es_04_69"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_16",
+        "decoloracion_scielo_2018_es_01_17",
+        "decoloracion_scielo_2018_es_01_18",
+        "decoloracion_scielo_2018_es_04_25",
+        "decoloracion_scielo_2018_es_04_26",
+        "decoloracion_scielo_2018_es_04_69"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "C06",
+      "antes": [
+        "agenesias_scielo_2004_es_05_24",
+        "agenesias_scielo_2004_es_05_19",
+        "agenesia_prevalencia_editorial_2020_es_01_03"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_24",
+        "agenesias_scielo_2004_es_05_19",
+        "agenesia_prevalencia_editorial_2020_es_01_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "A01",
+      "antes": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02"
+      ],
+      "despues": [
+        "nidcr_caries_es_05_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "A02",
+      "antes": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_03",
+        "higiene_oral_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "A03",
+      "antes": [
+        "nidcr_caries_es_06_03",
+        "higiene_oral_nidcr_es_03_02",
+        "higiene_oral_nidcr_es_05_01"
+      ],
+      "despues": [
+        "nidcr_caries_es_06_03",
+        "higiene_oral_nidcr_es_03_02",
+        "higiene_oral_nidcr_es_05_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "A04",
+      "antes": [
+        "agenesias_scielo_2004_es_05_23",
+        "agenesias_scielo_2004_es_07_10",
+        "agenesias_scielo_2004_es_05_14"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_23",
+        "agenesias_scielo_2004_es_07_10",
+        "agenesias_scielo_2004_es_05_14"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "A05",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_34",
+        "decoloracion_scielo_2018_es_04_35",
+        "higiene_oral_nidcr_es_02_05",
+        "decoloracion_scielo_2018_es_04_37"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_34",
+        "decoloracion_scielo_2018_es_04_35",
+        "higiene_oral_nidcr_es_02_05",
+        "decoloracion_scielo_2018_es_04_37"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "A06",
+      "antes": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_02_03",
+        "aftas_herpes_nidcr_es_08_01"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_02_03",
+        "aftas_herpes_nidcr_es_08_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R01",
+      "antes": [
+        "caries_medlineplus_es_02_03",
+        "decoloracion_scielo_2018_es_01_14",
+        "empastes_nidcr_es_02_02"
+      ],
+      "despues": [
+        "caries_medlineplus_es_02_03",
+        "decoloracion_scielo_2018_es_01_14",
+        "empastes_nidcr_es_02_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R02",
+      "antes": [
+        "nidcr_caries_es_03_01",
+        "caries_medlineplus_es_04_01",
+        "nidcr_caries_es_01_01"
+      ],
+      "despues": [
+        "nidcr_caries_es_03_01",
+        "caries_medlineplus_es_04_01",
+        "nidcr_caries_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R03",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R04",
+      "antes": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "despues": [
+        "enfermedad_encias_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R05",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "higiene_oral_nidcr_es_03_01",
+        "enfermedad_encias_nidcr_es_02_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "higiene_oral_nidcr_es_03_01",
+        "enfermedad_encias_nidcr_es_02_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R06",
+      "antes": [
+        "higiene_oral_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_02_04",
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_05"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_02_01",
+        "higiene_oral_nidcr_es_02_04",
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_05"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R07",
+      "antes": [
+        "agenesias_scielo_2004_es_05_19",
+        "decoloracion_scielo_2018_es_01_13",
+        "agenesias_scielo_2004_es_05_09"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_19",
+        "decoloracion_scielo_2018_es_01_13",
+        "agenesias_scielo_2004_es_04_01"
+      ],
+      "cambio": true
+    },
+    {
+      "id": "R08",
+      "antes": [
+        "agenesias_scielo_2004_es_05_23",
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_04_06"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_23",
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesias_scielo_2004_es_04_06"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R09",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09",
+        "decoloracion_scielo_2018_es_01_03",
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_14",
+        "decoloracion_scielo_2018_es_04_15"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_08",
+        "decoloracion_scielo_2018_es_04_09",
+        "decoloracion_scielo_2018_es_01_03",
+        "decoloracion_scielo_2018_es_01_04",
+        "decoloracion_scielo_2018_es_04_14",
+        "decoloracion_scielo_2018_es_04_15"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R10",
+      "antes": [
+        "decoloracion_scielo_2018_es_03_02",
+        "decoloracion_scielo_2018_es_03_04",
+        "decoloracion_scielo_2018_es_01_13"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_03_02",
+        "decoloracion_scielo_2018_es_03_04",
+        "decoloracion_scielo_2018_es_01_13"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R11",
+      "antes": [
+        "aftas_herpes_nidcr_es_04_04",
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_01_03"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_04_04",
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_01_03"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R12",
+      "antes": [
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_05_01"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_08_01",
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_05_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R13",
+      "antes": [
+        "aftas_herpes_nidcr_es_04_05",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_02_04"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_04_05",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_02_04"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R14",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_12",
+        "decoloracion_scielo_2018_es_04_42",
+        "nidcr_caries_es_03_01"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_12",
+        "decoloracion_scielo_2018_es_04_42",
+        "nidcr_caries_es_03_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R15",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_06_02"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_06_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R16",
+      "antes": [
+        "agenesias_scielo_2004_es_05_19",
+        "aftas_herpes_nidcr_es_08_01",
+        "agenesias_scielo_2004_es_04_09"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_19",
+        "aftas_herpes_nidcr_es_08_01",
+        "agenesias_scielo_2004_es_04_09"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R17",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_41",
+        "decoloracion_scielo_2018_es_04_51",
+        "decoloracion_scielo_2018_es_04_35"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_41",
+        "decoloracion_scielo_2018_es_04_51",
+        "decoloracion_scielo_2018_es_04_35"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R18",
+      "antes": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_04_04",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_01_03",
+        "aftas_herpes_nidcr_es_04_04",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R19",
+      "antes": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01",
+        "enfermedad_encias_nidcr_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R20",
+      "antes": [
+        "agenesias_scielo_2004_es_05_15",
+        "agenesias_scielo_2004_es_05_16",
+        "agenesias_scielo_2004_es_05_13",
+        "agenesias_scielo_2004_es_07_10"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_05_15",
+        "agenesias_scielo_2004_es_05_16",
+        "agenesias_scielo_2004_es_05_13",
+        "agenesias_scielo_2004_es_07_10"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R21",
+      "antes": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_02",
+        "agenesia_prevalencia_editorial_2020_es_01_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_03_01",
+        "higiene_oral_nidcr_es_03_02",
+        "agenesia_prevalencia_editorial_2020_es_01_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R22",
+      "antes": [
+        "nidcr_caries_es_01_01",
+        "caries_medlineplus_es_06_01",
+        "caries_medlineplus_es_06_02",
+        "caries_medlineplus_es_01_01"
+      ],
+      "despues": [
+        "nidcr_caries_es_01_01",
+        "empastes_nidcr_es_02_01",
+        "caries_medlineplus_es_01_01"
+      ],
+      "cambio": true
+    },
+    {
+      "id": "R23",
+      "antes": [
+        "decoloracion_scielo_2018_es_01_04",
+        "aftas_herpes_nidcr_es_01_03",
+        "decoloracion_scielo_2018_es_04_25",
+        "decoloracion_scielo_2018_es_04_26"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_01_04",
+        "aftas_herpes_nidcr_es_01_03",
+        "decoloracion_scielo_2018_es_04_25",
+        "decoloracion_scielo_2018_es_04_26"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R24",
+      "antes": [
+        "aftas_herpes_nidcr_es_04_06",
+        "aftas_herpes_nidcr_es_04_03",
+        "aftas_herpes_nidcr_es_02_01"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_04_06",
+        "aftas_herpes_nidcr_es_04_03",
+        "aftas_herpes_nidcr_es_02_01"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R25",
+      "antes": [
+        "nidcr_caries_es_06_01",
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_02",
+        "caries_medlineplus_es_07_01",
+        "caries_medlineplus_es_07_02"
+      ],
+      "despues": [
+        "nidcr_caries_es_06_01",
+        "higiene_oral_nidcr_es_04_01",
+        "higiene_oral_nidcr_es_04_02",
+        "caries_medlineplus_es_07_01",
+        "caries_medlineplus_es_07_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R26",
+      "antes": [
+        "decoloracion_scielo_2018_es_04_38",
+        "decoloracion_scielo_2018_es_04_07",
+        "decoloracion_scielo_2018_es_04_22"
+      ],
+      "despues": [
+        "decoloracion_scielo_2018_es_04_38",
+        "decoloracion_scielo_2018_es_04_07",
+        "decoloracion_scielo_2018_es_04_22"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R27",
+      "antes": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_05_01",
+        "aftas_herpes_nidcr_es_05_03",
+        "aftas_herpes_nidcr_es_03_02"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R28",
+      "antes": [
+        "aftas_herpes_nidcr_es_04_05",
+        "higiene_oral_nidcr_es_03_03",
+        "enfermedad_encias_nidcr_es_04_04"
+      ],
+      "despues": [
+        "aftas_herpes_nidcr_es_04_05",
+        "higiene_oral_nidcr_es_03_03",
+        "enfermedad_encias_nidcr_es_04_04"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R29",
+      "antes": [
+        "agenesias_scielo_2004_es_07_10",
+        "agenesias_scielo_2004_es_07_08",
+        "agenesias_scielo_2004_es_07_09",
+        "agenesias_scielo_2004_es_05_22"
+      ],
+      "despues": [
+        "agenesias_scielo_2004_es_07_10",
+        "agenesias_scielo_2004_es_07_08",
+        "agenesias_scielo_2004_es_07_09",
+        "agenesias_scielo_2004_es_05_22"
+      ],
+      "cambio": false
+    },
+    {
+      "id": "R30",
+      "antes": [
+        "higiene_oral_nidcr_es_02_05",
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01"
+      ],
+      "despues": [
+        "higiene_oral_nidcr_es_02_05",
+        "higiene_oral_nidcr_es_03_02",
+        "enfermedad_encias_nidcr_es_02_01"
+      ],
+      "cambio": false
+    }
+  ],
+  "cambiados": [
+    "R07",
+    "R22"
+  ]
+}

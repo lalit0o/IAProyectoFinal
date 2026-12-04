@@ -1,0 +1,112 @@
+{
+  "plan": "PT-RAG-001",
+  "casos": [
+    "CP-28",
+    "CP-29"
+  ],
+  "fecha": "2026-12-04T00:36:19.627Z",
+  "alcance": "Navegador real headless con fetch simulado. No valida respuestas del LLM ni exactitud del clasificador.",
+  "pruebas": [
+    {
+      "id": "CP29-foco",
+      "descripcion": "El chat recibe foco en la pregunta",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-espera",
+      "descripcion": "Muestra espera y bloquea envío duplicado",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-doble",
+      "descripcion": "Enter repetido no duplica la petición",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-reabrir",
+      "descripcion": "Cerrar/reabrir conserva petición pendiente",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-fuentes",
+      "descripcion": "Muestra enlaces seguros y evidencias",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-citas",
+      "descripcion": "Puede desplegar las citas de respaldo",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-tab",
+      "descripcion": "Tab lleva al botón Enviar o permanece dentro del diálogo",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-shift-tab",
+      "descripcion": "Shift+Tab desde el primer control mantiene el foco dentro",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-restauracion",
+      "descripcion": "Al cerrar se restaura un foco útil",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-error",
+      "descripcion": "Error HTTP conserva el texto para reintentar",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-reintento",
+      "descripcion": "Un reintento correcto elimina el error",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-json",
+      "descripcion": "El error no JSON se explica sin detalles técnicos",
+      "aprobado": false,
+      "observado": false
+    },
+    {
+      "id": "CP28-nueva-categoria",
+      "descripcion": "Cambiar resultado reinicia historial y usa categoría nueva",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP28-cancelar",
+      "descripcion": "Cambiar imagen cancela el chat pendiente",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-movil",
+      "descripcion": "Diálogo y entrada caben en pantalla estrecha",
+      "aprobado": true,
+      "observado": true
+    },
+    {
+      "id": "CP29-js",
+      "descripcion": "Sin excepciones JavaScript no controladas",
+      "aprobado": true,
+      "observado": []
+    }
+  ],
+  "erroresJS": [],
+  "resumen": {
+    "ejecutadas": 16,
+    "fallidas": 1
+  }
+}

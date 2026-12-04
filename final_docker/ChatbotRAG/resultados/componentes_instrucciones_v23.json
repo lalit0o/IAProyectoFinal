@@ -1,0 +1,862 @@
+{
+  "plan": "PT-RAG-001",
+  "modo": "unitarios",
+  "fecha_utc": "2026-12-04T06:48:54.721893+00:00",
+  "corpus_sha256": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "codigo_sha256": {
+    "final_docker\\ChatbotRAG\\chat_terminal.py": "7b1ec235ff1850998b3e066f6060ec06d4dcb59ad947ebadcd57e3f3add0e336",
+    "final_docker\\ChatbotRAG\\comparar_generacion.py": "0a7eea43b3f10390d6b594909a6507da4061ac2ebee0a8dcdaab109a73a5c6f9",
+    "final_docker\\ChatbotRAG\\verificar_respaldo.py": "e226b367709fe6130e40370ae597ae74a5161f295a96c18f2fcaba3355ef09b3",
+    "Backend\\chat.py": "84d61303c6d4dc62f960d1e01043d733a4300b241d2c5744033f01ced078af07"
+  },
+  "pruebas": [
+    {
+      "id": "test_bloque_fuentes.BloqueFuentesTest.test_licencia_editorial_tiene_su_propia_evidencia",
+      "segundos": 0.0030975000008766074,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_bloque_fuentes.BloqueFuentesTest.test_nuevas_fuentes_conservan_contexto_en_fragmentos",
+      "segundos": 0.0034747999998216983,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_bloque_fuentes.BloqueFuentesTest.test_se_conserva_copia_anterior_sin_indexarla",
+      "segundos": 0.007279400000697933,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_bloque_fuentes.BloqueFuentesTest.test_secciones_y_alcance_aprobados",
+      "segundos": 0.005137500000273576,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_bloque_fuentes.BloqueFuentesTest.test_unir_maquetacion_no_reescribe_las_palabras",
+      "segundos": 0.00029069999800412916,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_amplia_formulaciones_de_lesion_inicial_sin_afirmar_reversibilidad",
+      "segundos": 2.307151099998009,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_antecedente_no_desplaza_evidencia_principal_ni_excede_presupuesto",
+      "segundos": 0.021316400001524016,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_buscar_etapa_temprana_no_convierte_una_prescripcion_en_consulta_educativa",
+      "segundos": 0.005644099997880403,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_busqueda_lexica_complementa_comparacion_sin_preseleccionar_ids",
+      "segundos": 0.013344900002266513,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_busqueda_lexica_tambien_apoya_preguntas_sin_comparacion",
+      "segundos": 0.006896799997775815,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_categoria_no_excluye_documentos_de_otras_categorias",
+      "segundos": 0.006533400002808776,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_comparacion_recupera_definiciones_sin_eliminar_subpreguntas",
+      "segundos": 0.003823399998509558,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_confirmacion_de_etiqueta_por_datos_personales_no_llega_al_modelo",
+      "segundos": 0.0040129999979399145,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_conserva_dudas_conceptuales_y_casos_personales_completos",
+      "segundos": 0.003046600002562627,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_consulta_de_reversibilidad_no_afirma_que_se_puede_revertir",
+      "segundos": 0.003683499999169726,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_consulta_sin_etiqueta_recupera_tema_implicito_ajeno_al_resultado",
+      "segundos": 0.004950599999574479,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_contagio_de_lesion_personal_se_abstiene_antes_de_modelos",
+      "segundos": 0.0038884999994479585,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_contexto_largo_no_expulsa_los_tres_fragmentos_principales",
+      "segundos": 0.019948000001022592,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_contexto_no_amplia_fuentes_distintas_por_compartir_titulo",
+      "segundos": 0.004747599999973318,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_contexto_sin_antecedente_conserva_el_ranking_de_lectura",
+      "segundos": 0.006427899999835063,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_contraste_incluye_antecedente_y_respeta_orden_documental",
+      "segundos": 0.0067696000005526,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_decision_individual_no_confunde_prevencion_o_preguntas_para_el_dentista",
+      "segundos": 0.0031722999992780387,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_decision_personal_no_se_publica_como_recomendacion_general",
+      "segundos": 0.0033786999993026257,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_definicion_de_etapa_temprana_busca_descripcion_y_conserva_tratamiento",
+      "segundos": 0.0036720000025525223,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_definicion_general_exige_un_tema_completo_sin_otras_solicitudes",
+      "segundos": 0.004334799999924144,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_definicion_general_se_activa_sin_borrar_pregunta_o_contexto",
+      "segundos": 0.004838299999391893,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_diagnostico_no_bloquea_definiciones_o_preguntas_para_dentista",
+      "segundos": 0.0030365999991772696,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_expansion_de_cuidados_conserva_la_pregunta_original",
+      "segundos": 0.003240800000639865,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_explicacion_de_etiqueta_excluye_fragmentos_ajenos",
+      "segundos": 0.012531500000477536,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_explicacion_sin_documentos_de_categoria_no_usa_otros_temas",
+      "segundos": 0.004399100002046907,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_expresa_etapa_temprana_y_pregunta_de_definicion",
+      "segundos": 0.0034433000000717584,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_incluye_la_otra_fuente_con_criterio_distinto",
+      "segundos": 0.004588099996908568,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_la_consulta_breve_expresa_intencion_sin_inventar_respuesta",
+      "segundos": 0.0033910999991348945,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_no_agrega_empastes_a_consultas_de_sarro",
+      "segundos": 0.0029848999984096736,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_no_muestra_texto_rechazado",
+      "segundos": 0.0030891000023984816,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_pregunta_explicita_puede_cambiar_de_tema",
+      "segundos": 0.003334999997605337,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_prevencion_prioriza_tema_y_cuidados_sobre_otro_tema",
+      "segundos": 0.012961700002051657,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_prevencion_recupera_inicio_de_la_misma_seccion_sin_alterar_texto",
+      "segundos": 0.012623899998288834,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_que_es_lo_que_tengo_no_se_responde_como_diagnostico",
+      "segundos": 0.004134400001930771,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_rechaza_corpus_con_sintesis",
+      "segundos": 0.010761400000774302,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_rechaza_preguntas_vacias_y_largas",
+      "segundos": 0.014758500001335051,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_recupera_candidatos_de_las_dos_formulaciones",
+      "segundos": 0.005561699999816483,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_recupera_continuacion_de_una_oracion_cortada",
+      "segundos": 0.014222900001186645,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_recupera_top_tres_y_los_envia_a_qwen",
+      "segundos": 0.004829500001505949,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_referencia_al_resultado_usa_la_categoria_sin_inventar_respuesta",
+      "segundos": 0.003120899997156812,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_relevancias_de_evaluacion_solo_referencian_fragmentos_existentes",
+      "segundos": 0.006604500002140412,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_chat_terminal.ChatTerminalTest.test_reserva_candidato_de_etapa_inicial_aunque_otras_consultas_no_lo_recuperen",
+      "segundos": 0.005092100000183564,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_corpus_dental.CorpusDentalTest.test_ejercicios_anteriores_conservan_ids_y_texto",
+      "segundos": 0.003429899999900954,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_corpus_dental.CorpusDentalTest.test_fuentes_no_verificadas_no_se_indexan",
+      "segundos": 0.0033201000005647074,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_corpus_dental.CorpusDentalTest.test_fuentes_y_categorias",
+      "segundos": 0.039344699998764554,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_corpus_dental.CorpusDentalTest.test_originales_y_extracciones_conservan_sus_hashes",
+      "segundos": 0.03619999999864376,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_depuracion_indice.DepuracionIndiceTest.test_bibliografia_no_se_confunde_con_explicacion",
+      "segundos": 0.0002440999996906612,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_depuracion_indice.DepuracionIndiceTest.test_bibliografia_sin_encabezado_markdown",
+      "segundos": 6.38999990769662e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_depuracion_indice.DepuracionIndiceTest.test_corpus_activo_no_contiene_descargas_ni_secciones_bibliograficas",
+      "segundos": 0.003041500000108499,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_depuracion_indice.DepuracionIndiceTest.test_excluye_descargas_conservando_explicacion_literal",
+      "segundos": 7.499999992433004e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_depuracion_indice.DepuracionIndiceTest.test_tarjeta_completa_se_excluye_sin_recortar_texto_clinico",
+      "segundos": 0.008054999998421408,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_limites_solicitud.LimitesSolicitudTest.test_generacion_y_revision_comparten_el_tiempo_restante",
+      "segundos": 0.0006342000015138183,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_limites_solicitud.LimitesSolicitudTest.test_json_del_proveedor_no_se_confunde_con_entrada_invalida",
+      "segundos": 0.00018960000306833535,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_limites_solicitud.LimitesSolicitudTest.test_no_inicia_otra_llamada_cuando_se_agota_el_presupuesto",
+      "segundos": 0.00024510000002919696,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_limites_solicitud.LimitesSolicitudTest.test_presupuesto_se_restablece_para_la_siguiente_peticion",
+      "segundos": 0.00036019999970449135,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_cambio_de_tema_no_borra_subpreguntas_del_generador_ni_del_revisor",
+      "segundos": 0.0004422999991220422,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_conserva_ambos_terminos_al_comparar_herpes_y_aftas",
+      "segundos": 3.6699999327538535e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_generador_y_revisor_reciben_la_solicitud_compuesta_completa",
+      "segundos": 0.0005734000005759299,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_no_cambia_herpes_labial_por_aftas_por_compartir_categoria",
+      "segundos": 3.550000110408291e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_no_reformula_una_decision_personal_como_opciones_generales",
+      "segundos": 3.5000000934815034e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_preserva_farmaco_y_dosis_aunque_no_se_escriba_la_palabra_dosis",
+      "segundos": 4.0499999158782884e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_preserva_solicitud_de_confirmar_un_diagnostico_por_foto",
+      "segundos": 3.2599997211946175e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_preserva_solicitud_explicita_de_dosis",
+      "segundos": 3.220000144210644e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_preserva_subpregunta_de_precio_en_caries_temprana",
+      "segundos": 3.8899997889529914e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_reformulacion_compuesta.ReformulacionCompuestaTest.test_preserva_subpregunta_de_precio_en_comparacion_conceptual",
+      "segundos": 3.8800000766059384e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_comparacion_antes_despues_puede_desactivar_solo_segunda_lectura",
+      "segundos": 0.000374700000975281,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_experimento_permanece_desactivado_por_defecto",
+      "segundos": 0.0003588999970816076,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_reintento_conserva_pregunta_y_necesita_revision_final",
+      "segundos": 0.0005397999993874691,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_reintento_invalido_o_negativo_no_entra_en_bucle",
+      "segundos": 0.0009706999990157783,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_respuestas_positivas_y_decisiones_personales_no_revisan_abstencion",
+      "segundos": 0.0004918000013276469,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_revision_invalida_conserva_abstencion",
+      "segundos": 0.0003620999996201135,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_revision_negativa_no_reintenta",
+      "segundos": 0.0004534999970928766,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_revisor_exige_tipo_general_y_citas_literales",
+      "segundos": 0.0009907999992719851,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_revisor_final_rechaza_y_se_conserva_abstencion_inicial",
+      "segundos": 0.0007863999999244697,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_revisor_valido_y_revisor_truncado",
+      "segundos": 0.00035539999953471124,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_abstencion.RevisionAbstencionTest.test_timeout_no_se_convierte_en_reintento_o_abstencion_silenciosa",
+      "segundos": 0.000926900000195019,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_correccion_de_formato_tambien_puede_rechazar",
+      "segundos": 0.0002516000022296794,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_dos_formatos_invalidos_no_se_publican",
+      "segundos": 0.00024960000155260786,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_error_del_revisor_no_deja_pasar_respuesta",
+      "segundos": 0.000563599998713471,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_generador_y_revisor_reciben_la_misma_pregunta_contextualizada",
+      "segundos": 0.0009618000003683846,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_no_reintenta_abstencion_valida_ni_entra_en_bucle_por_formato",
+      "segundos": 0.0009274999974877574,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_no_reintenta_un_rechazo_valido",
+      "segundos": 0.00017069999739760533,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_no_revisa_abstencion",
+      "segundos": 0.00045899999895482324,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_rechaza_revisor_truncado_o_formato_invalido",
+      "segundos": 0.00046379999912460335,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_rechazo_no_expone_explicacion_ni_fuentes",
+      "segundos": 0.000405700000555953,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_reintenta_formato_contradictorio_sin_aceptarlo_automaticamente",
+      "segundos": 0.00017179999849759042,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_reintenta_formato_una_vez_y_sigue_revisando_el_respaldo",
+      "segundos": 0.00044350000098347664,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_reintento_recibe_candidata_invalida_como_dato_y_conserva_pregunta",
+      "segundos": 0.0007246999994094949,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_revision_respaldo.RevisionRespaldoTest.test_revisor_acepta_y_conserva_respuesta",
+      "segundos": 0.0004033999975945335,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_cita_restaurada_no_elude_la_segunda_revision",
+      "segundos": 0.0006561999980476685,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_cita_restaurada_no_hace_publica_generacion_truncada",
+      "segundos": 0.00021390000256360509,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_citas_del_esquema_de_reintento_son_literales_y_no_vienen_del_intento_invalido",
+      "segundos": 0.0002117000003636349,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_no_acepta_negacion_alterada_palabras_reordenadas_ni_homoglifos",
+      "segundos": 0.000732399999833433,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_proveedor_que_ignora_esquema_sigue_bloqueado_por_validacion",
+      "segundos": 0.00032780000037746504,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_restauracion_resiste_espacios_y_saltos_unicode_sin_tocar_la_fuente",
+      "segundos": 0.000537899999471847,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_robustez_citas.CitasRobustezTest.test_una_cita_restaurable_no_oculta_otra_inventada",
+      "segundos": 0.00016490000052726828,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_abstencion_breve_y_sin_evidencias",
+      "segundos": 5.579999924520962e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_abstencion_no_expone_detalles_agregados_por_el_modelo",
+      "segundos": 0.00020789999689441174,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_cita_de_otro_fragmento",
+      "segundos": 2.8699996619252488e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_cita_literal",
+      "segundos": 4.160000025876798e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_cita_modificada",
+      "segundos": 2.89999989036005e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_generacion_entrega_la_cita_literal_y_guarda_original_para_auditoria",
+      "segundos": 0.00030250000054365955,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_id_ajeno_y_cita_vacia",
+      "segundos": 5.2999999752501026e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_no_repara_palabras_puntuacion_acentos_ni_salta_texto_intermedio",
+      "segundos": 0.0005980999994790182,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_respuesta_truncada_se_rechaza_aunque_el_json_sea_valido",
+      "segundos": 0.00020189999850117601,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_restaura_solo_espacios_del_pasaje_original_y_conserva_la_salida_del_modelo",
+      "segundos": 6.209999992279336e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_restauracion_no_acepta_ids_ajenos_ni_esquemas_invalidos",
+      "segundos": 6.70000008540228e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_salida_invalida_no_se_expone_ni_enlaza",
+      "segundos": 0.00018510000154492445,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_suficiencia_sin_evidencia",
+      "segundos": 2.6300000172341242e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "test_validacion.ValidacionTest.test_tipos_y_campos_invalidos",
+      "segundos": 5.449999662232585e-05,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_abstencion_sin_fuentes_ni_explicacion_alternativa",
+      "segundos": 0.025178899999446003,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_diagnostico_personal_aclara_el_limite_sin_atribuir_falta_de_fuentes",
+      "segundos": 0.005947800000285497,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_distingue_bloqueo_de_respaldo_de_error_de_citas",
+      "segundos": 0.008937099999457132,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_exige_cita_literal_y_segunda_revision",
+      "segundos": 0.009261399998649722,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_indice_reutilizado_actualiza_categoria_en_cada_consulta",
+      "segundos": 0.008099800001218682,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_indisponibilidad_no_filtra_errores_internos_y_libera_bloqueo",
+      "segundos": 0.012119300001359079,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_json_invalido_del_proveedor_devuelve_502_y_libera_bloqueo",
+      "segundos": 0.005279199998767581,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_la_carga_inicial_consume_el_presupuesto_de_la_ruta",
+      "segundos": 0.004969000001437962,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_no_expone_generacion_sin_validar",
+      "segundos": 0.004882499997620471,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_peticion_concurrente_no_cambia_categoria",
+      "segundos": 0.004121300000406336,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_presupuesto_agotado_devuelve_504_y_libera_bloqueo",
+      "segundos": 0.004191700001683785,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_rechaza_entrada_invalida_antes_de_llamar_rag",
+      "segundos": 0.012949699997989228,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat.ChatTest.test_solo_publica_respuesta_validada_y_fuentes_del_corpus",
+      "segundos": 0.005161000000953209,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_caracteres_de_control_se_rechazan_sin_inferencia",
+      "segundos": 0.013826599999447353,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_dos_peticiones_reales_no_mezclan_categorias_y_permiten_reintento",
+      "segundos": 0.012960000000020955,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_espacios_unicode_vacios_se_rechazan_sin_inferencia",
+      "segundos": 0.014957899998989888,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_fuente_con_error_interno_no_se_atribuye_a_la_pregunta_del_usuario",
+      "segundos": 0.00792129999899771,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_predecir_rechaza_imagen_corrupta_y_oculta_errores_internos",
+      "segundos": 5.090319399998407,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_rechazo_de_respaldo_tiene_prioridad_sobre_citas_validas",
+      "segundos": 0.0054053000021667685,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_respuesta_publica_no_expone_trazas_ajustes_o_primer_intento",
+      "segundos": 0.005502100000740029,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_seis_categorias_y_alias_no_arrastran_contexto_previo",
+      "segundos": 0.03266690000236849,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_tipos_invalidos_y_campos_ajenos_no_llegan_al_modelo",
+      "segundos": 0.03578870000274037,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_unicode_legitimo_y_limite_de_longitud_se_conservan",
+      "segundos": 0.012543000000732718,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_url_malformada_en_urlsplit_no_se_atribuye_a_la_pregunta",
+      "segundos": 0.005853999999089865,
+      "resultado": "aprobado",
+      "detalle": null
+    },
+    {
+      "id": "Backend.test_chat_robustez.ContratoRobustezTest.test_urls_no_navegables_se_bloquean",
+      "segundos": 0.018715700000029756,
+      "resultado": "aprobado",
+      "detalle": null
+    }
+  ],
+  "resumen": {
+    "ejecutadas": 140,
+    "fallidas": 0,
+    "errores": 0,
+    "omitidas": 0,
+    "exito": true
+  },
+  "cobertura": "Componentes y contrato simulado; no equivale a HTTP real, interfaz ni juicio clínico."
+}

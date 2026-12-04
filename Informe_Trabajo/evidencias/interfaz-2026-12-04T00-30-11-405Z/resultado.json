@@ -1,0 +1,19 @@
+{
+  "plan": "PT-RAG-001",
+  "casos": [
+    "CP-28",
+    "CP-29"
+  ],
+  "fecha": "2026-12-04T00:30:11.413Z",
+  "alcance": "Navegador real headless con fetch simulado. No valida respuestas del LLM ni exactitud del clasificador.",
+  "pruebas": [
+    {
+      "id": "CP29-foco",
+      "descripcion": "El chat recibe foco en la pregunta",
+      "aprobado": true,
+      "observado": true
+    }
+  ],
+  "erroresJS": [],
+  "error": "Error: No se cumplió: ragTest.llamadas.length===1\n    at until (D:\\IA_ProyectoFinal\\IAProyectoFinal\\Pruebas\\probar_interfaz_rag.cjs:49:127)\n    at async D:\\IA_ProyectoFinal\\IAProyectoFinal\\Pruebas\\probar_interfaz_rag.cjs:96:37"
+}

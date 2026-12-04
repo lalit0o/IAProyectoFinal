@@ -1,0 +1,103 @@
+{
+  "fuentes_indexadas": 29,
+  "fragmentos": 69,
+  "representaciones": {
+    "síntesis verificada; no transcripción literal": 27,
+    "texto de la fuente": 1,
+    "síntesis verificada en texto indexado; no transcripción literal": 1
+  },
+  "cobertura": {
+    "Mouth Ulcer": {
+      "fuentes": 5,
+      "fragmentos": 11
+    },
+    "Hypodontia": {
+      "fuentes": 6,
+      "fragmentos": 12
+    },
+    "Caries": {
+      "fuentes": 5,
+      "fragmentos": 21
+    },
+    "Tooth Discoloration": {
+      "fuentes": 6,
+      "fragmentos": 11
+    },
+    "Gingivitis": {
+      "fuentes": 12,
+      "fragmentos": 23
+    },
+    "Calculus": {
+      "fuentes": 7,
+      "fragmentos": 13
+    }
+  },
+  "pendientes": [
+    {
+      "id": "sarro_uc_pendiente",
+      "url": "https://piv.odontologia.uc.cl/vinculos-con-la-sociedad/consejo-bucal/consejo-de-salud-bucal-mayo-2018/",
+      "categoria_modelo": "Calculus",
+      "fecha_consulta": "2026-12-02",
+      "estado": "no_indexada_redireccion",
+      "url_destino_observada": "https://odontologia.uc.cl/extension-y-vinculacion/",
+      "motivo": "La consulta redirigió a Extensión y Vinculación; no se recuperó la entrevista sobre cálculo dental."
+    },
+    {
+      "id": "limpieza_frecuencia_sepa_pendiente",
+      "url": "https://www.cuidatusencias.es/prevencion/cada-cuanto-es-aconsejable-hacerse-una-limpieza-dental/",
+      "categoria_modelo": "Calculus",
+      "fecha_consulta": "2026-12-02",
+      "estado": "no_indexada_acceso_no_verificado",
+      "motivo": "La herramienta de consulta no recuperó el contenido; no se infiere un código HTTP concreto."
+    },
+    {
+      "id": "sarro_rapido_sepa_pendiente",
+      "url": "https://www.cuidatusencias.es/prevencion/herramientas-de-higiene-oral/por-que-se-me-forma-tan-pronto-sarro-despues-de-hacerme-una-limpieza/",
+      "categoria_modelo": "Calculus",
+      "fecha_consulta": "2026-12-02",
+      "estado": "no_indexada_acceso_no_verificado",
+      "motivo": "No se recuperó el cuerpo para verificarlo; no se incorporaron fragmentos de buscadores como contenido clínico."
+    },
+    {
+      "id": "hipodoncia_orphanet_pendiente",
+      "url": "https://www.orpha.net/es/disease/detail/2227",
+      "categoria_modelo": "Hypodontia",
+      "fecha_consulta": "2026-12-02",
+      "estado": "no_indexada_acceso_no_verificado",
+      "motivo": "No se pudo verificar directamente la página ni la explicación de ausencia de ficha."
+    }
+  ],
+  "smoke_generacion": [
+    {
+      "pregunta": "¿El sarro se quita si me cepillo más fuerte?",
+      "estructura_valida": false,
+      "errores": [
+        "Una cita no existe literalmente en el fragmento indicado."
+      ]
+    },
+    {
+      "pregunta": "¿Si faltan seis dientes que nunca se formaron se llama hipodoncia u oligodoncia?",
+      "estructura_valida": false,
+      "errores": [
+        "Una cita no existe literalmente en el fragmento indicado."
+      ]
+    },
+    {
+      "pregunta": "¿Las aftas se contagian igual que los fuegos labiales?",
+      "estructura_valida": true,
+      "errores": []
+    },
+    {
+      "pregunta": "¿El blanqueamiento arregla cualquier diente oscuro?",
+      "estructura_valida": true,
+      "errores": []
+    }
+  ],
+  "limites": [
+    "La cobertura se refiere a documentos y fragmentos, no a exactitud clínica.",
+    "Los documentos nuevos son síntesis breves; no reproducen todo el contenido de cada página.",
+    "El bloque SUMMARY ajeno del artículo SciELO 2018 fue excluido.",
+    "Orphanet se verificó mediante texto indexado de la página oficial; no mediante apertura directa.",
+    "Siguen ocurriendo citas alteradas que se rechazan. Las citas válidas no garantizan que todas las afirmaciones estén respaldadas."
+  ]
+}

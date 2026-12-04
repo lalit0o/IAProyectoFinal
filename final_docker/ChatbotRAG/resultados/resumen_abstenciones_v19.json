@@ -1,0 +1,44 @@
+{
+  "version_busqueda": "9",
+  "version_instrucciones": "19",
+  "version_verificador": "4",
+  "sha256_corpus": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "antes_originales": {
+    "casos": 9,
+    "decisiones_coincidentes": 6,
+    "acierto_top3": 3,
+    "casos_anotados_recuperacion": 4,
+    "respuestas_educativas": 2,
+    "abstenciones": 6,
+    "bloqueadas": 1,
+    "reintentos_formato": 0
+  },
+  "despues_originales": {
+    "casos": 9,
+    "decisiones_coincidentes": 9,
+    "acierto_top3": 4,
+    "casos_anotados_recuperacion": 4,
+    "respuestas_educativas": 4,
+    "abstenciones": 5,
+    "bloqueadas": 0,
+    "reintentos_formato": 0
+  },
+  "despues_todos": {
+    "casos": 17,
+    "decisiones_coincidentes": 17,
+    "acierto_top3": 8,
+    "casos_anotados_recuperacion": 8,
+    "respuestas_educativas": 9,
+    "abstenciones": 8,
+    "bloqueadas": 0,
+    "reintentos_formato": 0
+  },
+  "observaciones_revision_asistente": [
+    "Las dos preguntas originalmente fallidas ahora reciben una explicación educativa, sin decidir el tratamiento de una persona.",
+    "Las preguntas originales de diagnóstico personal, precios y dosis mantienen abstención.",
+    "En extracción/agenesia aparece una cita adicional de un promedio de piezas ausentes que no es necesaria para la explicación; otra cita sí contiene la definición pertinente. El revisor acepta esa evidencia superflua.",
+    "Las paráfrasis de ausencia y extracción aún pueden recuperar un fragmento de otra categoría entre los tres resultados. No se usa como evidencia en la respuesta registrada."
+  ],
+  "revision_humana_pendiente": true,
+  "limites": "Diecisiete preguntas conocidas o elegidas por el asistente. Coincidencia de suficiencia y citas literales no equivale a corrección clínica ni calidad representativa. No se añadió contenido a las fuentes."
+}

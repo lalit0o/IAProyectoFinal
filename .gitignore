@@ -49,6 +49,7 @@ runs/
 *.log
 outputs/
 results/
+.tmp-*.cjs
 
 # Variables de entorno
 .env

@@ -1,0 +1,31 @@
+{
+  "id": "I13",
+  "pregunta": "¿Qué es la agenesia dental?",
+  "categoria": "Hypodontia",
+  "esperada": true,
+  "publica": {
+    "respuesta": "La agenesia dental es una anomalía que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+    "informacion_suficiente": true,
+    "categoria_modelo": "Hypodontia",
+    "fuentes": [
+      {
+        "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+        "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+        "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+        "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+      }
+    ],
+    "evidencias": [
+      {
+        "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+        "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008)."
+      }
+    ]
+  },
+  "coincide_suficiencia": true,
+  "segundos_busqueda": 0.04413539999950444,
+  "segundos_carga_generador_reportados_por_ollama": 0.0055012,
+  "error": null,
+  "segundos_consulta": 4.971144500001174,
+  "segundos_preparacion_proceso": 27.253418299998884
+}

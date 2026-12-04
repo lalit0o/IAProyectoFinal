@@ -1,0 +1,19 @@
+{
+  "arnes_identico": true,
+  "casos_identicos": true,
+  "antes": {
+    "controles": 19,
+    "satisfactorios": 18
+  },
+  "despues": {
+    "controles": 19,
+    "satisfactorios": 19
+  },
+  "funciones_modificadas": [
+    "api"
+  ],
+  "archivos_modificados": [
+    "final_docker/ChatbotRAG/comparar_generacion.py"
+  ],
+  "limite": "Contrato y transporte sint?ticos; no respuestas cl?nicas ni inferencia real del LLM."
+}

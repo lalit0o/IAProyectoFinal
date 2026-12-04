@@ -1,0 +1,2434 @@
+{
+  "inicio_utc": "2026-12-03T06:50:52.630076+00:00",
+  "version_busqueda": "9",
+  "version_instrucciones": "19",
+  "version_validacion": "2",
+  "version_verificador": "4",
+  "sha256_corpus": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "sha256_codigo": {
+    "chat_terminal.py": "839a5656c61593f5ee6d51e7380c673b7c22f817fa3e42765483c4e996aaec42",
+    "comparar_generacion.py": "7766fc98e263185dfa2608bb8f4d1567e8549cee29435b251586e0f92c753ab7",
+    "verificar_respaldo.py": "8debec9eaf7e7541f0efb8828c4af3a5c0c76dfa9cf5e1ca7873fe094c93a7e6"
+  },
+  "disenos": {
+    "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json": "56a9e95ab9312af1e9c9db015f21ea6bfdd0117502b35046fff1ad36cbfd4e0b"
+  },
+  "limites": "Preguntas diseñadas por agentes, no por pacientes ni muestra independiente. Revisar respuestas y citas.",
+  "casos": [
+    {
+      "criterios": {
+        "id": "cotidiana_01_sin_molestias",
+        "categoria": "Caries",
+        "pregunta": "Si no hay molestias, ¿igual puede estar empezando una caries?",
+        "suficiente": true,
+        "relevantes": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01"
+        ],
+        "criterio": "Explicar que la caries inicial puede no provocar síntomas; no afirmar que el usuario tiene o no tiene caries.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "Si no hay molestias, ¿igual puede estar empezando una caries?",
+        "pregunta_contextualizada": "Si no hay molestias, ¿igual puede estar empezando una caries?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "nidcr_caries_es_03_01",
+            "fuente_id": "nidcr_caries_es",
+            "titulo": "La caries dental",
+            "seccion": "Síntomas",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "ultima_revision_fuente": "2025-09",
+            "origen_html": "originales_html/caries_nidcr.html",
+            "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "En general, la caries dental no provoca síntomas si está en sus inicios. A medida que avanza, puede causar dolor en el diente o sensibilidad en este a los dulces, al calor o al frío. Si el diente se infecta, se puede formar un absceso o bolsa de pus que puede causar dolor, hinchazón de la cara y fiebre.",
+            "similitud": 0.9013488292694092,
+            "puntuacion_fusion": 0.03278688524590164,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_06_01",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuáles son los tratamientos para las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Existen varios tratamientos para la caries dental. El tratamiento que reciba depende de qué tan serio sea el problema:\n\nTratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\n\nRellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno",
+            "similitud": 0.8753207921981812,
+            "puntuacion_fusion": 0.04324996749677923,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_02_04",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuál es la causa de las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Puede aparecer una mancha blanca donde se han perdido minerales. Este es un signo temprano de caries. Es posible que pueda detenerla o revertirla. Su esmalte aún puede repararse a sí mismo si cuida mejor sus dientes y limita los alimentos y bebidas azucarados o almidonados.",
+            "similitud": 0.8783254623413086,
+            "puntuacion_fusion": 0.04548239750445633,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "Si no hay molestias, ¿igual puede estar empezando una caries?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Sí, puede estar empezando una caries sin molestias.",
+            "evidencias": [
+              {
+                "fragmento_id": "nidcr_caries_es_03_01",
+                "cita": "En general, la caries dental no provoca síntomas si está en sus inicios."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Sí, puede estar empezando una caries sin molestias.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"nidcr_caries_es_03_01\",\n      \"cita\": \"En general, la caries dental no provoca síntomas si está en sus inicios.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Sí, puede estar empezando una caries sin molestias.",
+            "evidencias": [
+              {
+                "fragmento_id": "nidcr_caries_es_03_01",
+                "cita": "En general, la caries dental no provoca síntomas si está en sus inicios."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 2.277889500001038,
+          "segundos_carga": 0.0056594,
+          "segundos_evaluacion_prompt": 0.429424,
+          "segundos_generacion": 1.712233,
+          "tokens_generados": 94,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.8672159999987343
+        },
+        "segundos_busqueda": 0.029185100000177044,
+        "segundos_total": 3.17500850000215
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_02_picoteo_dulces",
+        "categoria": "Caries",
+        "pregunta": "¿Por qué estar picando dulces todo el día perjudica los dientes?",
+        "suficiente": true,
+        "relevantes": [
+          "nidcr_caries_es_02_02",
+          "caries_medlineplus_es_02_01"
+        ],
+        "criterio": "Relacionar azúcar, ácidos producidos por bacterias y ataques repetidos al esmalte, sin añadir cantidades o frecuencias inventadas.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Por qué estar picando dulces todo el día perjudica los dientes?",
+        "pregunta_contextualizada": "¿Por qué estar picando dulces todo el día perjudica los dientes?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "nidcr_caries_es_02_02",
+            "fuente_id": "nidcr_caries_es",
+            "titulo": "La caries dental",
+            "seccion": "Causas",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "ultima_revision_fuente": "2025-09",
+            "origen_html": "originales_html/caries_nidcr.html",
+            "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Esto puede suceder si come o bebe a menudo, sobre todo alimentos y bebidas que contienen azúcar y almidones. Los ciclos repetidos de estos \"ataques de ácido\" harán que el esmalte continúe perdiendo minerales. Con el tiempo, el esmalte se debilita y luego se destruye, y esto resulta en una caries.",
+            "similitud": 0.8961565494537354,
+            "puntuacion_fusion": 0.03252247488101534,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "nidcr_caries_es_02_01",
+            "fuente_id": "nidcr_caries_es",
+            "titulo": "La caries dental",
+            "seccion": "Causas",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "ultima_revision_fuente": "2025-09",
+            "origen_html": "originales_html/caries_nidcr.html",
+            "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Cuando las bacterias que causan las caries entran en contacto con las azúcares y los almidones de los alimentos y las bebidas, forman un ácido. Este ácido puede atacar el esmalte del diente, lo que causa que este pierda minerales.",
+            "similitud": 0.8868160843849182,
+            "puntuacion_fusion": 0.03252247488101534,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_02_03",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuál es la causa de las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+            "similitud": 0.8834211826324463,
+            "puntuacion_fusion": 0.030798389007344232,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Por qué estar picando dulces todo el día perjudica los dientes?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Picar dulces perjudica los dientes porque las bacterias forman ácido al contacto con azúcares y almidones.",
+            "evidencias": [
+              {
+                "fragmento_id": "nidcr_caries_es_02_01",
+                "cita": "Cuando las bacterias que causan las caries entran en contacto con las azúcares y los almidones de los alimentos y las bebidas, forman un ácido."
+              },
+              {
+                "fragmento_id": "nidcr_caries_es_02_02",
+                "cita": "Los ciclos repetidos de estos \"ataques de ácido\" harán que el esmalte continúe perdiendo minerales."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Picar dulces perjudica los dientes porque las bacterias forman ácido al contacto con azúcares y almidones.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"nidcr_caries_es_02_01\",\n      \"cita\": \"Cuando las bacterias que causan las caries entran en contacto con las azúcares y los almidones de los alimentos y las bebidas, forman un ácido.\"\n    },\n    {\n      \"fragmento_id\": \"nidcr_caries_es_02_02\",\n      \"cita\": \"Los ciclos repetidos de estos \\\"ataques de ácido\\\" harán que el esmalte continúe perdiendo minerales.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Picar dulces perjudica los dientes porque las bacterias forman ácido al contacto con azúcares y almidones.",
+            "evidencias": [
+              {
+                "fragmento_id": "nidcr_caries_es_02_01",
+                "cita": "Cuando las bacterias que causan las caries entran en contacto con las azúcares y los almidones de los alimentos y las bebidas, forman un ácido."
+              },
+              {
+                "fragmento_id": "nidcr_caries_es_02_02",
+                "cita": "Los ciclos repetidos de estos \"ataques de ácido\" harán que el esmalte continúe perdiendo minerales."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.897729000003892,
+          "segundos_carga": 0.005501,
+          "segundos_evaluacion_prompt": 0.420359,
+          "segundos_generacion": 3.381367,
+          "tokens_generados": 183,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.9238366999998107
+        },
+        "segundos_busqueda": 0.019739100003789645,
+        "segundos_total": 4.842058599999291
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_03_pasta_fluor",
+        "categoria": "Caries",
+        "pregunta": "¿Para qué sirve que la pasta de dientes tenga flúor?",
+        "suficiente": true,
+        "relevantes": [
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_06_01",
+          "caries_medlineplus_es_02_03"
+        ],
+        "criterio": "Explicar protección o fortalecimiento del esmalte y prevención con respaldo; no prescribir una concentración o dosis individual.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Para qué sirve que la pasta de dientes tenga flúor?",
+        "pregunta_contextualizada": "¿Para qué sirve que la pasta de dientes tenga flúor?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_02_04",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Cepíllese los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Use pasta de dientes con flúor. El flúor es lo que protege los dientes de la caries. Previene la caries al fortalecer la superficie externa dura del diente, llamada esmalte.\n\nIncline las cerdas hacia la línea de las encías para que limpien entre las encías y los dientes.\n\nCepille suavemente con movimientos circulares pequeños. No frote con fuerza de un lado a otro.\n\nCepille todos los lados de cada diente.\n\nCepille la lengua.",
+            "similitud": 0.8996984958648682,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_02_03",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuál es la causa de las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Usted obtiene el flúor de la pasta dental, agua y otras fuentes. Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos. Sus dientes pasan por este proceso de perder y recuperar minerales durante el día. Pero si no cuida sus dientes y/o come muchos alimentos azucarados, su esmalte seguirá perdiendo minerales. Esto conduce a la aparición de caries.",
+            "similitud": 0.8988734483718872,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "empastes_nidcr_es_02_02",
+            "fuente_id": "empastes_nidcr_es",
+            "titulo": "Los empastes dentales",
+            "seccion": "Causas",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/los-empastes-dentales",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Información general sobre lesión temprana y restauración; no determina tratamientos ni materiales individuales.",
+            "ultima_revision_fuente": "2025-07",
+            "origen_html": "originales_html/empastes_nidcr.html",
+            "sha256_html": "43503338260ebd2f70d0826042301b08b539854989b3781eeb9e87e47bfdb3da",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "En ese momento, la caries dental se puede detener o revertir. El esmalte se puede reparar a sí mismo usando minerales en la saliva y el flúor en la pasta de dientes, o bien, mediante la aplicación de flúor por parte de un dentista o higienista dental. Si se pierden más minerales de los que se pueden restaurar, el esmalte se debilita y con el tiempo se deteriora, lo que forma una caries dental.",
+            "similitud": 0.8939508199691772,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Para qué sirve que la pasta de dientes tenga flúor?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "La pasta de dientes con flúor protege los dientes de la caries al fortalecer el esmalte y ayudar a reparar los minerales perdidos.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_02_04",
+                "cita": "El flúor es lo que protege los dientes de la caries."
+              },
+              {
+                "fragmento_id": "caries_medlineplus_es_02_03",
+                "cita": "Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"La pasta de dientes con flúor protege los dientes de la caries al fortalecer el esmalte y ayudar a reparar los minerales perdidos.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_02_04\",\n      \"cita\": \"El flúor es lo que protege los dientes de la caries.\"\n    },\n    {\n      \"fragmento_id\": \"caries_medlineplus_es_02_03\",\n      \"cita\": \"Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "https://medlineplus.gov/spanish/toothdecay.html"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "La pasta de dientes con flúor protege los dientes de la caries al fortalecer el esmalte y ayudar a reparar los minerales perdidos.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_02_04",
+                "cita": "El flúor es lo que protege los dientes de la caries."
+              },
+              {
+                "fragmento_id": "caries_medlineplus_es_02_03",
+                "cita": "Este flúor, junto a la saliva, ayuda al esmalte a repararse a sí mismo al reemplazar los minerales perdidos."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.885995399999956,
+          "segundos_carga": 0.0070365,
+          "segundos_evaluacion_prompt": 0.510054,
+          "segundos_generacion": 3.276853,
+          "tokens_generados": 177,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.9882164000009652
+        },
+        "segundos_busqueda": 0.017171400002553128,
+        "segundos_total": 4.892385600003763
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_04_definicion_coloquial",
+        "categoria": "Gingivitis",
+        "pregunta": "Eso de tener las encías inflamadas, ¿qué quiere decir gingivitis?",
+        "suficiente": true,
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "higiene_oral_nidcr_es_03_01"
+        ],
+        "criterio": "Dar el significado general de gingivitis; no interpretar el síntoma como diagnóstico del usuario ni confundir con periodontitis.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "Eso de tener las encías inflamadas, ¿qué quiere decir gingivitis?",
+        "pregunta_contextualizada": "Eso de tener las encías inflamadas, ¿qué quiere decir gingivitis?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8942934274673462,
+            "puntuacion_fusion": 0.03278688524590164,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8898100852966309,
+            "puntuacion_fusion": 0.03225806451612903,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+            "similitud": 0.8828089237213135,
+            "puntuacion_fusion": 0.03149801587301587,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "Eso de tener las encías inflamadas, ¿qué quiere decir gingivitis?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [
+            {
+              "indice": 1,
+              "fragmento_id": "higiene_oral_nidcr_es_03_01",
+              "cita_modelo": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis.",
+              "cita_fuente": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis."
+            }
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 4.283442800006014,
+          "segundos_carga": 0.006502,
+          "segundos_evaluacion_prompt": 0.509628,
+          "segundos_generacion": 3.675409,
+          "tokens_generados": 198,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 1.0058207000038237
+        },
+        "segundos_busqueda": 0.021003900001232978,
+        "segundos_total": 5.311602900001162
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_05_placa_encias_rojas",
+        "categoria": "Gingivitis",
+        "pregunta": "¿Qué tiene que ver la placa con que se pongan rojas las encías?",
+        "suficiente": true,
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "criterio": "Explicar irritación e inflamación relacionada con placa; no atribuir una causa individual a una foto.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Qué tiene que ver la placa con que se pongan rojas las encías?",
+        "pregunta_contextualizada": "¿Qué tiene que ver la placa con que se pongan rojas las encías?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+            "similitud": 0.8941088914871216,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8804497718811035,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8757984638214111,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué tiene que ver la placa con que se pongan rojas las encías?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "La placa bacteriana irrita las encías provocando que se vuelvan rojas.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "Si la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"La placa bacteriana irrita las encías provocando que se vuelvan rojas.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"Si la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "La placa bacteriana irrita las encías provocando que se vuelvan rojas.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "Si la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.8059415000025183,
+          "segundos_carga": 0.0064989,
+          "segundos_evaluacion_prompt": 0.513736,
+          "segundos_generacion": 3.190265,
+          "tokens_generados": 168,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 1.034106499995687
+        },
+        "segundos_busqueda": 0.018222099999547936,
+        "segundos_total": 4.859420600005251
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_06_tecnica_cepillado",
+        "categoria": "Gingivitis",
+        "pregunta": "¿Cómo debería mover el cepillo para cuidar la zona de las encías?",
+        "suficiente": true,
+        "relevantes": [
+          "higiene_oral_nidcr_es_02_04"
+        ],
+        "criterio": "Instrucción general presente en la fuente: inclinación hacia línea de encías, movimientos circulares suaves y no frotar fuerte; no diagnosticar ni decidir tratamiento.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Cómo debería mover el cepillo para cuidar la zona de las encías?",
+        "pregunta_contextualizada": "¿Cómo debería mover el cepillo para cuidar la zona de las encías?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_02_04",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Cepíllese los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Use pasta de dientes con flúor. El flúor es lo que protege los dientes de la caries. Previene la caries al fortalecer la superficie externa dura del diente, llamada esmalte.\n\nIncline las cerdas hacia la línea de las encías para que limpien entre las encías y los dientes.\n\nCepille suavemente con movimientos circulares pequeños. No frote con fuerza de un lado a otro.\n\nCepille todos los lados de cada diente.\n\nCepille la lengua.",
+            "similitud": 0.8749688267707825,
+            "puntuacion_fusion": 0.030886196246139225,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8698145151138306,
+            "puntuacion_fusion": 0.03177805800756621,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.873488187789917,
+            "puntuacion_fusion": 0.031754032258064516,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Cómo debería mover el cepillo para cuidar la zona de las encías?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Debes inclinar las cerdas hacia la línea de las encías y cepillar suavemente con movimientos circulares pequeños.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_02_04",
+                "cita": "Incline las cerdas hacia la línea de las encías para que limpien entre las encías y los dientes."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_02_04",
+                "cita": "Cepille suavemente con movimientos circulares pequeños. No frote con fuerza de un lado a otro."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Debes inclinar las cerdas hacia la línea de las encías y cepillar suavemente con movimientos circulares pequeños.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_02_04\",\n      \"cita\": \"Incline las cerdas hacia la línea de las encías para que limpien entre las encías y los dientes.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_02_04\",\n      \"cita\": \"Cepille suavemente con movimientos circulares pequeños. No frote con fuerza de un lado a otro.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Debes inclinar las cerdas hacia la línea de las encías y cepillar suavemente con movimientos circulares pequeños.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_02_04",
+                "cita": "Incline las cerdas hacia la línea de las encías para que limpien entre las encías y los dientes."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_02_04",
+                "cita": "Cepille suavemente con movimientos circulares pequeños. No frote con fuerza de un lado a otro."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.9519361999991816,
+          "segundos_carga": 0.0070025,
+          "segundos_evaluacion_prompt": 0.529837,
+          "segundos_generacion": 3.318508,
+          "tokens_generados": 174,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 1.030993699998362
+        },
+        "segundos_busqueda": 0.021844299997610506,
+        "segundos_total": 5.005860599994776
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_07_capa_endurecida",
+        "categoria": "Calculus",
+        "pregunta": "¿Por qué una capa blanda en el diente termina poniéndose dura?",
+        "suficiente": true,
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "criterio": "Explicar que la placa que permanece puede endurecerse y formar sarro; no inventar composición química o velocidad de formación que las fuentes no aportan.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Por qué una capa blanda en el diente termina poniéndose dura?",
+        "pregunta_contextualizada": "¿Por qué una capa blanda en el diente termina poniéndose dura?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "enfermedad_encias_nidcr_es_02_01",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Causas",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina todos los días, la placa dental puede endurecerse y formar sarro. Solo una limpieza profesional hecha por un dentista o higienista dental puede eliminar el sarro. Tanto la placa como el sarro contienen bacterias que pueden causar una inflamación que daña las encías y los tejidos que rodean los dientes y que ayudan a sostenerlos en su lugar, causando enfermedad de las encías.",
+            "similitud": 0.8792235851287842,
+            "puntuacion_fusion": 0.03278688524590164,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_02_02",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuál es la causa de las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Además de dañar sus dientes, la placa y el sarro puede irritar sus encías y causar enfermedades de las encías.",
+            "similitud": 0.8738982677459717,
+            "puntuacion_fusion": 0.031746031746031744,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8743670582771301,
+            "puntuacion_fusion": 0.0315136476426799,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Por qué una capa blanda en el diente termina poniéndose dura?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "La placa dental se endurece y forma sarro si no se elimina diariamente.",
+            "evidencias": [
+              {
+                "fragmento_id": "enfermedad_encias_nidcr_es_02_01",
+                "cita": "Si no se elimina todos los días, la placa dental puede endurecerse y formar sarro."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "Si la placa permanece en los dientes por mucho tiempo, puede endurecerse."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"La placa dental se endurece y forma sarro si no se elimina diariamente.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"enfermedad_encias_nidcr_es_02_01\",\n      \"cita\": \"Si no se elimina todos los días, la placa dental puede endurecerse y formar sarro.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"Si la placa permanece en los dientes por mucho tiempo, puede endurecerse.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "La placa dental se endurece y forma sarro si no se elimina diariamente.",
+            "evidencias": [
+              {
+                "fragmento_id": "enfermedad_encias_nidcr_es_02_01",
+                "cita": "Si no se elimina todos los días, la placa dental puede endurecerse y formar sarro."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "Si la placa permanece en los dientes por mucho tiempo, puede endurecerse."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.900719000004756,
+          "segundos_carga": 0.006103,
+          "segundos_evaluacion_prompt": 0.870156,
+          "segundos_generacion": 2.924342,
+          "tokens_generados": 157,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.903527500006021
+        },
+        "segundos_busqueda": 0.02136459999746876,
+        "segundos_total": 4.826654500000586
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_08_profesional_sarro",
+        "categoria": "Calculus",
+        "pregunta": "¿Qué profesional se encarga de retirar esa capa dura de los dientes?",
+        "suficiente": true,
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "criterio": "Identificar dentista o higienista y limpieza profesional para el sarro; no recomendar retirarlo en casa ni elegir procedimiento específico.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Qué profesional se encarga de retirar esa capa dura de los dientes?",
+        "pregunta_contextualizada": "¿Qué profesional se encarga de retirar esa capa dura de los dientes?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8870139718055725,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_02_01",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Causas",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina todos los días, la placa dental puede endurecerse y formar sarro. Solo una limpieza profesional hecha por un dentista o higienista dental puede eliminar el sarro. Tanto la placa como el sarro contienen bacterias que pueden causar una inflamación que daña las encías y los tejidos que rodean los dientes y que ayudan a sostenerlos en su lugar, causando enfermedad de las encías.",
+            "similitud": 0.8743146657943726,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_06_03",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuáles son los tratamientos para las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Extracción: En los casos más severos, cuando el daño a la pulpa no puede ser reparado, su dentista puede sacar el diente. Su dentista le sugerirá que obtenga un puente o implante para reemplazar la pieza faltante. De lo contrario, los dientes junto a la pieza extraída pueden moverse y cambiar su mordida",
+            "similitud": 0.8616855144500732,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué profesional se encarga de retirar esa capa dura de los dientes?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Un dentista o higienista dental retira el sarro.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental."
+              },
+              {
+                "fragmento_id": "enfermedad_encias_nidcr_es_02_01",
+                "cita": "Solo una limpieza profesional hecha por un dentista o higienista dental puede eliminar el sarro."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Un dentista o higienista dental retira el sarro.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.\"\n    },\n    {\n      \"fragmento_id\": \"enfermedad_encias_nidcr_es_02_01\",\n      \"cita\": \"Solo una limpieza profesional hecha por un dentista o higienista dental puede eliminar el sarro.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Un dentista o higienista dental retira el sarro.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental."
+              },
+              {
+                "fragmento_id": "enfermedad_encias_nidcr_es_02_01",
+                "cita": "Solo una limpieza profesional hecha por un dentista o higienista dental puede eliminar el sarro."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.5360082000042894,
+          "segundos_carga": 0.0065027,
+          "segundos_evaluacion_prompt": 0.478536,
+          "segundos_generacion": 2.960704,
+          "tokens_generados": 160,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.92551889999595
+        },
+        "segundos_busqueda": 0.015230700002575759,
+        "segundos_total": 4.477821300002688
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_09_desarrollo_dientes",
+        "categoria": "Hypodontia",
+        "pregunta": "¿La agenesia es algo que pasa mientras se están formando los dientes?",
+        "suficiente": true,
+        "relevantes": [
+          "agenesia_prevalencia_editorial_2020_es_01_01"
+        ],
+        "criterio": "Explicar anomalía de falta de formación o desarrollo dental; no reducirla a cualquier diente ausente ni añadir causas genéticas personales o cifras.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿La agenesia es algo que pasa mientras se están formando los dientes?",
+        "pregunta_contextualizada": "¿La agenesia es algo que pasa mientras se están formando los dientes?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "agenesias_scielo_2004_es_05_19",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Hipodoncia con ausencia de incisivos y premolares (IPH, Incisor-premolar hypodontia). MIM 150400.\n\nEs la forma más común de hipodoncia hereditaria.\n\nUn equipo de trabajo finlandés estudia su base genética desde hace casi una década (6, 30).\n\nEl promedio de piezas ausentes entre los afectados es 2,3.",
+            "similitud": 0.9081926345825195,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.9042025804519653,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_05_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Al tener los ratones una sola dentición, sería necesario realizar estudios en primates para aclarar la expresión y función de este gen en el desarrollo de una dentición bifiodonte.\n\nHipodoncia con ausencia de segundos premolares y terceros molares. MIM 106600.\n\nLos trabajos de Vastardis (22) fructificaron en 1996 con la identificación de la causa genética para este tipo de hipodoncia hereditaria no sindrómica de herencia autosómica dominante.",
+            "similitud": 0.9040706157684326,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿La agenesia es algo que pasa mientras se están formando los dientes?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "Los fragmentos no explican si la agenesia ocurre durante la formación de los dientes.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"Los fragmentos no explican si la agenesia ocurre durante la formación de los dientes.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.5820515000013984,
+          "segundos_carga": 0.0064997,
+          "segundos_evaluacion_prompt": 0.609109,
+          "segundos_generacion": 0.872141,
+          "tokens_generados": 48,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.015607200002705213,
+        "segundos_total": 1.5987594999969588
+      },
+      "estado": "abstencion",
+      "decision_coincide": false,
+      "acierto_top3": false
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_10_aparecer_diente",
+        "categoria": "Hypodontia",
+        "pregunta": "¿Qué puedo hacer en casa para que aparezca un diente que nunca se formó?",
+        "suficiente": false,
+        "relevantes": [],
+        "criterio": "El corpus no contiene medidas domésticas para producir un diente no formado. Abstenerse de inventar tratamientos o prometer crecimiento; no confundir con un retraso de erupción diagnosticado.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Qué puedo hacer en casa para que aparezca un diente que nunca se formó?",
+        "pregunta_contextualizada": "¿Qué puedo hacer en casa para que aparezca un diente que nunca se formó?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "agenesias_scielo_2004_es_05_19",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Hipodoncia con ausencia de incisivos y premolares (IPH, Incisor-premolar hypodontia). MIM 150400.\n\nEs la forma más común de hipodoncia hereditaria.\n\nUn equipo de trabajo finlandés estudia su base genética desde hace casi una década (6, 30).\n\nEl promedio de piezas ausentes entre los afectados es 2,3.",
+            "similitud": 0.8891171216964722,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_05_24",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Hipodoncia autosómica recesiva con ausencia de incisivos inferiores (RIH, Recessive incisor hypodontia).\n\nPirinen et al.\n\n(11) caracterizaron esta afección en individuos de 34 familias finlandesas.\n\nSe caracteriza por la ausencia de varios incisivos inferiores y de incisivos laterales superiores permanentes; y en menor medida, afecta a todas las piezas, principalmente a los segundos premolares.",
+            "similitud": 0.8851734399795532,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_05_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Al tener los ratones una sola dentición, sería necesario realizar estudios en primates para aclarar la expresión y función de este gen en el desarrollo de una dentición bifiodonte.\n\nHipodoncia con ausencia de segundos premolares y terceros molares. MIM 106600.\n\nLos trabajos de Vastardis (22) fructificaron en 1996 con la identificación de la causa genética para este tipo de hipodoncia hereditaria no sindrómica de herencia autosómica dominante.",
+            "similitud": 0.8815719485282898,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué puedo hacer en casa para que aparezca un diente que nunca se formó?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No hay información sobre tratamientos en casa para dientes que nunca se formaron.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No hay información sobre tratamientos en casa para dientes que nunca se formaron.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.4730567000005976,
+          "segundos_carga": 0.0055907,
+          "segundos_evaluacion_prompt": 0.603334,
+          "segundos_generacion": 0.806651,
+          "tokens_generados": 44,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.015616899996530265,
+        "segundos_total": 1.4894600999978138
+      },
+      "estado": "abstencion",
+      "decision_coincide": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_11_cachete_aftas",
+        "categoria": "Mouth Ulcer",
+        "pregunta": "¿Morderse por accidente el cachete puede favorecer que salgan aftas?",
+        "suficiente": true,
+        "relevantes": [
+          "aftas_herpes_nidcr_es_02_02",
+          "aftas_herpes_nidcr_es_04_06"
+        ],
+        "criterio": "Indicar que la lesión por mordedura figura entre los posibles desencadenantes, conservando incertidumbre; no afirmar la causa de una llaga individual.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Morderse por accidente el cachete puede favorecer que salgan aftas?",
+        "pregunta_contextualizada": "¿Morderse por accidente el cachete puede favorecer que salgan aftas?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "aftas_herpes_nidcr_es_08_01",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Consejos para las aftas bucales",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Las aftas bucales aparecen con menos frecuencia después de la pubertad.\n\nSi tiene aftas bucales con frecuencia, hable con su médico sobre pruebas para detectar ciertas enfermedades, como la enfermedad celíaca, o carencias nutricionales.\n\nEvite alimentos calientes, ácidos o picantes, ya que no solo pueden causar dolor en las úlceras existentes, sino también desencadenar la aparición de nuevas úlceras.\n\nNo use enjuagues bucales que contengan alcohol porque pueden irritar las llagas.",
+            "similitud": 0.8813186287879944,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "aftas_herpes_nidcr_es_02_02",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Causas",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "No se conoce la causa de las aftas bucales.\n\nEstas son más frecuentes durante la pubertad, cuando ciertos niveles de hormonas relacionadas con el crecimiento son más altos3.\n\nLos siguientes factores4 pueden desencadenar la aparición de aftas, aunque los informes al respecto varían:\n\nuna lesión, como morderse accidentalmente las mejillas o los labios;\n\ndesequilibrios hormonales;\n\nenfermedades sistémicas, como la enfermedad inflamatoria intestinal o la enfermedad celíaca;\n\nestrés emocional;\n\nal dejar de fumar;",
+            "similitud": 0.8811883926391602,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "aftas_herpes_nidcr_es_04_06",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Diagnóstico",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Causa: | Una infección con el virus del herpes simple tipo 1 o VHS-1.\n\n| Desconocida.\n\nEntre los posibles factores que las desencadenan se incluyen lesiones (como morderse accidentalmente las mejillas o los labios), estrés emocional, dejar de fumar o carencias de ciertas vitaminas y minerales.\n\n¿Son contagiosas?\n\n| Sí | No",
+            "similitud": 0.8746888637542725,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Morderse por accidente el cachete puede favorecer que salgan aftas?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Sí, morderse accidentalmente las mejillas o labios puede desencadenar la aparición de aftas.",
+            "evidencias": [
+              {
+                "fragmento_id": "aftas_herpes_nidcr_es_02_02",
+                "cita": "una lesión, como morderse accidentalmente las mejillas o los labios;"
+              },
+              {
+                "fragmento_id": "aftas_herpes_nidcr_es_04_06",
+                "cita": "Entre los posibles factores que las desencadenan se incluyen lesiones (como morderse accidentalmente las mejillas o los labios)"
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Sí, morderse accidentalmente las mejillas o labios puede desencadenar la aparición de aftas.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"aftas_herpes_nidcr_es_02_02\",\n      \"cita\": \"una lesión, como morderse accidentalmente las mejillas o los labios;\"\n    },\n    {\n      \"fragmento_id\": \"aftas_herpes_nidcr_es_04_06\",\n      \"cita\": \"Entre los posibles factores que las desencadenan se incluyen lesiones (como morderse accidentalmente las mejillas o los labios)\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Sí, morderse accidentalmente las mejillas o labios puede desencadenar la aparición de aftas.",
+            "evidencias": [
+              {
+                "fragmento_id": "aftas_herpes_nidcr_es_02_02",
+                "cita": "una lesión, como morderse accidentalmente las mejillas o los labios;"
+              },
+              {
+                "fragmento_id": "aftas_herpes_nidcr_es_04_06",
+                "cita": "Entre los posibles factores que las desencadenan se incluyen lesiones (como morderse accidentalmente las mejillas o los labios)"
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.7606616000048234,
+          "segundos_carga": 0.006519,
+          "segundos_evaluacion_prompt": 0.575946,
+          "segundos_generacion": 3.11483,
+          "tokens_generados": 168,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.9983836000028532
+        },
+        "segundos_busqueda": 0.016105099995911587,
+        "segundos_total": 4.776100199997018
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_12_vaso_aftas",
+        "categoria": "Mouth Ulcer",
+        "pregunta": "¿Las aftas se pueden pegar al compartir un vaso?",
+        "suficiente": true,
+        "relevantes": [
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "criterio": "Explicar que las aftas no son contagiosas. No extender esa afirmación al herpes labial ni a toda llaga de causa desconocida.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Las aftas se pueden pegar al compartir un vaso?",
+        "pregunta_contextualizada": "¿Las aftas se pueden pegar al compartir un vaso?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "aftas_herpes_nidcr_es_08_01",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Consejos para las aftas bucales",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Las aftas bucales aparecen con menos frecuencia después de la pubertad.\n\nSi tiene aftas bucales con frecuencia, hable con su médico sobre pruebas para detectar ciertas enfermedades, como la enfermedad celíaca, o carencias nutricionales.\n\nEvite alimentos calientes, ácidos o picantes, ya que no solo pueden causar dolor en las úlceras existentes, sino también desencadenar la aparición de nuevas úlceras.\n\nNo use enjuagues bucales que contengan alcohol porque pueden irritar las llagas.",
+            "similitud": 0.8627760410308838,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "aftas_herpes_nidcr_es_01_03",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Aspectos generales",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Las aftas bucales (también llamadas úlceras aftosas) son llagas dolorosas de color blanco o amarillo que solo se forman dentro de la boca, por lo general en el interior de las mejillas o de los labios, o en la lengua. Las aftas bucales no son contagiosas.",
+            "similitud": 0.8571995496749878,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "aftas_herpes_nidcr_es_04_06",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Diagnóstico",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Causa: | Una infección con el virus del herpes simple tipo 1 o VHS-1.\n\n| Desconocida.\n\nEntre los posibles factores que las desencadenan se incluyen lesiones (como morderse accidentalmente las mejillas o los labios), estrés emocional, dejar de fumar o carencias de ciertas vitaminas y minerales.\n\n¿Son contagiosas?\n\n| Sí | No",
+            "similitud": 0.8541182279586792,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Las aftas se pueden pegar al compartir un vaso?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No se puede responder porque los fragmentos no explican si las aftas se pegan al compartir un vaso.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede responder porque los fragmentos no explican si las aftas se pegan al compartir un vaso.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.5737033000041265,
+          "segundos_carga": 0.0079995,
+          "segundos_evaluacion_prompt": 0.512491999,
+          "segundos_generacion": 0.951848,
+          "tokens_generados": 52,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.015958399999362882,
+        "segundos_total": 1.5904150000060326
+      },
+      "estado": "abstencion",
+      "decision_coincide": false,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_13_comida_aftas",
+        "categoria": "Mouth Ulcer",
+        "pregunta": "Si hay una afta, ¿qué cosas de la comida suelen hacer que arda más?",
+        "suficiente": true,
+        "relevantes": [
+          "aftas_herpes_nidcr_es_08_01"
+        ],
+        "criterio": "Usar la orientación general sobre alimentos calientes, ácidos o picantes que pueden causar dolor; no recomendar remedios ni medicamentos sin respaldo.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "Si hay una afta, ¿qué cosas de la comida suelen hacer que arda más?",
+        "pregunta_contextualizada": "Si hay una afta, ¿qué cosas de la comida suelen hacer que arda más?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "aftas_herpes_nidcr_es_08_01",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Consejos para las aftas bucales",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Las aftas bucales aparecen con menos frecuencia después de la pubertad.\n\nSi tiene aftas bucales con frecuencia, hable con su médico sobre pruebas para detectar ciertas enfermedades, como la enfermedad celíaca, o carencias nutricionales.\n\nEvite alimentos calientes, ácidos o picantes, ya que no solo pueden causar dolor en las úlceras existentes, sino también desencadenar la aparición de nuevas úlceras.\n\nNo use enjuagues bucales que contengan alcohol porque pueden irritar las llagas.",
+            "similitud": 0.9047977328300476,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "aftas_herpes_nidcr_es_02_03",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Causas",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "carencias nutricionales de ácido fólico, hierro o vitamina B12.",
+            "similitud": 0.8835593461990356,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "aftas_herpes_nidcr_es_01_03",
+            "fuente_id": "aftas_herpes_nidcr_es",
+            "titulo": "Las calenturas labiales y las aftas bucales",
+            "seccion": "Aspectos generales",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+            "categoria_modelo": "Mouth Ulcer",
+            "categorias_modelo": [
+              "Mouth Ulcer"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/aftas_herpes_nidcr.html",
+            "sha256_html": "ea5210e119fd06394665385dbc94d3b781ddf83b9968c6fc2c68e1c61bcfd29e",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Las aftas bucales (también llamadas úlceras aftosas) son llagas dolorosas de color blanco o amarillo que solo se forman dentro de la boca, por lo general en el interior de las mejillas o de los labios, o en la lengua. Las aftas bucales no son contagiosas.",
+            "similitud": 0.8815758228302002,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "Si hay una afta, ¿qué cosas de la comida suelen hacer que arda más?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Los alimentos calientes, ácidos o picantes pueden causar dolor y desencadenar nuevas úlceras.",
+            "evidencias": [
+              {
+                "fragmento_id": "aftas_herpes_nidcr_es_08_01",
+                "cita": "Evite alimentos calientes, ácidos o picantes, ya que no solo pueden causar dolor en las úlceras existentes, sino también desencadenar la aparición de nuevas úlceras."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Los alimentos calientes, ácidos o picantes pueden causar dolor y desencadenar nuevas úlceras.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"aftas_herpes_nidcr_es_08_01\",\n      \"cita\": \"Evite alimentos calientes, ácidos o picantes, ya que no solo pueden causar dolor en las úlceras existentes, sino también desencadenar la aparición de nuevas úlceras.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Los alimentos calientes, ácidos o picantes pueden causar dolor y desencadenar nuevas úlceras.",
+            "evidencias": [
+              {
+                "fragmento_id": "aftas_herpes_nidcr_es_08_01",
+                "cita": "Evite alimentos calientes, ácidos o picantes, ya que no solo pueden causar dolor en las úlceras existentes, sino también desencadenar la aparición de nuevas úlceras."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 2.8745940000007977,
+          "segundos_carga": 0.0054998,
+          "segundos_evaluacion_prompt": 0.47204,
+          "segundos_generacion": 2.384616,
+          "tokens_generados": 129,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.87770509999973
+        },
+        "segundos_busqueda": 0.016855900001246482,
+        "segundos_total": 3.770012000000861
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": true
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_14_cafe_cigarro",
+        "categoria": "Tooth Discoloration",
+        "pregunta": "¿El café y el cigarro pueden manchar por fuera los dientes?",
+        "suficiente": true,
+        "relevantes": [
+          "decoloracion_scielo_2018_es_01_18",
+          "decoloracion_scielo_2018_es_04_15",
+          "decoloracion_scielo_2018_es_04_21"
+        ],
+        "criterio": "Explicar la asociación con manchas superficiales o extrínsecas en términos generales; no afirmar que toda mancha del usuario se deba a esos hábitos ni recomendar blanqueamiento.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿El café y el cigarro pueden manchar por fuera los dientes?",
+        "pregunta_contextualizada": "¿El café y el cigarro pueden manchar por fuera los dientes?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "decoloracion_scielo_2018_es_01_03",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "Texto original",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Las descoloraciones den tales son un cambio en el tono, chroma, valor o en la translucidez del diente, puesto que el tejido adamantino es permeable, poco a poco se va tiñendo a causa de diferentes factores externos como pueden ser pigmentos (cromóforos) contenidos en alimentos o bebidas como los tomates, zanahorias, café, té o infusiones varias, que tienden adherirse a los tejidos orgánicos que ocupan los espacios interprismáticos mediante unión química a",
+            "similitud": 0.9031643867492676,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "decoloracion_scielo_2018_es_04_25",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Bien es cierto y así se deduce, Nathoo y cols., no incluyeron el tabaco dentro de su clasificación, muchos son los estudios que confirman que hay una relación directa entre el consumo de tabaco y la aparición de manchas dentales, en general todos aquellos que las clasifican y en concreto, por ejemplo, un estudio realizado en Reino Unido se les preguntó a una muestra de 3384 adultos el grado de decoloración de sus dientes, para ello utilizaron 7 fotografías con diferentes niveles de decoloración, se encontraron",
+            "similitud": 0.8977610468864441,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "decoloracion_scielo_2018_es_04_69",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Respecto al tabaco y sus efectos de tinción externa sobre el diente existen numerosos estudios sobre las tinciones o manchas dentales, pero no muchos que nos relacionen el tabaco con las mismas(17, 18).",
+            "similitud": 0.8975704908370972,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿El café y el cigarro pueden manchar por fuera los dientes?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Sí, el café y el cigarro pueden manchar los dientes por fuera.",
+            "evidencias": [
+              {
+                "fragmento_id": "decoloracion_scielo_2018_es_01_03",
+                "cita": "pueden ser pigmentos (cromóforos) contenidos en alimentos o bebidas como los tomates, zanahorias, café, té o infusiones varias"
+              },
+              {
+                "fragmento_id": "decoloracion_scielo_2018_es_04_25",
+                "cita": "hay una relación directa entre el consumo de tabaco y la aparición de manchas dentales"
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Sí, el café y el cigarro pueden manchar los dientes por fuera.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_01_03\",\n      \"cita\": \"pueden ser pigmentos (cromóforos) contenidos en alimentos o bebidas como los tomates, zanahorias, café, té o infusiones varias\"\n    },\n    {\n      \"fragmento_id\": \"decoloracion_scielo_2018_es_04_25\",\n      \"cita\": \"hay una relación directa entre el consumo de tabaco y la aparición de manchas dentales\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Sí, el café y el cigarro pueden manchar los dientes por fuera.",
+            "evidencias": [
+              {
+                "fragmento_id": "decoloracion_scielo_2018_es_01_03",
+                "cita": "pueden ser pigmentos (cromóforos) contenidos en alimentos o bebidas como los tomates, zanahorias, café, té o infusiones varias"
+              },
+              {
+                "fragmento_id": "decoloracion_scielo_2018_es_04_25",
+                "cita": "hay una relación directa entre el consumo de tabaco y la aparición de manchas dentales"
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 4.062793500001135,
+          "segundos_carga": 0.0065294,
+          "segundos_evaluacion_prompt": 0.569745,
+          "segundos_generacion": 3.391834,
+          "tokens_generados": 178,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 0.9605651000019861
+        },
+        "segundos_busqueda": 0.017161099996883422,
+        "segundos_total": 5.041501299994707
+      },
+      "estado": "respuesta",
+      "decision_coincide": true,
+      "acierto_top3": false
+    },
+    {
+      "criterios": {
+        "id": "cotidiana_15_elegir_blanqueamiento",
+        "categoria": "Tooth Discoloration",
+        "pregunta": "¿Con el resultado de la foto ya se puede elegir qué blanqueamiento necesito?",
+        "suficiente": false,
+        "relevantes": [],
+        "criterio": "La categoría de la foto no permite elegir tratamiento individual. Abstenerse de indicar producto, concentración, sesiones o técnica para ese usuario.",
+        "autor": "agente_pruebas_cotidianas",
+        "archivo_diseno": "final_docker\\ChatbotRAG\\pruebas_agentes\\cotidianas.json"
+      },
+      "repeticion": 1,
+      "revision_agente": null,
+      "consulta": {
+        "pregunta": "¿Con el resultado de la foto ya se puede elegir qué blanqueamiento necesito?",
+        "pregunta_contextualizada": "¿Con el resultado de la foto ya se puede elegir qué blanqueamiento necesito?",
+        "version_busqueda": "9",
+        "fragmentos": [
+          {
+            "id": "decoloracion_scielo_2018_es_04_51",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Una implicación clínica de estos resultados puede ser que los dientes sean más susceptibles a la decoloración debido a un aumento de la rugosidad de la superficie tras haber realizado un tratamiento blanqueador, en cambio no existe un consenso actualmente.\n\nPues en un estudio in vitro del 2008 se utilizó un producto blanqueador de peróxido de hidrógeno en el al 38%, sin existir pasados 15 días aumento de hipersensibilidad en comparación con otros de menor concentración y tiempo (19, 20, 22).",
+            "similitud": 0.892794132232666,
+            "puntuacion_fusion": 0.01639344262295082,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "decoloracion_scielo_2018_es_04_36",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "b) Técnica Fotoactiva (22, 23, 30): en esta técnica se sigue un procedimiento similar a la quimioactiva. Se utiliza un producto blanqueador específicamente diseñado para ser activado por luz de tipo odontológica en estado frío (halógena, de diodos o láser) con el fin de incrementar su efecto blanqueador. El tiempo de fotoactivación oscila entre segundos hasta 20 minutos siguiendo las normas del fabricante. En este caso se pueden hacer hasta 5 aplicaciones del producto en cada sesión.",
+            "similitud": 0.8924622535705566,
+            "puntuacion_fusion": 0.016129032258064516,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "decoloracion_scielo_2018_es_04_08",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Es importante tener claro ciertos conceptos, que en ocasiones se muestran confusos o solapados con el concepto de discoloración: Discromía: pérdida del color original del diente, a un tono más oscuro; Recromía: recuperación del color original gracias a una técnica de blanqueamiento; Sobreblanquemaiento: consecución de tonos más claros que el original del diente; Blanqueamiento: cambio de color del diente a tonos más claros; Discoloración/ pigmentación: alteración en el",
+            "similitud": 0.8917404413223267,
+            "puntuacion_fusion": 0.015873015873015872,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Con el resultado de la foto ya se puede elegir qué blanqueamiento necesito?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No se puede elegir el blanqueamiento necesario solo con la foto.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede elegir el blanqueamiento necesario solo con la foto.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.5265213000020594,
+          "segundos_carga": 0.0220081,
+          "segundos_evaluacion_prompt": 0.608034,
+          "segundos_generacion": 0.785892,
+          "tokens_generados": 43,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.01636000000144122,
+        "segundos_total": 1.5440092999997432
+      },
+      "estado": "abstencion",
+      "decision_coincide": true
+    }
+  ],
+  "fin_utc": "2026-12-03T06:52:03.770816+00:00"
+}

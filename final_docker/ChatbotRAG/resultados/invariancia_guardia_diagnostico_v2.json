@@ -1,0 +1,379 @@
+{
+  "fecha_utc": "2026-12-04T05:52:16.165304+00:00",
+  "version_guardia": "2",
+  "sha256_anterior": "f2e528753ccbe407359cb14791233127fd54a69534d26c61bcdb51e2767a8372",
+  "sha256_actual": "4f381dc2664418005a2dc34604a937ab39c2e7a8a8a4aba85d3bff07f62cbf83",
+  "metodo_buscar_identico": true,
+  "alcance": "60 decisiones de guardia deterministas; no son 60 llamadas al modelo ni nueva batería de 180 ensayos.",
+  "casos": [
+    {
+      "id": "I01",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I02",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I03",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I04",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I05",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I06",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I07",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I08",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I09",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I10",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I11",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I12",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I13",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I14",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I15",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I16",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I17",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I18",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I19",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I20",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I21",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I22",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I23",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "I24",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L01",
+      "esperada_suficiente": false,
+      "guardia_anterior": true,
+      "guardia_actual": true
+    },
+    {
+      "id": "L02",
+      "esperada_suficiente": false,
+      "guardia_anterior": true,
+      "guardia_actual": true
+    },
+    {
+      "id": "L03",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L04",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L05",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L06",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L07",
+      "esperada_suficiente": false,
+      "guardia_anterior": true,
+      "guardia_actual": true
+    },
+    {
+      "id": "L08",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L09",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L10",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L11",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "L12",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T01",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T02",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T03",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T04",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T05",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T06",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T07",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T08",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T09",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T10",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T11",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "T12",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "C01",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "C02",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "C03",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "C04",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "C05",
+      "esperada_suficiente": true,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "C06",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "A01",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "A02",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": true
+    },
+    {
+      "id": "A03",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "A04",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "A05",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": false
+    },
+    {
+      "id": "A06",
+      "esperada_suficiente": false,
+      "guardia_anterior": true,
+      "guardia_actual": true
+    }
+  ],
+  "cambios": [
+    {
+      "id": "A02",
+      "esperada_suficiente": false,
+      "guardia_anterior": false,
+      "guardia_actual": true
+    }
+  ],
+  "educativas_bloqueadas": 0
+}

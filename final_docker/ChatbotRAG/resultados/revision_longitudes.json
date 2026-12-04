@@ -1,0 +1,394 @@
+[
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_01_01",
+    "tokens": 97,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_01_02",
+    "tokens": 77,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_01_03",
+    "tokens": 62,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_02_01",
+    "tokens": 60,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_02_02",
+    "tokens": 79,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_03_01",
+    "tokens": 83,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_04_01",
+    "tokens": 99,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_05_01",
+    "tokens": 50,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_06_01",
+    "tokens": 117,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_06_02",
+    "tokens": 117,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_06_03",
+    "tokens": 30,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_06_04",
+    "tokens": 109,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "nidcr_caries_es_06_05",
+    "tokens": 30,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_01",
+    "tokens": 13,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_02",
+    "tokens": 19,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_03",
+    "tokens": 15,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_04",
+    "tokens": 23,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_05",
+    "tokens": 16,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_06",
+    "tokens": 21,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_07",
+    "tokens": 15,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_08",
+    "tokens": 22,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_09",
+    "tokens": 17,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_10",
+    "tokens": 19,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_11",
+    "tokens": 13,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_12",
+    "tokens": 23,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_13",
+    "tokens": 19,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_14",
+    "tokens": 21,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "e5",
+    "id": "caries_15",
+    "tokens": 21,
+    "limite": 512,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_01_01",
+    "tokens": 95,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_01_02",
+    "tokens": 75,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_01_03",
+    "tokens": 60,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_02_01",
+    "tokens": 58,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_02_02",
+    "tokens": 77,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_03_01",
+    "tokens": 81,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_04_01",
+    "tokens": 97,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_05_01",
+    "tokens": 48,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_06_01",
+    "tokens": 115,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_06_02",
+    "tokens": 115,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_06_03",
+    "tokens": 28,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_06_04",
+    "tokens": 107,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "nidcr_caries_es_06_05",
+    "tokens": 28,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_01",
+    "tokens": 10,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_02",
+    "tokens": 16,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_03",
+    "tokens": 12,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_04",
+    "tokens": 20,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_05",
+    "tokens": 13,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_06",
+    "tokens": 18,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_07",
+    "tokens": 12,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_08",
+    "tokens": 19,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_09",
+    "tokens": 14,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_10",
+    "tokens": 16,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_11",
+    "tokens": 10,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_12",
+    "tokens": 20,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_13",
+    "tokens": 16,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_14",
+    "tokens": 18,
+    "limite": 128,
+    "excede_limite": false
+  },
+  {
+    "modelo": "minilm",
+    "id": "caries_15",
+    "tokens": 18,
+    "limite": 128,
+    "excede_limite": false
+  }
+]

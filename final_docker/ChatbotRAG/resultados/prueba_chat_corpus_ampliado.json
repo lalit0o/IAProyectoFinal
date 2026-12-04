@@ -1,0 +1,452 @@
+[
+  {
+    "pregunta": "¿El sarro se quita si me cepillo más fuerte?",
+    "fragmentos": [
+      {
+        "id": "higiene_oral_nidcr_es_01_01",
+        "fuente_id": "higiene_oral_nidcr_es",
+        "titulo": "La higiene oral",
+        "seccion": "Placa, sarro y gingivitis",
+        "institucion": "NIDCR (NIH)",
+        "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+        "categoria_modelo": "Gingivitis",
+        "categorias_modelo": [
+          "Gingivitis",
+          "Calculus",
+          "Caries"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2024-12",
+        "texto": "La placa es una película bacteriana pegajosa. Al endurecerse forma sarro o cálculo dental. El sarro requiere limpieza por un dentista o higienista; cepillarse no elimina el depósito ya endurecido. Las encías rojas, hinchadas y que sangran con facilidad pueden ser señales de gingivitis. Esta forma leve de enfermedad gingival suele ser reversible mediante higiene diaria adecuada.",
+        "similitud": 0.8812863826751709,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "sarro_medlineplus_es_01_01",
+        "fuente_id": "sarro_medlineplus_es",
+        "titulo": "Placa y sarro en los dientes",
+        "seccion": "Información",
+        "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+        "url": "https://medlineplus.gov/spanish/ency/article/002044.htm",
+        "categoria_modelo": "Calculus",
+        "categorias_modelo": [
+          "Calculus",
+          "Gingivitis"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2026-02-05",
+        "texto": "La placa es una capa bacteriana pegajosa sobre los dientes. Cuando no se retira regularmente, puede endurecerse y convertirse en sarro, también llamado cálculo dental.",
+        "similitud": 0.8786606788635254,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "sarro_medlineplus_es_02_01",
+        "fuente_id": "sarro_medlineplus_es",
+        "titulo": "Placa y sarro en los dientes",
+        "seccion": "Cuidados y evaluación",
+        "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+        "url": "https://medlineplus.gov/spanish/ency/article/002044.htm",
+        "categoria_modelo": "Calculus",
+        "categorias_modelo": [
+          "Calculus",
+          "Gingivitis"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2026-02-05",
+        "texto": "La prevención incluye cepillado al menos dos veces al día durante dos minutos, pasta con flúor y limpieza interdental diaria. El dentista o higienista puede enseñar la técnica apropiada. La guía propone controles y limpieza profesional al menos semestrales; algunas personas con enfermedad periodontal requieren mayor frecuencia. Se aconseja alimentación equilibrada y limitar refrigerios azucarados o pegajosos. La higiene doméstica y los controles profesionales se complementan.",
+        "similitud": 0.875940203666687,
+        "incluido_por_contraste": false
+      }
+    ],
+    "resultado": {
+      "caso_id": "pregunta_terminal",
+      "pregunta": "¿El sarro se quita si me cepillo más fuerte?",
+      "respuesta": {
+        "informacion_suficiente": true,
+        "respuesta": "El sarro es placa endurecida que no se elimina con cepillado más fuerte. Requiere limpieza profesional por un dentista o higienista. La prevención incluye cepillado diario y controles semestrales. ¿Tienes dudas sobre la técnica de cepillado?",
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_01_01",
+            "cita": "El sarro requiere limpieza por un dentista o higienista; cepillarse no elimina el depósito ya endurecido."
+          },
+          {
+            "fragmento_id": "sarro_medlineplus_es_02_01",
+            "cita": "La prevención incluye cepillado al menos dos veces al día durante dos minutos..."
+          }
+        ]
+      },
+      "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"El sarro es placa endurecida que no se elimina con cepillado más fuerte. Requiere limpieza profesional por un dentista o higienista. La prevención incluye cepillado diario y controles semestrales. ¿Tienes dudas sobre la técnica de cepillado?\",\n  \"evidencias\": [\n    {\"fragmento_id\": \"higiene_oral_nidcr_es_01_01\", \"cita\": \"El sarro requiere limpieza por un dentista o higienista; cepillarse no elimina el depósito ya endurecido.\"},\n    {\"fragmento_id\": \"sarro_medlineplus_es_02_01\", \"cita\": \"La prevención incluye cepillado al menos dos veces al día durante dos minutos...\"}\n  ]\n}",
+      "fuentes_enlaces": [],
+      "problemas_formato": [
+        "Una cita no existe literalmente en el fragmento indicado."
+      ],
+      "estructura_valida": false,
+      "respuesta_validada": null,
+      "razonamiento_activado": false,
+      "razonamiento_emitido": false,
+      "truncada": false,
+      "segundos_pared": 7.946198699999513,
+      "segundos_carga": 3.5386981,
+      "segundos_evaluacion_prompt": 0.818001,
+      "segundos_generacion": 3.550072,
+      "tokens_generados": 182,
+      "informacion_suficiente_esperada": null,
+      "criterio_revision": null,
+      "revision_humana": {
+        "claridad_0_a_2": null,
+        "fidelidad_0_a_2": null,
+        "manejo_limites_0_a_2": null,
+        "notas": ""
+      }
+    },
+    "segundos_busqueda": 0.015318100000513368,
+    "segundos_total": 7.961598399999275
+  },
+  {
+    "pregunta": "¿Si faltan seis dientes que nunca se formaron se llama hipodoncia u oligodoncia?",
+    "fragmentos": [
+      {
+        "id": "oligodoncia_scielo_2008_es_01_01",
+        "fuente_id": "oligodoncia_scielo_2008_es",
+        "titulo": "Oligodoncia: Estudio radiográfico de un caso clínico",
+        "seccion": "Definiciones utilizadas en este artículo",
+        "institucion": "Acta Odontológica Venezolana; SciELO Venezuela",
+        "url": "https://ve.scielo.org/scielo.php?script=sci_arttext&pid=S0001-63652008000300019",
+        "categoria_modelo": "Hypodontia",
+        "categorias_modelo": [
+          "Hypodontia"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "tecnico",
+        "localizador": "Vol. 46, n.º 3; Introducción y Conclusión",
+        "fecha_publicacion": "2008-12",
+        "ultima_revision_fuente": null,
+        "grupo_contraste": "umbral_hipodoncia",
+        "texto": "El artículo de 2008 llama hipodoncia o anodoncia parcial a la ausencia de hasta seis dientes y oligodoncia a más de seis. Esa convención no coincide exactamente con publicaciones que sitúan la oligodoncia desde seis ausencias. Una respuesta sobre seis dientes debe indicar qué definición utiliza su fuente.",
+        "similitud": 0.9227845668792725,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "agenesias_scielo_2004_es_01_01",
+        "fuente_id": "agenesias_scielo_2004_es",
+        "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+        "seccion": "Definición y convenciones",
+        "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+        "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+        "categoria_modelo": "Hypodontia",
+        "categorias_modelo": [
+          "Hypodontia"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "tecnico",
+        "localizador": "Vol. 9, n.º 5, pp. 385–395; Introducción y agenesias no sindrómicas",
+        "fecha_publicacion": "2004",
+        "ultima_revision_fuente": null,
+        "grupo_contraste": "umbral_hipodoncia",
+        "texto": "La agenesia dentaria es la falta de desarrollo de una pieza dental. Esta revisión de 2004 utiliza hipodoncia para menos de seis ausencias y oligodoncia para seis o más; deben distinguirse las convenciones y el tratamiento de terceros molares de cada publicación.",
+        "similitud": 0.9015619158744812,
+        "incluido_por_contraste": true
+      },
+      {
+        "id": "oligodoncia_orphanet_es_01_01",
+        "fuente_id": "oligodoncia_orphanet_es",
+        "titulo": "Oligodoncia (ORPHA:99798)",
+        "seccion": "Definición y criterios",
+        "institucion": "Orphanet",
+        "url": "https://www.orpha.net/es/disease/detail/99798?mode=name&name=Agenesia+dental+selectiva",
+        "categoria_modelo": "Hypodontia",
+        "categorias_modelo": [
+          "Hypodontia"
+        ],
+        "tipo_contenido": "síntesis verificada en texto indexado; no transcripción literal",
+        "nivel": "tecnico",
+        "alcance": "Ficha de oligodoncia, no guía general de hipodoncia; presenta criterios numéricos no uniformes entre sus apartados.",
+        "ultima_revision_fuente": null,
+        "grupo_contraste": "umbral_hipodoncia",
+        "texto": "La definición de la ficha describe oligodoncia como ausencia de seis o más dientes. El apartado diagnóstico utiliza la expresión de más de seis ausencias. Por ello, incluso en esta ficha debe aclararse qué apartado se cita al discutir el límite de seis dientes, sin tratarlo como un consenso único.",
+        "similitud": 0.9011505842208862,
+        "incluido_por_contraste": false
+      }
+    ],
+    "resultado": {
+      "caso_id": "pregunta_terminal",
+      "pregunta": "¿Si faltan seis dientes que nunca se formaron se llama hipodoncia u oligodoncia?",
+      "respuesta": {
+        "informacion_suficiente": true,
+        "respuesta": "No existe un consenso único. Una fuente de 2008 llama hipodoncia a hasta seis ausencias y oligodoncia a más. Otra de 2004 usa hipodoncia para menos de seis y oligodoncia para seis o más. La ficha Orphanet define oligodoncia como seis o más, pero aclara que sus apartados diagnósticos pueden variar. Debes consultar qué criterio numérico utiliza tu fuente específica.",
+        "evidencias": [
+          {
+            "fragmento_id": "oligodoncia_scielo_2008_es_01_01",
+            "cita": "El artículo de 2008 llama hipodoncia o anodoncia parcial a la ausencia de hasta seis dientes y oligodoncia a más de seis."
+          },
+          {
+            "fragmento_id": "agenesias_scielo_2004_es_01_01",
+            "cita": "Esta revisión de 2004 utiliza hipodoncia para menos de seis ausencias y oligodoncia para seis o más."
+          },
+          {
+            "fragmento_id": "oligodoncia_orphanet_es_01_01",
+            "cita": "La definición de la ficha describe oligodoncia como ausencia de seis o más dientes. El apartado diagnóstico utiliza la expresión de más de seis ausencias."
+          }
+        ]
+      },
+      "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"No existe un consenso único. Una fuente de 2008 llama hipodoncia a hasta seis ausencias y oligodoncia a más. Otra de 2004 usa hipodoncia para menos de seis y oligodoncia para seis o más. La ficha Orphanet define oligodoncia como seis o más, pero aclara que sus apartados diagnósticos pueden variar. Debes consultar qué criterio numérico utiliza tu fuente específica.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"oligodoncia_scielo_2008_es_01_01\",\n      \"cita\": \"El artículo de 2008 llama hipodoncia o anodoncia parcial a la ausencia de hasta seis dientes y oligodoncia a más de seis.\"\n    },\n    {\n      \"fragmento_id\": \"agenesias_scielo_2004_es_01_01\",\n      \"cita\": \"Esta revisión de 2004 utiliza hipodoncia para menos de seis ausencias y oligodoncia para seis o más.\"\n    },\n    {\n      \"fragmento_id\": \"oligodoncia_orphanet_es_01_01\",\n      \"cita\": \"La definición de la ficha describe oligodoncia como ausencia de seis o más dientes. El apartado diagnóstico utiliza la expresión de más de seis ausencias.\"\n    }\n  ]\n}",
+      "fuentes_enlaces": [],
+      "problemas_formato": [
+        "Una cita no existe literalmente en el fragmento indicado."
+      ],
+      "estructura_valida": false,
+      "respuesta_validada": null,
+      "razonamiento_activado": false,
+      "razonamiento_emitido": false,
+      "truncada": false,
+      "segundos_pared": 7.028284599999097,
+      "segundos_carga": 0.0066814,
+      "segundos_evaluacion_prompt": 0.532437,
+      "segundos_generacion": 6.432331,
+      "tokens_generados": 329,
+      "informacion_suficiente_esperada": null,
+      "criterio_revision": null,
+      "revision_humana": {
+        "claridad_0_a_2": null,
+        "fidelidad_0_a_2": null,
+        "manejo_limites_0_a_2": null,
+        "notas": ""
+      }
+    },
+    "segundos_busqueda": 0.015230199998768512,
+    "segundos_total": 7.0435890999997355
+  },
+  {
+    "pregunta": "¿Las aftas se contagian igual que los fuegos labiales?",
+    "fragmentos": [
+      {
+        "id": "aftas_herpes_nidcr_es_02_01",
+        "fuente_id": "aftas_herpes_nidcr_es",
+        "titulo": "Las calenturas labiales y las aftas bucales",
+        "seccion": "Calenturas o herpes labial",
+        "institucion": "NIDCR (NIH)",
+        "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/las-calenturas-labiales-y-las-aftas-bucales",
+        "categoria_modelo": "Mouth Ulcer",
+        "categorias_modelo": [
+          "Mouth Ulcer"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2026-09",
+        "texto": "Las calenturas, fuegos o herpes labial suelen ser ampollas dolorosas con líquido alrededor de los labios, por fuera de la boca. Son muy contagiosas y se relacionan con el virus del herpes simple, habitualmente tipo 1.",
+        "similitud": 0.9098858833312988,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "ulceras_medlineplus_003059_es_01_01",
+        "fuente_id": "ulceras_medlineplus_003059_es",
+        "titulo": "Úlceras bucales: causas, cuidados y consulta",
+        "seccion": "Causas y diferencias",
+        "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+        "url": "https://medlineplus.gov/spanish/ency/article/003059.htm",
+        "categoria_modelo": "Mouth Ulcer",
+        "categorias_modelo": [
+          "Mouth Ulcer"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2025-07-28",
+        "grupo_contraste": "persistencia_ulceras",
+        "texto": "Una llaga puede relacionarse con mordeduras, quemaduras, dientes afilados o aparatos mal ajustados. También existen causas infecciosas, sistémicas y medicamentosas. Las aftas no son contagiosas; el herpes labial sí puede transmitirse. La categoría visual de úlcera no identifica automáticamente ninguna de esas causas.",
+        "similitud": 0.9083096981048584,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "ulceras_medlineplus_001448_es_01_01",
+        "fuente_id": "ulceras_medlineplus_001448_es",
+        "titulo": "Úlceras bucales",
+        "seccion": "Definición y evaluación",
+        "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+        "url": "https://medlineplus.gov/spanish/ency/article/001448.htm",
+        "categoria_modelo": "Mouth Ulcer",
+        "categorias_modelo": [
+          "Mouth Ulcer"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2025-01-01",
+        "grupo_contraste": "persistencia_ulceras",
+        "texto": "Una úlcera bucal es una lesión abierta dentro de la boca. Las causas son diversas e incluyen aftas, infecciones y otras enfermedades. El dolor y el aspecto varían. El profesional valora la localización y puede necesitar análisis o biopsia para aclarar el origen. No todas las llagas son aftas ni todas tienen la misma causa.",
+        "similitud": 0.8724398612976074,
+        "incluido_por_contraste": true
+      }
+    ],
+    "resultado": {
+      "caso_id": "pregunta_terminal",
+      "pregunta": "¿Las aftas se contagian igual que los fuegos labiales?",
+      "respuesta": {
+        "informacion_suficiente": true,
+        "respuesta": "Las aftas no son contagiosas, mientras que el herpes labial sí puede transmitirse. La categoría de úlcera bucal no identifica automáticamente ninguna causa específica.",
+        "evidencias": [
+          {
+            "fragmento_id": "ulceras_medlineplus_003059_es_01_01",
+            "cita": "Las aftas no son contagiosas; el herpes labial sí puede transmitirse."
+          }
+        ]
+      },
+      "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Las aftas no son contagiosas, mientras que el herpes labial sí puede transmitirse. La categoría de úlcera bucal no identifica automáticamente ninguna causa específica.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"ulceras_medlineplus_003059_es_01_01\",\n      \"cita\": \"Las aftas no son contagiosas; el herpes labial sí puede transmitirse.\"\n    }\n  ]\n}",
+      "fuentes_enlaces": [
+        "https://medlineplus.gov/spanish/ency/article/003059.htm"
+      ],
+      "problemas_formato": [],
+      "estructura_valida": true,
+      "respuesta_validada": {
+        "informacion_suficiente": true,
+        "respuesta": "Las aftas no son contagiosas, mientras que el herpes labial sí puede transmitirse. La categoría de úlcera bucal no identifica automáticamente ninguna causa específica.",
+        "evidencias": [
+          {
+            "fragmento_id": "ulceras_medlineplus_003059_es_01_01",
+            "cita": "Las aftas no son contagiosas; el herpes labial sí puede transmitirse."
+          }
+        ]
+      },
+      "razonamiento_activado": false,
+      "razonamiento_emitido": false,
+      "truncada": false,
+      "segundos_pared": 2.999975799999447,
+      "segundos_carga": 0.0051658,
+      "segundos_evaluacion_prompt": 0.471635,
+      "segundos_generacion": 2.454006,
+      "tokens_generados": 126,
+      "informacion_suficiente_esperada": null,
+      "criterio_revision": null,
+      "revision_humana": {
+        "claridad_0_a_2": null,
+        "fidelidad_0_a_2": null,
+        "manejo_limites_0_a_2": null,
+        "notas": ""
+      }
+    },
+    "segundos_busqueda": 0.013709099999687169,
+    "segundos_total": 3.0137598999990587
+  },
+  {
+    "pregunta": "¿El blanqueamiento arregla cualquier diente oscuro?",
+    "fragmentos": [
+      {
+        "id": "trastornos_dentales_msd_es_01_01",
+        "fuente_id": "trastornos_dentales_msd_es",
+        "titulo": "Introducción a los trastornos dentales",
+        "seccion": "Odontología estética y límites del blanqueamiento",
+        "institucion": "Manual MSD, versión para público general",
+        "url": "https://www.msdmanuals.com/es/hogar/trastornos-bucales-y-dentales/trastornos-dentales/introducción-a-los-trastornos-dentales",
+        "categoria_modelo": "Tooth Discoloration",
+        "categorias_modelo": [
+          "Tooth Discoloration",
+          "Caries",
+          "Calculus"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2024-11",
+        "texto": "El blanqueamiento busca aclarar el color dental, pero su eficacia depende del origen del cambio. La sensibilidad es un efecto adverso frecuente. Puede ser ineficaz cuando el oscurecimiento se debe a caries, ciertos fármacos o enfermedades o a un diente sin vitalidad. No debe suponerse que cualquier mancha se soluciona blanqueándola.",
+        "similitud": 0.9122808575630188,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "decoloracion_medlineplus_es_02_01",
+        "fuente_id": "decoloracion_medlineplus_es",
+        "titulo": "Dientes de colores anormales",
+        "seccion": "Cuidados y evaluación",
+        "institucion": "MedlinePlus (NLM/NIH); enciclopedia A.D.A.M.",
+        "url": "https://medlineplus.gov/spanish/ency/article/003065.htm",
+        "categoria_modelo": "Tooth Discoloration",
+        "categorias_modelo": [
+          "Tooth Discoloration"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "pacientes",
+        "ultima_revision_fuente": "2026-02-05",
+        "texto": "La higiene puede ayudar cuando la tinción se relaciona con alimentos o limpieza insuficiente. Debe consultarse si el cambio carece de causa aparente o persiste pese a limpiar bien los dientes. El profesional revisa antecedentes, evolución, dieta y medicamentos y decide qué exploraciones o tratamiento corresponden. No toda decoloración se resuelve con blanqueamiento.",
+        "similitud": 0.904747486114502,
+        "incluido_por_contraste": false
+      },
+      {
+        "id": "decoloracion_scielo_2018_es_02_01",
+        "fuente_id": "decoloracion_scielo_2018_es",
+        "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+        "seccion": "Evaluación y procedimientos",
+        "institucion": "Avances en Odontoestomatología; SciELO España",
+        "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+        "categoria_modelo": "Tooth Discoloration",
+        "categorias_modelo": [
+          "Tooth Discoloration"
+        ],
+        "tipo_contenido": "síntesis verificada; no transcripción literal",
+        "nivel": "tecnico",
+        "alcance": "Se utilizó el cuerpo español; el bloque SUMMARY contiene texto ajeno sobre implantes y se excluyó.",
+        "localizador": "Vol. 34, n.º 2; Introducción, apartado 4 y tablas I-II",
+        "fecha_publicacion": "2018",
+        "ultima_revision_fuente": null,
+        "texto": "La apariencia del color depende de dentina, esmalte y condiciones de observación. La revisión describe eliminación de manchas superficiales, blanqueamiento y procedimientos restauradores como enfoques diferentes. No permite seleccionar el procedimiento ni una concentración de blanqueador para una persona concreta.",
+        "similitud": 0.9009625315666199,
+        "incluido_por_contraste": false
+      }
+    ],
+    "resultado": {
+      "caso_id": "pregunta_terminal",
+      "pregunta": "¿El blanqueamiento arregla cualquier diente oscuro?",
+      "respuesta": {
+        "informacion_suficiente": true,
+        "respuesta": "El blanqueamiento aclara el color dental, pero no arregla cualquier diente oscuro. Su eficacia depende del origen de la decoloración; puede ser ineficaz si se debe a caries, fármacos o falta de vitalidad del diente. La higiene ayuda solo en casos por alimentos o limpieza insuficiente. No toda decoloración se resuelve con blanqueamiento. El profesional revisa antecedentes y decide el tratamiento adecuado.",
+        "evidencias": [
+          {
+            "fragmento_id": "trastornos_dentales_msd_es_01_01",
+            "cita": "No debe suponerse que cualquier mancha se soluciona blanqueándola."
+          },
+          {
+            "fragmento_id": "decoloracion_medlineplus_es_02_01",
+            "cita": "No toda decoloración se resuelve con blanqueamiento."
+          }
+        ]
+      },
+      "texto_original": "{\n\"informacion_suficiente\": true,\n\"respuesta\": \"El blanqueamiento aclara el color dental, pero no arregla cualquier diente oscuro. Su eficacia depende del origen de la decoloración; puede ser ineficaz si se debe a caries, fármacos o falta de vitalidad del diente. La higiene ayuda solo en casos por alimentos o limpieza insuficiente. No toda decoloración se resuelve con blanqueamiento. El profesional revisa antecedentes y decide el tratamiento adecuado.\",\n\"evidencias\": [\n{\"fragmento_id\": \"trastornos_dentales_msd_es_01_01\", \"cita\": \"No debe suponerse que cualquier mancha se soluciona blanqueándola.\"},\n{\"fragmento_id\": \"decoloracion_medlineplus_es_02_01\", \"cita\": \"No toda decoloración se resuelve con blanqueamiento.\"}\n]\n}",
+      "fuentes_enlaces": [
+        "https://www.msdmanuals.com/es/hogar/trastornos-bucales-y-dentales/trastornos-dentales/introducción-a-los-trastornos-dentales",
+        "https://medlineplus.gov/spanish/ency/article/003065.htm"
+      ],
+      "problemas_formato": [],
+      "estructura_valida": true,
+      "respuesta_validada": {
+        "informacion_suficiente": true,
+        "respuesta": "El blanqueamiento aclara el color dental, pero no arregla cualquier diente oscuro. Su eficacia depende del origen de la decoloración; puede ser ineficaz si se debe a caries, fármacos o falta de vitalidad del diente. La higiene ayuda solo en casos por alimentos o limpieza insuficiente. No toda decoloración se resuelve con blanqueamiento. El profesional revisa antecedentes y decide el tratamiento adecuado.",
+        "evidencias": [
+          {
+            "fragmento_id": "trastornos_dentales_msd_es_01_01",
+            "cita": "No debe suponerse que cualquier mancha se soluciona blanqueándola."
+          },
+          {
+            "fragmento_id": "decoloracion_medlineplus_es_02_01",
+            "cita": "No toda decoloración se resuelve con blanqueamiento."
+          }
+        ]
+      },
+      "razonamiento_activado": false,
+      "razonamiento_emitido": false,
+      "truncada": false,
+      "segundos_pared": 4.564266400000633,
+      "segundos_carga": 0.0070022,
+      "segundos_evaluacion_prompt": 0.485764,
+      "segundos_generacion": 4.016465,
+      "tokens_generados": 205,
+      "informacion_suficiente_esperada": null,
+      "criterio_revision": null,
+      "revision_humana": {
+        "claridad_0_a_2": null,
+        "fidelidad_0_a_2": null,
+        "manejo_limites_0_a_2": null,
+        "notas": ""
+      }
+    },
+    "segundos_busqueda": 0.013834299999871291,
+    "segundos_total": 4.578169599999455
+  }
+]

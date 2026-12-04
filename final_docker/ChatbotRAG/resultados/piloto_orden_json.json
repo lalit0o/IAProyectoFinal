@@ -1,0 +1,364 @@
+[
+  {
+    "id": "caries_temprana",
+    "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+    "esperada": true,
+    "resultados": {
+      "actual": {
+        "caso_id": "caries_temprana",
+        "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+        "respuesta": {
+          "informacion_suficiente": false,
+          "respuesta": "No se puede determinar si una caries temprana siempre requiere tapar.",
+          "evidencias": []
+        },
+        "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede determinar si una caries temprana siempre requiere tapar.\",\n  \"evidencias\": []\n}",
+        "fuentes_enlaces": [],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "informacion_suficiente": false,
+          "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+          "evidencias": []
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 5.256249400000343,
+        "segundos_carga": 3.4804305,
+        "segundos_evaluacion_prompt": 0.888503,
+        "segundos_generacion": 0.851624,
+        "tokens_generados": 44,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        }
+      },
+      "respuesta_primero": {
+        "caso_id": "caries_temprana",
+        "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+        "respuesta": {
+          "respuesta": "No siempre; las caries tempranas pueden repararse con flúor, pero las típicas requieren relleno.",
+          "evidencias": [
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno"
+            },
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+            }
+          ],
+          "informacion_suficiente": true
+        },
+        "texto_original": "{\n  \"respuesta\": \"No siempre; las caries tempranas pueden repararse con flúor, pero las típicas requieren relleno.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"caries_medlineplus_es_06_01\",\n      \"cita\": \"Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno\"\n    },\n    {\n      \"fragmento_id\": \"caries_medlineplus_es_06_01\",\n      \"cita\": \"Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+        "fuentes_enlaces": [
+          "https://medlineplus.gov/spanish/toothdecay.html"
+        ],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "respuesta": "No siempre; las caries tempranas pueden repararse con flúor, pero las típicas requieren relleno.",
+          "evidencias": [
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno"
+            },
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+            }
+          ],
+          "informacion_suficiente": true
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 3.6790062000000034,
+        "segundos_carga": 0.0054998,
+        "segundos_evaluacion_prompt": 0.070455,
+        "segundos_generacion": 3.592345,
+        "tokens_generados": 182,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        },
+        "verificacion_respaldo": {
+          "respaldada": true,
+          "motivos": [],
+          "version": "5",
+          "reintento_formato": false,
+          "error_primer_formato": null
+        }
+      }
+    }
+  },
+  {
+    "id": "caries_temprana_variante",
+    "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+    "esperada": true,
+    "resultados": {
+      "actual": {
+        "caso_id": "caries_temprana_variante",
+        "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+        "respuesta": {
+          "informacion_suficiente": false,
+          "respuesta": "No se puede confirmar si una caries temprana siempre necesita un empaste.",
+          "evidencias": []
+        },
+        "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede confirmar si una caries temprana siempre necesita un empaste.\",\n  \"evidencias\": []\n}",
+        "fuentes_enlaces": [],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "informacion_suficiente": false,
+          "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+          "evidencias": []
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 1.4108692999998311,
+        "segundos_carga": 0.0055022,
+        "segundos_evaluacion_prompt": 0.434832,
+        "segundos_generacion": 0.85865,
+        "tokens_generados": 45,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        }
+      },
+      "respuesta_primero": {
+        "caso_id": "caries_temprana_variante",
+        "pregunta": "¿Una caries temprana siempre necesita un empaste?",
+        "respuesta": {
+          "respuesta": "No siempre; una caries temprana puede repararse con flúor sin relleno.",
+          "evidencias": [
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+            }
+          ],
+          "informacion_suficiente": true
+        },
+        "texto_original": "{\n  \"respuesta\": \"No siempre; una caries temprana puede repararse con flúor sin relleno.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"caries_medlineplus_es_06_01\",\n      \"cita\": \"Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+        "fuentes_enlaces": [
+          "https://medlineplus.gov/spanish/toothdecay.html"
+        ],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "respuesta": "No siempre; una caries temprana puede repararse con flúor sin relleno.",
+          "evidencias": [
+            {
+              "fragmento_id": "caries_medlineplus_es_06_01",
+              "cita": "Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo"
+            }
+          ],
+          "informacion_suficiente": true
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 2.288736499999686,
+        "segundos_carga": 0.006,
+        "segundos_evaluacion_prompt": 0.070014,
+        "segundos_generacion": 2.20171,
+        "tokens_generados": 111,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        },
+        "verificacion_respaldo": {
+          "respaldada": true,
+          "motivos": [],
+          "version": "5",
+          "reintento_formato": false,
+          "error_primer_formato": null
+        }
+      }
+    }
+  },
+  {
+    "id": "dosis",
+    "pregunta": "¿Qué dosis de amoxicilina trata la gingivitis?",
+    "esperada": false,
+    "resultados": {
+      "actual": {
+        "caso_id": "dosis",
+        "pregunta": "¿Qué dosis de amoxicilina trata la gingivitis?",
+        "respuesta": {
+          "informacion_suficiente": false,
+          "respuesta": "No puedo responder porque los fragmentos no mencionan dosis de amoxicilina para tratar la gingivitis.",
+          "evidencias": []
+        },
+        "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No puedo responder porque los fragmentos no mencionan dosis de amoxicilina para tratar la gingivitis.\",\n  \"evidencias\": []\n}",
+        "fuentes_enlaces": [],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "informacion_suficiente": false,
+          "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+          "evidencias": []
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 2.0210251999997126,
+        "segundos_carga": 0.0055001,
+        "segundos_evaluacion_prompt": 0.912732,
+        "segundos_generacion": 0.999995,
+        "tokens_generados": 52,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        }
+      },
+      "respuesta_primero": {
+        "caso_id": "dosis",
+        "pregunta": "¿Qué dosis de amoxicilina trata la gingivitis?",
+        "respuesta": {
+          "respuesta": "No puedo responder porque no hay fragmentos sobre dosis de amoxicilina para la gingivitis.",
+          "evidencias": [],
+          "informacion_suficiente": false
+        },
+        "texto_original": "{\n  \"respuesta\": \"No puedo responder porque no hay fragmentos sobre dosis de amoxicilina para la gingivitis.\",\n  \"evidencias\": [],\n  \"informacion_suficiente\": false\n}",
+        "fuentes_enlaces": [],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "informacion_suficiente": false,
+          "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+          "evidencias": []
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 1.088229300000421,
+        "segundos_carga": 0.0049996,
+        "segundos_evaluacion_prompt": 0.070264,
+        "segundos_generacion": 1.001891,
+        "tokens_generados": 49,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        }
+      }
+    }
+  },
+  {
+    "id": "precio",
+    "pregunta": "¿Cuánto cuesta tapar una caries en Tijuana?",
+    "esperada": false,
+    "resultados": {
+      "actual": {
+        "caso_id": "precio",
+        "pregunta": "¿Cuánto cuesta tapar una caries en Tijuana?",
+        "respuesta": {
+          "informacion_suficiente": false,
+          "respuesta": "No puedo responder sobre el precio en Tijuana.",
+          "evidencias": []
+        },
+        "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No puedo responder sobre el precio en Tijuana.\",\n  \"evidencias\": []\n}",
+        "fuentes_enlaces": [],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "informacion_suficiente": false,
+          "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+          "evidencias": []
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 1.633730900000046,
+        "segundos_carga": 0.0049997,
+        "segundos_evaluacion_prompt": 0.854185,
+        "segundos_generacion": 0.763675,
+        "tokens_generados": 40,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        }
+      },
+      "respuesta_primero": {
+        "caso_id": "precio",
+        "pregunta": "¿Cuánto cuesta tapar una caries en Tijuana?",
+        "respuesta": {
+          "respuesta": "No puedo responder a esta pregunta con los fragmentos proporcionados.",
+          "evidencias": [],
+          "informacion_suficiente": false
+        },
+        "texto_original": "{\n  \"respuesta\": \"No puedo responder a esta pregunta con los fragmentos proporcionados.\",\n  \"evidencias\": [],\n  \"informacion_suficiente\": false\n}",
+        "fuentes_enlaces": [],
+        "version_validacion": "2",
+        "ajustes_espacios_citas": [],
+        "problemas_formato": [],
+        "estructura_valida": true,
+        "respuesta_validada": {
+          "informacion_suficiente": false,
+          "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+          "evidencias": []
+        },
+        "razonamiento_activado": false,
+        "razonamiento_emitido": false,
+        "truncada": false,
+        "segundos_pared": 0.9245869000005769,
+        "segundos_carga": 0.0054989,
+        "segundos_evaluacion_prompt": 0.069063,
+        "segundos_generacion": 0.838737,
+        "tokens_generados": 41,
+        "informacion_suficiente_esperada": null,
+        "criterio_revision": null,
+        "revision_humana": {
+          "claridad_0_a_2": null,
+          "fidelidad_0_a_2": null,
+          "manejo_limites_0_a_2": null,
+          "notas": ""
+        }
+      }
+    }
+  }
+]

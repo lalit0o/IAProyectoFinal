@@ -1,0 +1,58 @@
+{
+  "version_actual": "5",
+  "comparaciones": [
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T232608705697Z.json",
+      "version_instrucciones": "1",
+      "respuestas": 30,
+      "booleanos_coincidentes": 15,
+      "mediana_segundos": 2.3813864000003377,
+      "problemas_formato": 0
+    },
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T233702946265Z.json",
+      "version_instrucciones": "2",
+      "respuestas": 30,
+      "booleanos_coincidentes": 30,
+      "mediana_segundos": 2.810902250000254,
+      "problemas_formato": 0
+    },
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T233841643772Z.json",
+      "version_instrucciones": "3",
+      "respuestas": 30,
+      "booleanos_coincidentes": 30,
+      "mediana_segundos": 2.610993000000235,
+      "problemas_formato": 0
+    },
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T234041743092Z.json",
+      "version_instrucciones": "4",
+      "respuestas": 10,
+      "booleanos_coincidentes": 9,
+      "mediana_segundos": 2.73935954999979,
+      "problemas_formato": 0
+    },
+    {
+      "archivo": "generacion_qwen3.5_4b_20261202T234206356470Z.json",
+      "version_instrucciones": "5",
+      "respuestas": 10,
+      "booleanos_coincidentes": 9,
+      "mediana_segundos": 3.394409800000176,
+      "problemas_formato": 0
+    }
+  ],
+  "revision_del_asistente": {
+    "mejoras": [
+      "Distingue la etiqueta del diagnóstico en el texto del caso significado.",
+      "Propone temas para preguntar al dentista sin atribuir una mancha visible al usuario.",
+      "Reconoce ausencia de datos sobre precios y dosis."
+    ],
+    "problemas_pendientes": [
+      "En certeza marca informacion_suficiente como true pese a que la etiqueta esperada es false.",
+      "En certeza añade una relación entre radiografías y casos avanzados que no está en el fragmento.",
+      "En precio y medicamento incluye explicaciones odontológicas sin citar los fragmentos usados."
+    ],
+    "conclusion": "Mejora parcial. No considerar estas pruebas como aprobación para integrar sin revisión. Los casos ya se usaron para ajustar instrucciones; hacen falta preguntas nuevas para evaluar generalización."
+  }
+}

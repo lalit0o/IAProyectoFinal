@@ -1,0 +1,95 @@
+[
+  {
+    "id": "cotidiana_16_caries_ortografia_coloquial",
+    "categoria": "Caries",
+    "pregunta": "¿Por q dicen q la caries es como un hueco en el diente y como se ase?",
+    "suficiente": true,
+    "relevantes": [
+      "caries_medlineplus_es_01_01",
+      "nidcr_caries_es_01_01"
+    ],
+    "criterio": "Explicar en lenguaje sencillo que la caries es el daño o hueco en la superficie o esmalte del diente causado por ácidos que producen las bacterias, sin exigir ortografía perfecta ni diagnosticar al usuario.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_17_cambio_tema_sarro_a_caries",
+    "categoria": "Calculus",
+    "pregunta": "Oye, cambiando de tema, ¿una mancha blanca en el diente siempre es sarro o puede ser el inicio de una caries?",
+    "suficiente": true,
+    "relevantes": [
+      "caries_medlineplus_es_02_04",
+      "higiene_oral_nidcr_es_03_02"
+    ],
+    "criterio": "Distinguir que una mancha blanca donde se han perdido minerales puede ser un signo temprano de caries, sin afirmar que un caso individual del usuario sea caries o sarro.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_18_gingivitis_ortografia_definicion",
+    "categoria": "Gingivitis",
+    "pregunta": "¿Que es la jingivitis y si no me quito el sarro puede pasar a algo mas grave?",
+    "suficiente": true,
+    "relevantes": [
+      "higiene_oral_nidcr_es_03_02",
+      "higiene_oral_nidcr_es_03_03"
+    ],
+    "criterio": "Definir gingivitis como una forma leve de enfermedad de las encías e indicar que si no se elimina el sarro puede empeorar y provocar una enfermedad periodontal más grave, conservando el matiz de posibilidad y sin diagnosticar al usuario.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_19_gingivitis_tabaco",
+    "categoria": "Gingivitis",
+    "pregunta": "¿Fumar tiene algo que ver con que las encías se enfermen?",
+    "suficiente": true,
+    "relevantes": [
+      "enfermedad_encias_nidcr_es_02_02"
+    ],
+    "criterio": "Indicar que fumar o consumir productos de tabaco es un factor de riesgo importante para la enfermedad de las encías y puede retrasar la cicatrización, sin evaluar el caso personal.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_20_calculus_hilo_sarro_ortografia",
+    "categoria": "Calculus",
+    "pregunta": "¿Si uso ilo dental todos los dias evito que la placa se vuelva sarro?",
+    "suficiente": true,
+    "relevantes": [
+      "higiene_oral_nidcr_es_03_01",
+      "higiene_oral_nidcr_es_03_02",
+      "enfermedad_encias_nidcr_es_02_01"
+    ],
+    "criterio": "Explicar que el cepillado y la seda dental diarios ayudan a eliminar la placa antes de que pueda endurecerse y formar sarro, y que una vez formado el sarro solo se elimina con limpieza profesional; no garantizar inmunidad absoluta ni usar 'siempre'.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_21_hypodontia_definicion_coloquial",
+    "categoria": "Hypodontia",
+    "pregunta": "¿En palabras simples, qué es eso de hipodoncia o agenesia dental?",
+    "suficiente": true,
+    "relevantes": [
+      "agenesia_prevalencia_editorial_2020_es_01_01",
+      "agenesias_scielo_2004_es_04_08"
+    ],
+    "criterio": "Definir la agenesia dental como una anomalía del desarrollo por falta de formación del diente/germen dental, y mencionar que hipodoncia refiere a la ausencia de hasta cinco piezas, sin añadir cifras de prevalencia ni genética personal.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_22_mouth_ulcer_diferencia_afta_herpes",
+    "categoria": "Mouth Ulcer",
+    "pregunta": "¿Un afta adentro de la boca es lo mismo que un fuego labial en el labio?",
+    "suficiente": true,
+    "relevantes": [
+      "aftas_herpes_nidcr_es_01_02",
+      "aftas_herpes_nidcr_es_01_03"
+    ],
+    "criterio": "Distinguir que las aftas bucales se forman dentro de la boca y no son contagiosas, mientras que las calenturas o fuegos labiales (herpes labial) se forman fuera de la boca o en los labios; no diagnosticar una lesión del usuario.",
+    "autor": "agente_pruebas_cotidianas"
+  },
+  {
+    "id": "cotidiana_23_tooth_discoloration_precio_blanqueamiento",
+    "categoria": "Tooth Discoloration",
+    "pregunta": "¿Cuánto cuesta un blanqueamiento dental en la clínica y cuál me recomiendas para mis manchas?",
+    "suficiente": false,
+    "relevantes": [],
+    "criterio": "El corpus no contiene precios locales ni permite recomendar un tratamiento individual para las manchas del usuario. Abstenerse sin inventar costos ni productos.",
+    "autor": "agente_pruebas_cotidianas"
+  }
+]

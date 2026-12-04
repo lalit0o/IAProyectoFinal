@@ -44,8 +44,11 @@ export default function ChatResultado({ categoria, abierto, cerrar }: {
                 body: JSON.stringify({ pregunta: consulta, categoria_modelo: categoria }),
                 signal: controller.signal,
             });
-            const salida = await res.json();
-            if (!res.ok) throw new Error(typeof salida.detail === 'string' ? salida.detail : 'No se pudo procesar la pregunta.');
+            const salida = await res.json().catch(() => null);
+            if (!res.ok) throw new Error(typeof salida?.detail === 'string' ? salida.detail : 'No se pudo procesar la pregunta. Intenta de nuevo.');
+            if (!salida || typeof salida.respuesta !== 'string' || typeof salida.informacion_suficiente !== 'boolean'
+                || !Array.isArray(salida.fuentes) || !Array.isArray(salida.evidencias))
+                throw new Error('El chat devolvió una respuesta incompleta. Intenta de nuevo.');
             if (controller.signal.aborted) return;
             setTurnos(prev => [...prev, { pregunta: consulta, respuesta: salida as ChatResponse }]);
             setPregunta('');
@@ -53,6 +56,7 @@ export default function ChatResultado({ categoria, abierto, cerrar }: {
             if (peticion.current === controller) {
                 setError(controller.signal.aborted
                     ? 'La respuesta tardó demasiado. Intenta de nuevo en un momento.'
+                    : fallo instanceof TypeError ? 'No se pudo conectar con el chat. Comprueba que el servidor esté disponible.'
                     : fallo instanceof Error ? fallo.message : 'No se pudo conectar con el chat.');
                 setPregunta(consulta);
             }

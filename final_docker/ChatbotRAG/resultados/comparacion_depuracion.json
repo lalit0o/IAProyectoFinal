@@ -1,0 +1,25 @@
+{
+  "alcance": "Siete preguntas fijas; los controles de formato y citas no miden correccion clinica.",
+  "originales_identicos": true,
+  "fases": {
+    "antes": {
+      "fragmentos": 315,
+      "preguntas": 7,
+      "preguntas_con_descargas_en_top3": 3,
+      "salidas_que_pasan_formato_y_citas": 6,
+      "sha256_corpus": "69f1ba8b1979dc77f1b1f2cf9f1d1c923ea98d6ec75692b6ed67b98d56f5be85"
+    },
+    "despues": {
+      "fragmentos": 278,
+      "preguntas": 7,
+      "preguntas_con_descargas_en_top3": 0,
+      "salidas_que_pasan_formato_y_citas": 7,
+      "sha256_corpus": "55cc34709d7fbb7716687be8d0e65ba0c56f93e2b2ecc65db321bba654d09122"
+    }
+  },
+  "pendientes_de_respaldo_detectados": [
+    "caries_sin_dolor: no se recupera el apartado de sintomas; la respuesta afirma suficiencia sin sustentar el punto solicitado.",
+    "diente_ausente: se recuperan subtipos geneticos y Qwen generaliza un promedio de un subtipo.",
+    "manchas_cepillado: no se recupera una explicacion suficiente de las causas."
+  ]
+}

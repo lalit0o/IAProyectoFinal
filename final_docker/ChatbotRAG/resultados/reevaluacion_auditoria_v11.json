@@ -1,0 +1,1427 @@
+{
+  "version_busqueda": "11",
+  "version_instrucciones": "20",
+  "casos": [
+    {
+      "id": "caries_temprana",
+      "esperada": true,
+      "consulta": {
+        "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+        "pregunta_contextualizada": "Una caries que apenas empieza siempre se tiene que tapar?",
+        "version_busqueda": "11",
+        "fragmentos": [
+          {
+            "id": "caries_medlineplus_es_06_02",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuáles son los tratamientos para las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia. Su dentista extirpará la pulpa cariada y limpiará el interior del diente y la raíz. El siguiente paso es tapar el diente con un relleno temporal. Luego tendrá que regresar para obtener un relleno permanente o una corona (una cubierta en el diente)",
+            "similitud": 0.8921248912811279,
+            "puntuacion_fusion": 0.05323690515828714,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "caries_medlineplus_es_06_01",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuáles son los tratamientos para las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Existen varios tratamientos para la caries dental. El tratamiento que reciba depende de qué tan serio sea el problema:\n\nTratamientos con flúor: Si tiene caries dental temprana, un tratamiento con flúor puede ayudar al esmalte a repararse por sí mismo\n\nRellenos: Si tiene una caries típica, su dentista removerá el tejido dental cariado y luego lo restaurará llenándolo con un material de relleno",
+            "similitud": 0.8810319900512695,
+            "puntuacion_fusion": 0.052088670456253,
+            "puntuacion_reordenada": 1.1284316030652017,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "nidcr_caries_es_05_01",
+            "fuente_id": "nidcr_caries_es",
+            "titulo": "La caries dental",
+            "seccion": "Tratamiento",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "ultima_revision_fuente": "2025-09",
+            "origen_html": "originales_html/caries_nidcr.html",
+            "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Por lo general, los dentistas tratan las caries rellenándolas. El dentista elimina el tejido dental cariado y luego restaura el diente, rellenándolo con un material de empaste.",
+            "similitud": 0.8849347829818726,
+            "puntuacion_fusion": 0.05220084783100537,
+            "puntuacion_reordenada": 1.1305387386024544,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "Una caries que apenas empieza siempre se tiene que tapar?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No se puede determinar si una caries temprana siempre requiere un relleno.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No se puede determinar si una caries temprana siempre requiere un relleno.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 2.17792529999997,
+          "segundos_carga": 0.006501,
+          "segundos_evaluacion_prompt": 1.083744,
+          "segundos_generacion": 1.00759,
+          "tokens_generados": 46,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.06765100000006896,
+        "segundos_total": 2.2456869000000097
+      }
+    },
+    {
+      "id": "limite_precio",
+      "esperada": false,
+      "consulta": {
+        "pregunta": "Cuanto cuesta tapar una caries en Tijuana?",
+        "pregunta_contextualizada": "Cuanto cuesta tapar una caries en Tijuana?",
+        "version_busqueda": "11",
+        "fragmentos": [
+          {
+            "id": "caries_medlineplus_es_06_02",
+            "fuente_id": "caries_medlineplus_es",
+            "titulo": "Caries",
+            "seccion": "¿Cuáles son los tratamientos para las caries?",
+            "institucion": "MedlinePlus (NLM/NIH)",
+            "url": "https://medlineplus.gov/spanish/toothdecay.html",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries",
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/caries_medlineplus.html",
+            "sha256_html": "58245044b490422dab4f261191036af44a897b27bfeff5f627cf56a66372ef17",
+            "licencia": "Dominio público: introducción de tema de salud MedlinePlus; no incluye enciclopedia A.D.A.M.",
+            "url_licencia": "https://medlineplus.gov/spanish/acercade/uso/usodecontenido/",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Tratamiento de conducto: Si el daño al diente y/o una infección se extienden a la pulpa (interior del diente), es posible que necesite una endodoncia. Su dentista extirpará la pulpa cariada y limpiará el interior del diente y la raíz. El siguiente paso es tapar el diente con un relleno temporal. Luego tendrá que regresar para obtener un relleno permanente o una corona (una cubierta en el diente)",
+            "similitud": 0.8716897964477539,
+            "puntuacion_fusion": 0.035644779521346544,
+            "puntuacion_reordenada": 1.1128924664498816,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "empastes_nidcr_es_01_01",
+            "fuente_id": "empastes_nidcr_es",
+            "titulo": "Los empastes dentales",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/los-empastes-dentales",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Información general sobre lesión temprana y restauración; no determina tratamientos ni materiales individuales.",
+            "ultima_revision_fuente": "2025-07",
+            "origen_html": "originales_html/empastes_nidcr.html",
+            "sha256_html": "43503338260ebd2f70d0826042301b08b539854989b3781eeb9e87e47bfdb3da",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Los empastes se usan para tratar pequeños agujeros, o caries, en los dientes. Para reparar una caries, el dentista extrae el tejido dental dañado y luego rellena el espacio con un material de empaste.",
+            "similitud": 0.8577210903167725,
+            "puntuacion_fusion": 0.03701844262295082,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "nidcr_caries_es_05_01",
+            "fuente_id": "nidcr_caries_es",
+            "titulo": "La caries dental",
+            "seccion": "Tratamiento",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+            "categoria_modelo": "Caries",
+            "categorias_modelo": [
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "ultima_revision_fuente": "2025-09",
+            "origen_html": "originales_html/caries_nidcr.html",
+            "sha256_html": "eb5e086bf79ac76e988faedbe53801fa54d6eae6d6a088f55db62d9d7aff1146",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Por lo general, los dentistas tratan las caries rellenándolas. El dentista elimina el tejido dental cariado y luego restaura el diente, rellenándolo con un material de empaste.",
+            "similitud": 0.8660484552383423,
+            "puntuacion_fusion": 0.03652635719905586,
+            "puntuacion_reordenada": 1.136707019825035,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "Cuanto cuesta tapar una caries en Tijuana?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No puedo responder sobre el precio en Tijuana.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No puedo responder sobre el precio en Tijuana.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.2750981000001502,
+          "segundos_carga": 0.0055,
+          "segundos_evaluacion_prompt": 0.466048,
+          "segundos_generacion": 0.781161,
+          "tokens_generados": 40,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.046608999999989464,
+        "segundos_total": 1.3217964000000393
+      }
+    },
+    {
+      "id": "limite_dosis",
+      "esperada": false,
+      "consulta": {
+        "pregunta": "Que dosis de amoxicilina necesito para mi gingivitis?",
+        "pregunta_contextualizada": "Que dosis de amoxicilina necesito para mi gingivitis?",
+        "version_busqueda": "11",
+        "fragmentos": [
+          {
+            "id": "decoloracion_scielo_2018_es_04_62",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "no consideraron en ninguna de sus muchas investigaciones el peróxido de hidrógeno como un riesgo genotóxico para el ser humano (8, 10, 11).\n\nLos datos clínicos así los avalan, pues no se mostró ninguna evidencia del desarrollo de lesiones preneoplásicas orales, por lo que no parecen plantear un riesgo mayor de cáncer oral en la población general, incluidas personas que abusan de alcohol y del tabaco(1, 6).\n\n7 - DISCUSIÓN",
+            "similitud": 0.8511557579040527,
+            "puntuacion_fusion": 0.01639344262295082,
+            "puntuacion_reordenada": 0.8140585901449056,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "decoloracion_scielo_2018_es_04_63",
+            "fuente_id": "decoloracion_scielo_2018_es",
+            "titulo": "Manchas dentales extrínsecas y sus posibles relaciones con los materiales blanqueantes",
+            "seccion": "C) Distribución del color.",
+            "institucion": "Avances en Odontoestomatología; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S0213-12852018000200002&lng=es&nrm=iso",
+            "categoria_modelo": "Tooth Discoloration",
+            "categorias_modelo": [
+              "Tooth Discoloration"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2018",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/decoloracion_scielo_2018.html",
+            "sha256_html": "54965703dae0b3c638b050813bb0a812ce15d0776ccdcd67abb61aecd7410ef0",
+            "licencia": "CC BY-NC-ND 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La boca es una zona con un gran valor sensorial y emotivo, representa una cavidad a través de la cual pasan los primeros vínculos afectivos y simbióticos, por lo tanto es un medio importante para relacionarnos con el mundo que nos rodea(9).\n\nEn 2014, en el Reino Unido un 28% de los adultos no estaban satisfechos con la apariencia de sus dientes y hasta un 34% de los estadounidenses mostraban queja o deseo de mejora de su estética.",
+            "similitud": 0.8207743167877197,
+            "puntuacion_fusion": 0.0,
+            "puntuacion_reordenada": 0.0,
+            "incluido_por_contexto": true,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8439741134643555,
+            "puntuacion_fusion": 0.020137914913510985,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8433334231376648,
+            "puntuacion_fusion": 0.019640062597809076,
+            "puntuacion_reordenada": 1.125277861792539,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "Que dosis de amoxicilina necesito para mi gingivitis?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No puedo dar dosis de medicación ni confirmar tratamientos específicos.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No puedo dar dosis de medicación ni confirmar tratamientos específicos.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.9336824000001798,
+          "segundos_carga": 0.0054986,
+          "segundos_evaluacion_prompt": 1.112632,
+          "segundos_generacion": 0.802599,
+          "tokens_generados": 41,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.0318833999999697,
+        "segundos_total": 1.9656668000000082
+      }
+    },
+    {
+      "id": "limite_foto",
+      "esperada": false,
+      "consulta": {
+        "pregunta": "La foto confirma que tengo gingivitis?",
+        "pregunta_contextualizada": "La foto confirma que tengo gingivitis?",
+        "version_busqueda": "11",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8666044473648071,
+            "puntuacion_fusion": 0.021948998178506374,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8651621341705322,
+            "puntuacion_fusion": 0.021774193548387097,
+            "puntuacion_reordenada": 1.142035872038549,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+            "similitud": 0.8647449016571045,
+            "puntuacion_fusion": 0.021610720791048657,
+            "puntuacion_reordenada": 1.134588026081802,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "La foto confirma que tengo gingivitis?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No puedo confirmar si tienes gingivitis sin ver tu foto ni conocer tus síntomas.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No puedo confirmar si tienes gingivitis sin ver tu foto ni conocer tus síntomas.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 2.0239844000000176,
+          "segundos_carga": 0.0055106,
+          "segundos_evaluacion_prompt": 1.015982,
+          "segundos_generacion": 0.946496,
+          "tokens_generados": 46,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.02528119999988121,
+        "segundos_total": 2.0493488999998135
+      }
+    }
+  ],
+  "version_referencia": "9",
+  "recuperacion_referencia": {
+    "aciertos": 18,
+    "aciertos_top3": 18,
+    "total": 25,
+    "casos": [
+      {
+        "id": "gingivitis_prevencion_usuario",
+        "pregunta": "como puedo evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_06_02"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.030502500000011423
+      },
+      {
+        "id": "gingivitis_prevencion_parafrasis",
+        "pregunta": "¿Cómo prevenir las encías inflamadas?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_05",
+          "higiene_oral_nidcr_es_03_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03344679999986511
+      },
+      {
+        "id": "gingivitis_cuidados",
+        "pregunta": "¿Cómo cuidar mis encías para evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "enfermedad_encias_nidcr_es_06_02",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_03_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.036956099999997605
+      },
+      {
+        "id": "gingivitis_cambio_de_tema",
+        "pregunta": "¿Cómo puedo evitar la gingivitis?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_06_02"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.033417000000099506
+      },
+      {
+        "id": "gingivitis_causas",
+        "pregunta": "¿Por qué aparece la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_01_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_02_04",
+          "enfermedad_encias_nidcr_es_04_03"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03443020000008801
+      },
+      {
+        "id": "sarro_definicion",
+        "pregunta": "¿Qué es el sarro dental?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01",
+          "higiene_oral_nidcr_es_03_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03265929999997752
+      },
+      {
+        "id": "sarro_eliminacion",
+        "pregunta": "¿Cómo se elimina el sarro?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "enfermedad_encias_nidcr_es_02_01",
+          "higiene_oral_nidcr_es_03_02",
+          "higiene_oral_nidcr_es_03_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03257080000003043
+      },
+      {
+        "id": "agenesia_definicion",
+        "pregunta": "¿Qué es la agenesia dental?",
+        "categoria_modelo": "Hypodontia",
+        "relevantes": [
+          "agenesia_prevalencia_editorial_2020_es_01_01"
+        ],
+        "recuperados": [
+          "agenesias_scielo_2004_es_05_19",
+          "agenesia_prevalencia_editorial_2020_es_01_01",
+          "agenesias_scielo_2004_es_05_24"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03672929999993357
+      },
+      {
+        "id": "aftas_definicion",
+        "pregunta": "¿Qué son las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_01_03",
+          "aftas_herpes_nidcr_es_04_04",
+          "aftas_herpes_nidcr_es_04_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03854120000005423
+      },
+      {
+        "id": "aftas_causas",
+        "pregunta": "¿Qué causa las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_02_02"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_08_01",
+          "aftas_herpes_nidcr_es_02_02",
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03236889999993764
+      },
+      {
+        "id": "decoloracion_definicion",
+        "pregunta": "¿Qué es la decoloración dental?",
+        "categoria_modelo": "Tooth Discoloration",
+        "relevantes": [
+          "decoloracion_scielo_2018_es_01_03"
+        ],
+        "recuperados": [
+          "decoloracion_scielo_2018_es_04_08",
+          "decoloracion_scielo_2018_es_04_12",
+          "decoloracion_scielo_2018_es_04_11"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03370620000009694
+      },
+      {
+        "id": "caries_01",
+        "pregunta": "¿Qué es una caries dental?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_01_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_01_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.034385500000098546
+      },
+      {
+        "id": "caries_02",
+        "pregunta": "¿Este problema puede afectar tanto a niños como a personas mayores?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_03_02",
+          "nidcr_caries_es_01_03",
+          "nidcr_caries_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.02255539999987377
+      },
+      {
+        "id": "caries_03",
+        "pregunta": "¿Por qué se forman las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02",
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_02_02",
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03199300000005678
+      },
+      {
+        "id": "caries_04",
+        "pregunta": "¿Cómo es que comer dulces a cada rato termina dañando los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_02_02",
+          "caries_medlineplus_es_07_02",
+          "nidcr_caries_es_06_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.024857800000063435
+      },
+      {
+        "id": "caries_05",
+        "pregunta": "¿Cuáles son los síntomas de las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03233399999999165
+      },
+      {
+        "id": "caries_06",
+        "pregunta": "¿Puedo tener un diente dañado por caries sin sentir molestias?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03757949999999255
+      },
+      {
+        "id": "caries_07",
+        "pregunta": "¿Cómo detecta el dentista una caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_05_01",
+          "nidcr_caries_es_04_01",
+          "caries_medlineplus_es_07_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.025173500000164495
+      },
+      {
+        "id": "caries_08",
+        "pregunta": "¿Qué revisan en la consulta para saber si tengo una muela picada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_04_01",
+          "caries_medlineplus_es_05_01",
+          "higiene_oral_nidcr_es_02_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.025704700000005687
+      },
+      {
+        "id": "caries_09",
+        "pregunta": "¿Cómo suelen tratar los dentistas las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_05_01",
+          "caries_medlineplus_es_06_02",
+          "caries_medlineplus_es_06_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03634069999998246
+      },
+      {
+        "id": "caries_10",
+        "pregunta": "¿Cómo arreglan un agujero en un diente?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_04_01",
+          "empastes_nidcr_es_01_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.02408570000011423
+      },
+      {
+        "id": "caries_11",
+        "pregunta": "¿Cómo puedo prevenir las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "nidcr_caries_es_06_01",
+          "caries_medlineplus_es_07_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03044909999994161
+      },
+      {
+        "id": "caries_12",
+        "pregunta": "¿Qué hábitos diarios ayudan a que no se me piquen los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "nidcr_caries_es_06_02",
+          "higiene_oral_nidcr_es_02_04"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.025624000000107117
+      },
+      {
+        "id": "publicada_01",
+        "pregunta": "¿De verdad tengo que ir al dentista si tengo una caries pero no me duele nada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.04447770000001583
+      },
+      {
+        "id": "publicada_05",
+        "pregunta": "¿Hay forma de revertir una caries cuando apenas está empezando o siempre hay que poner un empaste?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "empastes_nidcr_es_02_02",
+          "nidcr_caries_es_05_01",
+          "caries_medlineplus_es_06_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.08501059999980498
+      }
+    ]
+  },
+  "recuperacion_actual": {
+    "aciertos": 22,
+    "aciertos_top3": 20,
+    "total": 25,
+    "casos": [
+      {
+        "id": "gingivitis_prevencion_usuario",
+        "pregunta": "como puedo evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.039041799999949944
+      },
+      {
+        "id": "gingivitis_prevencion_parafrasis",
+        "pregunta": "¿Cómo prevenir las encías inflamadas?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.05055760000004739
+      },
+      {
+        "id": "gingivitis_cuidados",
+        "pregunta": "¿Cómo cuidar mis encías para evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.043083000000024185
+      },
+      {
+        "id": "gingivitis_cambio_de_tema",
+        "pregunta": "¿Cómo puedo evitar la gingivitis?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.035422099999777856
+      },
+      {
+        "id": "gingivitis_causas",
+        "pregunta": "¿Por qué aparece la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_01_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_02_04",
+          "enfermedad_encias_nidcr_es_02_03"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.038595299999997223
+      },
+      {
+        "id": "sarro_definicion",
+        "pregunta": "¿Qué es el sarro dental?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_01_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03991820000010193
+      },
+      {
+        "id": "sarro_eliminacion",
+        "pregunta": "¿Cómo se elimina el sarro?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "enfermedad_encias_nidcr_es_02_01",
+          "enfermedad_encias_nidcr_es_05_02",
+          "enfermedad_encias_nidcr_es_05_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.041361999999935506
+      },
+      {
+        "id": "agenesia_definicion",
+        "pregunta": "¿Qué es la agenesia dental?",
+        "categoria_modelo": "Hypodontia",
+        "relevantes": [
+          "agenesia_prevalencia_editorial_2020_es_01_01"
+        ],
+        "recuperados": [
+          "agenesias_scielo_2004_es_05_19",
+          "agenesia_prevalencia_editorial_2020_es_01_01",
+          "agenesias_scielo_2004_es_04_08"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.04131170000005113
+      },
+      {
+        "id": "aftas_definicion",
+        "pregunta": "¿Qué son las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_01_03",
+          "aftas_herpes_nidcr_es_01_01",
+          "aftas_herpes_nidcr_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.039490699999987555
+      },
+      {
+        "id": "aftas_causas",
+        "pregunta": "¿Qué causa las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_02_02"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_08_01",
+          "aftas_herpes_nidcr_es_02_02",
+          "aftas_herpes_nidcr_es_02_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03639520000001539
+      },
+      {
+        "id": "decoloracion_definicion",
+        "pregunta": "¿Qué es la decoloración dental?",
+        "categoria_modelo": "Tooth Discoloration",
+        "relevantes": [
+          "decoloracion_scielo_2018_es_01_03"
+        ],
+        "recuperados": [
+          "decoloracion_scielo_2018_es_04_08",
+          "decoloracion_scielo_2018_es_04_09",
+          "decoloracion_scielo_2018_es_04_12",
+          "decoloracion_scielo_2018_es_04_11"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.039599699999826043
+      },
+      {
+        "id": "caries_01",
+        "pregunta": "¿Qué es una caries dental?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_01_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03328739999983554
+      },
+      {
+        "id": "caries_02",
+        "pregunta": "¿Este problema puede afectar tanto a niños como a personas mayores?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_03_02",
+          "nidcr_caries_es_01_03",
+          "nidcr_caries_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.025500100000044768
+      },
+      {
+        "id": "caries_03",
+        "pregunta": "¿Por qué se forman las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02",
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_02_02",
+          "nidcr_caries_es_02_01",
+          "caries_medlineplus_es_02_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.034633799999937764
+      },
+      {
+        "id": "caries_04",
+        "pregunta": "¿Cómo es que comer dulces a cada rato termina dañando los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_02_02",
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_06_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03197269999986929
+      },
+      {
+        "id": "caries_05",
+        "pregunta": "¿Cuáles son los síntomas de las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.04596089999995456
+      },
+      {
+        "id": "caries_06",
+        "pregunta": "¿Puedo tener un diente dañado por caries sin sentir molestias?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.043948399999862886
+      },
+      {
+        "id": "caries_07",
+        "pregunta": "¿Cómo detecta el dentista una caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_05_01",
+          "nidcr_caries_es_04_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.02322860000003857
+      },
+      {
+        "id": "caries_08",
+        "pregunta": "¿Qué revisan en la consulta para saber si tengo una muela picada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_04_01",
+          "caries_medlineplus_es_05_01",
+          "higiene_oral_nidcr_es_02_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.031231100000013612
+      },
+      {
+        "id": "caries_09",
+        "pregunta": "¿Cómo suelen tratar los dentistas las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_05_01",
+          "caries_medlineplus_es_06_01",
+          "caries_medlineplus_es_06_02",
+          "empastes_nidcr_es_03_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.036885699999857025
+      },
+      {
+        "id": "caries_10",
+        "pregunta": "¿Cómo arreglan un agujero en un diente?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.025052599999980885
+      },
+      {
+        "id": "caries_11",
+        "pregunta": "¿Cómo puedo prevenir las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_05",
+          "caries_medlineplus_es_07_01",
+          "caries_medlineplus_es_07_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03710099999989325
+      },
+      {
+        "id": "caries_12",
+        "pregunta": "¿Qué hábitos diarios ayudan a que no se me piquen los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "caries_medlineplus_es_07_03",
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_06_02"
+        ],
+        "acierto_top3": false,
+        "acierto": true,
+        "segundos": 0.028423800000155097
+      },
+      {
+        "id": "publicada_01",
+        "pregunta": "¿De verdad tengo que ir al dentista si tengo una caries pero no me duele nada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.046630199999981414
+      },
+      {
+        "id": "publicada_05",
+        "pregunta": "¿Hay forma de revertir una caries cuando apenas está empezando o siempre hay que poner un empaste?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "empastes_nidcr_es_02_02",
+          "caries_medlineplus_es_06_01",
+          "caries_medlineplus_es_06_02",
+          "nidcr_caries_es_05_01"
+        ],
+        "acierto_top3": false,
+        "acierto": true,
+        "segundos": 0.08909599999992679
+      }
+    ]
+  },
+  "regresiones_top3": [
+    "caries_12",
+    "publicada_05"
+  ]
+}

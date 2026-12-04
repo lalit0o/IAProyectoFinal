@@ -1,102 +1,41 @@
-# Frontend dental
+﻿# Frontend dental
 
-Desde `Front/`, instalar respetando el archivo de versiones y arrancar:
+El frontend de `Front/` integra los diseños de
+`diseno_front/detector bucal react/detector-bucal/`, adaptados a React y TypeScript.
+La carpeta original se conserva como referencia.
+
+Desde `Front/`, instala respetando el archivo de versiones y arranca:
 
 ```powershell
 npx --yes pnpm@10 install --frozen-lockfile
 npm run dev
 ```
 
-La API se ejecuta por separado; ver `Backend/README.md`. Por defecto se usa
-`http://localhost:8000`; se puede configurar `VITE_API_URL` antes de arrancar Vite.
-Si faltan los pesos del clasificador, la página muestra el error de la API y deja
-de esperar. Después del análisis, «Entender el resultado» abre el chat educativo
-con la categoría del modelo. El botón permanece junto a la imagen para reabrirlo.
-La API debe tener preparadas las dependencias del RAG, E5 y Ollama con Qwen;
-consulta las instrucciones de `Backend/README.md`.
+La API se ejecuta por separado; consulta `Backend/README.md`. Por defecto se usa
+`http://localhost:8000`. Puedes configurar `VITE_API_URL` antes de arrancar Vite.
+La interfaz usa la API real, sin resultados de demostración:
 
-El chat muestra respuestas verificadas y sus fuentes, o reconoce que no dispone
-de información suficiente. El historial solo se conserva en la pantalla mientras
-se mantiene el mismo resultado; cada pregunta se procesa de forma independiente.
-Al cambiar, eliminar o volver a analizar la imagen se reinicia el chat.
+- `POST /predecir/`: imagen en el campo `file` de un formulario multipart.
+- `POST /chat/`: JSON con `pregunta` y `categoria_modelo`.
 
-Comprobaciones:
+Sube o arrastra una imagen JPG o PNG de hasta 10 MB. Revisa la vista previa y
+presiona «Analizar imagen». El resultado muestra las puntuaciones de todas las
+categorías. Los nombres se presentan en español; el chat recibe la categoría
+original de la API.
+
+«Entender el resultado» abre el chat educativo junto a la imagen. Muestra las
+fuentes y citas de respaldo de cada respuesta. Cerrar y reabrir el chat conserva
+la conversación y cualquier consulta pendiente. Cada pregunta se procesa de forma
+independiente. «Analizar otra imagen» reinicia el resultado y la conversación, y
+cancela cualquier solicitud pendiente. También puedes eliminar la imagen durante
+el análisis para cancelar la espera.
+
+Si la API no está disponible, devuelve una respuesta incompleta o no tiene los
+pesos del modelo, se muestra el error y se permite reintentar. El chat necesita
+las dependencias de RAG, E5 y Ollama descritas en `Backend/README.md`.
+
+Para verificar TypeScript y generar la versión de producción:
 
 ```powershell
 npm run build
-npm run lint
-```
-
-## Notas de la plantilla React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```

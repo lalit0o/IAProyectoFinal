@@ -1,0 +1,26 @@
+{
+  "Caries": {
+    "nombre": "Caries dental",
+    "alias": ["caries", "diente picado", "muela picada", "dientes picados"]
+  },
+  "Calculus": {
+    "nombre": "Sarro o cálculo dental",
+    "alias": ["sarro", "calculo dental", "tartaro dental", "odontolito", "piedra en los dientes"]
+  },
+  "Gingivitis": {
+    "nombre": "Gingivitis",
+    "alias": ["gingivitis", "inflamacion de encias", "encias inflamadas", "enfermedad de las encias"]
+  },
+  "Hypodontia": {
+    "nombre": "Hipodoncia o agenesia dental",
+    "alias": ["hipodoncia", "agenesia dental", "agenesia dentaria", "oligodoncia", "anodoncia", "dientes que nunca salieron"]
+  },
+  "Mouth Ulcer": {
+    "nombre": "Úlceras bucales",
+    "alias": ["ulcera", "ulceras", "llaga", "llagas", "afta", "aftas", "herpes labial", "fuego labial", "fuegos labiales", "calenturas labiales"]
+  },
+  "Tooth Discoloration": {
+    "nombre": "Decoloración dental",
+    "alias": ["decoloracion", "pigmentacion dental", "manchas en los dientes", "dientes amarillos", "diente oscuro", "blanqueamiento", "fluorosis"]
+  }
+}

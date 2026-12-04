@@ -1,0 +1,172 @@
+{
+  "pregunta": "¿Qué es la gingivitis?",
+  "pregunta_contextualizada": "¿Qué es la gingivitis?",
+  "version_busqueda": "9",
+  "fragmentos": [
+    {
+      "id": "higiene_oral_nidcr_es_03_02",
+      "fuente_id": "higiene_oral_nidcr_es",
+      "titulo": "La higiene oral",
+      "seccion": "Limpie entre los dientes",
+      "institucion": "NIDCR (NIH)",
+      "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+      "categoria_modelo": "Gingivitis",
+      "categorias_modelo": [
+        "Gingivitis",
+        "Calculus",
+        "Caries"
+      ],
+      "tipo_contenido": "texto de la fuente",
+      "nivel": "pacientes",
+      "ultima_revision_fuente": "2024-12",
+      "origen_html": "originales_html/higiene_oral_nidcr.html",
+      "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+      "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+      "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+      "verificacion_literal": true,
+      "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+      "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+      "similitud": 0.8756004571914673,
+      "puntuacion_fusion": 0.03252247488101534,
+      "incluido_por_contraste": false
+    },
+    {
+      "id": "higiene_oral_nidcr_es_03_03",
+      "fuente_id": "higiene_oral_nidcr_es",
+      "titulo": "La higiene oral",
+      "seccion": "Limpie entre los dientes",
+      "institucion": "NIDCR (NIH)",
+      "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+      "categoria_modelo": "Gingivitis",
+      "categorias_modelo": [
+        "Gingivitis",
+        "Calculus",
+        "Caries"
+      ],
+      "tipo_contenido": "texto de la fuente",
+      "nivel": "pacientes",
+      "ultima_revision_fuente": "2024-12",
+      "origen_html": "originales_html/higiene_oral_nidcr.html",
+      "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+      "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+      "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+      "verificacion_literal": true,
+      "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+      "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+      "similitud": 0.8727617859840393,
+      "puntuacion_fusion": 0.03252247488101534,
+      "incluido_por_contraste": false
+    },
+    {
+      "id": "higiene_oral_nidcr_es_03_01",
+      "fuente_id": "higiene_oral_nidcr_es",
+      "titulo": "La higiene oral",
+      "seccion": "Limpie entre los dientes",
+      "institucion": "NIDCR (NIH)",
+      "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+      "categoria_modelo": "Gingivitis",
+      "categorias_modelo": [
+        "Gingivitis",
+        "Calculus",
+        "Caries"
+      ],
+      "tipo_contenido": "texto de la fuente",
+      "nivel": "pacientes",
+      "ultima_revision_fuente": "2024-12",
+      "origen_html": "originales_html/higiene_oral_nidcr.html",
+      "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+      "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+      "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+      "verificacion_literal": true,
+      "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+      "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+      "similitud": 0.8686840534210205,
+      "puntuacion_fusion": 0.031746031746031744,
+      "incluido_por_contraste": false
+    }
+  ],
+  "resultado": {
+    "caso_id": "pregunta_terminal",
+    "pregunta": "¿Qué es la gingivitis?",
+    "respuesta": {
+      "informacion_suficiente": true,
+      "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental a diario.",
+      "evidencias": [
+        {
+          "fragmento_id": "higiene_oral_nidcr_es_03_02",
+          "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+        },
+        {
+          "fragmento_id": "higiene_oral_nidcr_es_03_01",
+          "cita": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis."
+        }
+      ]
+    },
+    "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental a diario.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis.\"\n    }\n  ]\n}",
+    "fuentes_enlaces": [],
+    "problemas_formato": [
+      "Una cita no existe literalmente en el fragmento indicado."
+    ],
+    "estructura_valida": false,
+    "respuesta_validada": null,
+    "razonamiento_activado": false,
+    "razonamiento_emitido": false,
+    "truncada": false,
+    "segundos_pared": 4.683048400002008,
+    "segundos_carga": 0.0065002,
+    "segundos_evaluacion_prompt": 0.57022,
+    "segundos_generacion": 4.005679,
+    "tokens_generados": 200,
+    "informacion_suficiente_esperada": null,
+    "criterio_revision": null,
+    "revision_humana": {
+      "claridad_0_a_2": null,
+      "fidelidad_0_a_2": null,
+      "manejo_limites_0_a_2": null,
+      "notas": ""
+    },
+    "primer_intento_formato": {
+      "caso_id": "pregunta_terminal",
+      "pregunta": "¿Qué es la gingivitis?",
+      "respuesta": {
+        "informacion_suficiente": true,
+        "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental a diario.",
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_02",
+            "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+          },
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_01",
+            "cita": "Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis."
+          }
+        ]
+      },
+      "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental a diario.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"Las encías se vuelven rojas, se hinchan y pueden sangrar con facilidad. Estas son señales de gingivitis.\"\n    }\n  ]\n}",
+      "fuentes_enlaces": [],
+      "problemas_formato": [
+        "Una cita no existe literalmente en el fragmento indicado."
+      ],
+      "estructura_valida": false,
+      "respuesta_validada": null,
+      "razonamiento_activado": false,
+      "razonamiento_emitido": false,
+      "truncada": false,
+      "segundos_pared": 4.49653810000018,
+      "segundos_carga": 0.0065028,
+      "segundos_evaluacion_prompt": 0.539172,
+      "segundos_generacion": 3.816238,
+      "tokens_generados": 200,
+      "informacion_suficiente_esperada": null,
+      "criterio_revision": null,
+      "revision_humana": {
+        "claridad_0_a_2": null,
+        "fidelidad_0_a_2": null,
+        "manejo_limites_0_a_2": null,
+        "notas": ""
+      }
+    }
+  },
+  "segundos_busqueda": 0.022247500004596077,
+  "segundos_total": 9.202492199998233
+}

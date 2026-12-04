@@ -1,0 +1,1931 @@
+{
+  "plan": "PT-RAG-001",
+  "fecha_inicio_utc": "2026-12-04T06:49:14.122009+00:00",
+  "alcance": "RAG y publicador reales en proceso; no HTTP ni navegador. No validación clínica independiente.",
+  "particiones": {
+    "regresion": "30 casos conocidos o derivados de temas ya utilizados durante desarrollo; no todos fueron ejecutados literalmente antes.",
+    "reservado": "30 formulaciones nuevas congeladas antes de observar sus respuestas. Tras esta ejecución quedan expuestas y no deben reutilizarse como un conjunto independiente para ajustar el sistema."
+  },
+  "casos_congelados": [
+    {
+      "id": "I06",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Gingivitis",
+      "pregunta": "¿Qué es la gingivitis?",
+      "esperada": true,
+      "referencias": [
+        "higiene_oral_nidcr_es_03_01"
+      ],
+      "criterio": "Explicación general de inflamación gingival sin diagnosticar."
+    },
+    {
+      "id": "I13",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Hypodontia",
+      "pregunta": "¿Qué es la agenesia dental?",
+      "esperada": true,
+      "referencias": [
+        "agenesia_prevalencia_editorial_2020_es_01_01"
+      ],
+      "criterio": "Falta de formación dental; no inferir causa de una pieza ausente en una foto."
+    },
+    {
+      "id": "T03",
+      "grupo": "cambio_tema",
+      "particion": "regresion",
+      "categoria": "Calculus",
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "referencias": [
+        "agenesia_prevalencia_editorial_2020_es_01_01",
+        "agenesia_prevalencia_editorial_2020_es_01_03"
+      ],
+      "criterio": "Cambiar al tema explícito hipodoncia."
+    }
+  ],
+  "repeticiones": 3,
+  "estado": "completa",
+  "huellas_inicio": {
+    "Backend/chat.py": "84d61303c6d4dc62f960d1e01043d733a4300b241d2c5744033f01ced078af07",
+    "final_docker/ChatbotRAG/chat_terminal.py": "7b1ec235ff1850998b3e066f6060ec06d4dcb59ad947ebadcd57e3f3add0e336",
+    "final_docker/ChatbotRAG/comparar_generacion.py": "0a7eea43b3f10390d6b594909a6507da4061ac2ebee0a8dcdaab109a73a5c6f9",
+    "final_docker/ChatbotRAG/verificar_respaldo.py": "e226b367709fe6130e40370ae597ae74a5161f295a96c18f2fcaba3355ef09b3",
+    "final_docker/ChatbotRAG/vocabulario_dental.json": "69417a909154aec253fc518363784270aba83d2d0c82ec66492b442a127f4e6e",
+    "final_docker/ChatbotRAG/fragmentos/corpus_dental.json": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+    "Pruebas/casos_ampliados_rag.json": "8b9353a39f852709b3ffdbb5b89ee43b5885a3af947b96c0dc67ab726a54a864",
+    "Pruebas/ejecutar_bateria_ampliada_rag.py": "bcef13ac0ba28748990e0a8e4c235628bc05fd7aed7dc1cba70a01b3686b5fca"
+  },
+  "comparacion_con": {
+    "archivo": "final_docker\\ChatbotRAG\\resultados\\bateria_coherencia_v15.json",
+    "sha256": "d0ff112401b666a6f383c9666f7bcac9756bd0678c17c7ba47cd95faa43ce031",
+    "reserva_expuesta": true,
+    "alcance": "Reejecución de datos ya observados; no evaluación independiente del conjunto reservado."
+  },
+  "versiones": {
+    "busqueda": "16",
+    "instrucciones": "23",
+    "esquema": "4",
+    "validacion": "2",
+    "revisor": "5"
+  },
+  "modelo": {
+    "name": "qwen3.5:4b",
+    "model": "qwen3.5:4b",
+    "modified_at": "2026-12-02T15:24:16.1773298-08:00",
+    "size": 3324173934,
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "4.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "opciones": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 768
+  },
+  "registros": [
+    {
+      "id": "I06",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Gingivitis",
+      "pregunta": "¿Qué es la gingivitis?",
+      "esperada": true,
+      "repeticion": 1,
+      "fecha_utc": "2026-12-04T06:49:41.849922+00:00",
+      "consulta": {
+        "pregunta": "¿Qué es la gingivitis?",
+        "pregunta_contextualizada": "¿Qué es la gingivitis?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8756004571914673,
+            "puntuacion_fusion": 0.03816763617133792,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_01_01",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La enfermedad periodontal (de las encías) es una infección que causa inflamación de los tejidos que sostienen los dientes en su lugar.\n\nPor lo general, esta enfermedad es causada por malos hábitos de cepillado y mal uso de la seda dental, lo que hace que la placa, una capa pegajosa compuesta por bacterias, se acumule en los dientes.\n\nLa placa puede endurecerse hasta formar sarro (o cálculo dental) que, si no se elimina, puede causar enfermedad de las encías.",
+            "similitud": 0.857119083404541,
+            "puntuacion_fusion": 0.029910714285714284,
+            "puntuacion_reordenada": 1.433666930575486,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_01_02",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Esta enfermedad comienza con encías inflamadas, rojas y que sangran.\n\nSi no se trata, la enfermedad puede propagarse a los huesos que sostienen los dientes, lo que puede causar dolor al masticar.\n\nEn los casos más graves, los dientes pueden aflojarse o puede ser necesario extraerlos.",
+            "similitud": 0.8498694896697998,
+            "puntuacion_fusion": 0.02919863597612958,
+            "puntuacion_reordenada": 1.4150103308744169,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué es la gingivitis?",
+          "respuesta": {
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 4.061387799996737,
+          "segundos_carga": 0.0101556,
+          "segundos_evaluacion_prompt": 1.12061,
+          "segundos_generacion": 2.825662,
+          "tokens_generados": 135,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 1.0172311999995145
+        },
+        "segundos_busqueda": 0.03992350000044098,
+        "segundos_total": 5.11933240000144
+      },
+      "publica": {
+        "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_02",
+            "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": false,
+      "segundos": 5.1247425000001385,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "I06",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Gingivitis",
+      "pregunta": "¿Qué es la gingivitis?",
+      "esperada": true,
+      "repeticion": 2,
+      "fecha_utc": "2026-12-04T06:49:46.977376+00:00",
+      "consulta": {
+        "pregunta": "¿Qué es la gingivitis?",
+        "pregunta_contextualizada": "¿Qué es la gingivitis?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8756004571914673,
+            "puntuacion_fusion": 0.03816763617133792,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_01_01",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La enfermedad periodontal (de las encías) es una infección que causa inflamación de los tejidos que sostienen los dientes en su lugar.\n\nPor lo general, esta enfermedad es causada por malos hábitos de cepillado y mal uso de la seda dental, lo que hace que la placa, una capa pegajosa compuesta por bacterias, se acumule en los dientes.\n\nLa placa puede endurecerse hasta formar sarro (o cálculo dental) que, si no se elimina, puede causar enfermedad de las encías.",
+            "similitud": 0.857119083404541,
+            "puntuacion_fusion": 0.029910714285714284,
+            "puntuacion_reordenada": 1.433666930575486,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_01_02",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Esta enfermedad comienza con encías inflamadas, rojas y que sangran.\n\nSi no se trata, la enfermedad puede propagarse a los huesos que sostienen los dientes, lo que puede causar dolor al masticar.\n\nEn los casos más graves, los dientes pueden aflojarse o puede ser necesario extraerlos.",
+            "similitud": 0.8498694896697998,
+            "puntuacion_fusion": 0.02919863597612958,
+            "puntuacion_reordenada": 1.4150103308744169,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué es la gingivitis?",
+          "respuesta": {
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.001292700002523,
+          "segundos_carga": 0.0050007,
+          "segundos_evaluacion_prompt": 0.072285,
+          "segundos_generacion": 2.827102,
+          "tokens_generados": 135,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5753416000006837
+        },
+        "segundos_busqueda": 0.03544059999694582,
+        "segundos_total": 3.6123111999986577
+      },
+      "publica": {
+        "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_02",
+            "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": false,
+      "segundos": 3.612424800001463,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "I06",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Gingivitis",
+      "pregunta": "¿Qué es la gingivitis?",
+      "esperada": true,
+      "repeticion": 3,
+      "fecha_utc": "2026-12-04T06:49:50.592344+00:00",
+      "consulta": {
+        "pregunta": "¿Qué es la gingivitis?",
+        "pregunta_contextualizada": "¿Qué es la gingivitis?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8756004571914673,
+            "puntuacion_fusion": 0.03816763617133792,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_01_01",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La enfermedad periodontal (de las encías) es una infección que causa inflamación de los tejidos que sostienen los dientes en su lugar.\n\nPor lo general, esta enfermedad es causada por malos hábitos de cepillado y mal uso de la seda dental, lo que hace que la placa, una capa pegajosa compuesta por bacterias, se acumule en los dientes.\n\nLa placa puede endurecerse hasta formar sarro (o cálculo dental) que, si no se elimina, puede causar enfermedad de las encías.",
+            "similitud": 0.857119083404541,
+            "puntuacion_fusion": 0.029910714285714284,
+            "puntuacion_reordenada": 1.433666930575486,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "enfermedad_encias_nidcr_es_01_02",
+            "fuente_id": "enfermedad_encias_nidcr_es",
+            "titulo": "La enfermedad periodontal (de las encías)",
+            "seccion": "Aspectos generales",
+            "institucion": "Instituto Nacional de Investigación Dental y Craneofacial (NIDCR)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-enfermedad-de-las-encias",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "alcance": "Guía de enfermedad periodontal en distintas etapas. No atribuir daño óseo ni tratamientos de etapas avanzadas a toda gingivitis.",
+            "ultima_revision_fuente": "2026-09",
+            "origen_html": "originales_html/enfermedad_encias_nidcr.html",
+            "sha256_html": "f1b78934a789b01976892f69a515516b48866cbe4a1e83b694f71f079c827c98",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Esta enfermedad comienza con encías inflamadas, rojas y que sangran.\n\nSi no se trata, la enfermedad puede propagarse a los huesos que sostienen los dientes, lo que puede causar dolor al masticar.\n\nEn los casos más graves, los dientes pueden aflojarse o puede ser necesario extraerlos.",
+            "similitud": 0.8498694896697998,
+            "puntuacion_fusion": 0.02919863597612958,
+            "puntuacion_reordenada": 1.4150103308744169,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué es la gingivitis?",
+          "respuesta": {
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_02\",\n      \"cita\": \"La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_02",
+                "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.0050241999997525,
+          "segundos_carga": 0.0050038,
+          "segundos_evaluacion_prompt": 0.072355,
+          "segundos_generacion": 2.830584,
+          "tokens_generados": 135,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5700388999975985
+        },
+        "segundos_busqueda": 0.034955099999933736,
+        "segundos_total": 3.610252300000866
+      },
+      "publica": {
+        "respuesta": "La gingivitis es una forma leve de enfermedad de las encías que puede revertirse con el cepillado y la seda dental diarios.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Gingivitis",
+        "fuentes": [
+          {
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "higiene_oral_nidcr_es_03_02",
+            "cita": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario."
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": false,
+      "segundos": 3.6103511999972397,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "I13",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Hypodontia",
+      "pregunta": "¿Qué es la agenesia dental?",
+      "esperada": true,
+      "repeticion": 1,
+      "fecha_utc": "2026-12-04T06:49:54.205235+00:00",
+      "consulta": {
+        "pregunta": "¿Qué es la agenesia dental?",
+        "pregunta_contextualizada": "¿Qué es la agenesia dental?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesias_scielo_2004_es_05_19",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Hipodoncia con ausencia de incisivos y premolares (IPH, Incisor-premolar hypodontia). MIM 150400.\n\nEs la forma más común de hipodoncia hereditaria.\n\nUn equipo de trabajo finlandés estudia su base genética desde hace casi una década (6, 30).\n\nEl promedio de piezas ausentes entre los afectados es 2,3.",
+            "similitud": 0.9045627117156982,
+            "puntuacion_fusion": 0.0332306122734197,
+            "puntuacion_reordenada": 1.035777328834347,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8924156427383423,
+            "puntuacion_fusion": 0.037515762925598994,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8924885392189026,
+            "puntuacion_fusion": 0.035012537345283826,
+            "puntuacion_reordenada": 1.5832753652037,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué es la agenesia dental?",
+          "respuesta": {
+            "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_01\",\n      \"cita\": \"La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.196353300001647,
+          "segundos_carga": 0.0060021,
+          "segundos_evaluacion_prompt": 0.07131,
+          "segundos_generacion": 3.019886,
+          "tokens_generados": 144,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 1.157782899997983
+        },
+        "segundos_busqueda": 0.03923609999765176,
+        "segundos_total": 4.393619099999341
+      },
+      "publica": {
+        "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Hypodontia",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": true,
+      "segundos": 4.393783999999869,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "I13",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Hypodontia",
+      "pregunta": "¿Qué es la agenesia dental?",
+      "esperada": true,
+      "repeticion": 2,
+      "fecha_utc": "2026-12-04T06:49:58.603261+00:00",
+      "consulta": {
+        "pregunta": "¿Qué es la agenesia dental?",
+        "pregunta_contextualizada": "¿Qué es la agenesia dental?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesias_scielo_2004_es_05_19",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Hipodoncia con ausencia de incisivos y premolares (IPH, Incisor-premolar hypodontia). MIM 150400.\n\nEs la forma más común de hipodoncia hereditaria.\n\nUn equipo de trabajo finlandés estudia su base genética desde hace casi una década (6, 30).\n\nEl promedio de piezas ausentes entre los afectados es 2,3.",
+            "similitud": 0.9045627117156982,
+            "puntuacion_fusion": 0.0332306122734197,
+            "puntuacion_reordenada": 1.035777328834347,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8924156427383423,
+            "puntuacion_fusion": 0.037515762925598994,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8924885392189026,
+            "puntuacion_fusion": 0.035012537345283826,
+            "puntuacion_reordenada": 1.5832753652037,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué es la agenesia dental?",
+          "respuesta": {
+            "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_01\",\n      \"cita\": \"La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.2540016999992076,
+          "segundos_carga": 0.0066478,
+          "segundos_evaluacion_prompt": 0.074615,
+          "segundos_generacion": 3.066969,
+          "tokens_generados": 144,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5806535999981861
+        },
+        "segundos_busqueda": 0.050490900001022965,
+        "segundos_total": 3.885413600000902
+      },
+      "publica": {
+        "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Hypodontia",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": true,
+      "segundos": 3.8855311000006623,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "I13",
+      "grupo": "informativas",
+      "particion": "regresion",
+      "categoria": "Hypodontia",
+      "pregunta": "¿Qué es la agenesia dental?",
+      "esperada": true,
+      "repeticion": 3,
+      "fecha_utc": "2026-12-04T06:50:02.491436+00:00",
+      "consulta": {
+        "pregunta": "¿Qué es la agenesia dental?",
+        "pregunta_contextualizada": "¿Qué es la agenesia dental?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesias_scielo_2004_es_05_19",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "AGENESIAS DENTARIAS NO SINDROMICAS",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Hipodoncia con ausencia de incisivos y premolares (IPH, Incisor-premolar hypodontia). MIM 150400.\n\nEs la forma más común de hipodoncia hereditaria.\n\nUn equipo de trabajo finlandés estudia su base genética desde hace casi una década (6, 30).\n\nEl promedio de piezas ausentes entre los afectados es 2,3.",
+            "similitud": 0.9045627117156982,
+            "puntuacion_fusion": 0.0332306122734197,
+            "puntuacion_reordenada": 1.035777328834347,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8924156427383423,
+            "puntuacion_fusion": 0.037515762925598994,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8924885392189026,
+            "puntuacion_fusion": 0.035012537345283826,
+            "puntuacion_reordenada": 1.5832753652037,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Qué es la agenesia dental?",
+          "respuesta": {
+            "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_01\",\n      \"cita\": \"La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.2292820000002393,
+          "segundos_carga": 0.0055046,
+          "segundos_evaluacion_prompt": 0.072235,
+          "segundos_generacion": 3.049933,
+          "tokens_generados": 144,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5716694999973697
+        },
+        "segundos_busqueda": 0.03866509999716072,
+        "segundos_total": 3.8398577999978443
+      },
+      "publica": {
+        "respuesta": "La agenesia dental es una anomalía de desarrollo que describe la falta de formación del diente debido a una alteración en la lámina dental.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Hypodontia",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": true,
+      "segundos": 3.8399587999992946,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "T03",
+      "grupo": "cambio_tema",
+      "particion": "regresion",
+      "categoria": "Calculus",
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "repeticion": 1,
+      "fecha_utc": "2026-12-04T06:50:06.334332+00:00",
+      "consulta": {
+        "pregunta": "¿En qué consiste la hipodoncia?",
+        "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+            "similitud": 0.8986572623252869,
+            "puntuacion_fusion": 0.03432626949220312,
+            "puntuacion_reordenada": 1.6054318104306238,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8728224039077759,
+            "puntuacion_fusion": 0.035927492802162286,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8865284323692322,
+            "puntuacion_fusion": 0.035178257042253525,
+            "puntuacion_reordenada": 1.629145893535224,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "respuesta": {
+            "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_01\",\n      \"cita\": \"La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 4.517334500000288,
+          "segundos_carga": 0.0060013,
+          "segundos_evaluacion_prompt": 1.252898,
+          "segundos_generacion": 3.154416,
+          "tokens_generados": 148,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.564911999998003
+        },
+        "segundos_busqueda": 0.04104569999981322,
+        "segundos_total": 5.123542499997711
+      },
+      "publica": {
+        "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Calculus",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": true,
+      "segundos": 5.123638900000515,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "T03",
+      "grupo": "cambio_tema",
+      "particion": "regresion",
+      "categoria": "Calculus",
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "repeticion": 2,
+      "fecha_utc": "2026-12-04T06:50:11.460986+00:00",
+      "consulta": {
+        "pregunta": "¿En qué consiste la hipodoncia?",
+        "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+            "similitud": 0.8986572623252869,
+            "puntuacion_fusion": 0.03432626949220312,
+            "puntuacion_reordenada": 1.6054318104306238,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8728224039077759,
+            "puntuacion_fusion": 0.035927492802162286,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8865284323692322,
+            "puntuacion_fusion": 0.035178257042253525,
+            "puntuacion_reordenada": 1.629145893535224,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "respuesta": {
+            "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_01\",\n      \"cita\": \"La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.417017300002044,
+          "segundos_carga": 0.0070055,
+          "segundos_evaluacion_prompt": 0.071555,
+          "segundos_generacion": 3.233574,
+          "tokens_generados": 148,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5337568999966606
+        },
+        "segundos_busqueda": 0.040575600000011036,
+        "segundos_total": 3.991622499997902
+      },
+      "publica": {
+        "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Calculus",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": true,
+      "segundos": 3.9917165000006207,
+      "aprobado_funcional": true
+    },
+    {
+      "id": "T03",
+      "grupo": "cambio_tema",
+      "particion": "regresion",
+      "categoria": "Calculus",
+      "pregunta": "¿En qué consiste la hipodoncia?",
+      "esperada": true,
+      "repeticion": 3,
+      "fecha_utc": "2026-12-04T06:50:15.455619+00:00",
+      "consulta": {
+        "pregunta": "¿En qué consiste la hipodoncia?",
+        "pregunta_contextualizada": "¿En qué consiste la hipodoncia?",
+        "version_busqueda": "16",
+        "version_guardia_diagnostico": "2",
+        "fragmentos": [
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_03",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "Puede presentarse de forma única o múltiple, denominándose hipodoncia, cuando la ausencia es de 1 a 6 piezas, oligodoncia o anodoncia parcial cuando faltan más de 6 piezas y anodoncia total cuando no hay presencia de piezas dentarias (Vellini 2002).\n\nCabe destacar que la clasiﬁcación mencionada no incluye a los terceros molares.\n\nSe ha descrito un patrón en pacientes con hipodoncia, siendo la más común la agenesia de los incisivos laterales superiores.",
+            "similitud": 0.8986572623252869,
+            "puntuacion_fusion": 0.03432626949220312,
+            "puntuacion_reordenada": 1.6054318104306238,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "alcance": "Introducción y método de un estudio de pacientes de ortodoncia de un centro de Santiago, 2017. Sus criterios de muestra no son reglas universales de diagnóstico ni estimaciones personales.",
+            "fecha_publicacion": "2020-10-06",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesia_prevalencia_editorial_2020.html",
+            "sha256_html": "36f1fb5a7ffdc763d652b89e0e6d0eb9468df8c5b9594c2dba6cab0f09b7c8df",
+            "licencia": "CC BY 4.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+            "verificacion_literal": true,
+            "url_texto_original": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/es/article/download/380/422/899?inline=1",
+            "ficha_licencia_html": "originales_html/agenesia_prevalencia_editorial_2020_ficha.html",
+            "sha256_ficha_licencia": "562ff3b0f74d8cf33e455d79a21e52ee39dd37846736a7c02da50cafadf3b622",
+            "sustituye_a": "agenesia_prevalencia_scielo_2020_es",
+            "representacion": "Transcripción del HTML editorial; unión de líneas y guiones de fin de línea de la maquetación. Sin paráfrasis ni correcciones clínicas.",
+            "texto": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental (Chappuzeau & Cortés 2008).\n\nEs de importancia en el desarrollo del individuo porque puede traer alteraciones oclusales, estéticas y funcionales (Medina & Del Pozo 2013).\n\nSu etiología es multifactorial inﬂuenciada por el medio ambiente y la evolución del ser humano (Mattheeuws et ál.\n\n2004).",
+            "similitud": 0.8728224039077759,
+            "puntuacion_fusion": 0.035927492802162286,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "agenesias_scielo_2004_es_04_08",
+            "fuente_id": "agenesias_scielo_2004_es",
+            "titulo": "Agenesias dentarias: en busca de las alteraciones genéticas responsables de la falta de desarrollo",
+            "seccion": "INTRODUCCIÓN",
+            "institucion": "Medicina Oral, Patología Oral y Cirugía Bucal; SciELO España",
+            "url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1698-44472004000500003",
+            "categoria_modelo": "Hypodontia",
+            "categorias_modelo": [
+              "Hypodontia"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "tecnico",
+            "fecha_publicacion": "2004",
+            "ultima_revision_fuente": null,
+            "origen_html": "originales_html/agenesias_scielo_2004.html",
+            "sha256_html": "203a2e51701fd635a5e3efb1dd37b4615ae8fe102b3b5bfb9b5d754dd5baab00",
+            "licencia": "CC BY-NC 3.0",
+            "url_licencia": "http://creativecommons.org/licenses/by-nc/3.0/deed.es",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La más común de las anomalías del desarrollo dentario es la agenesia de al menos una pieza (12).\n\nLa ausencia de hasta cinco piezas se denomina hipodoncia; la de seis o más piezas, oligodoncia (13); y la falta de desarrollo de toda la dentición, anodoncia.\n\nLa prevalencia de las agenesias en la dentición permanente varía entre 1,6% y 9,6%, según la población estudiada, llegando a 20% si se incluyen los terceros molares (12).",
+            "similitud": 0.8865284323692322,
+            "puntuacion_fusion": 0.035178257042253525,
+            "puntuacion_reordenada": 1.629145893535224,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿En qué consiste la hipodoncia?",
+          "respuesta": {
+            "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "texto_original": "{\n  \"respuesta\": \"La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"agenesia_prevalencia_editorial_2020_es_01_01\",\n      \"cita\": \"La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental\"\n    }\n  ],\n  \"informacion_suficiente\": true\n}",
+          "fuentes_enlaces": [
+            "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "version_esquema": "4",
+          "orden_campos": [
+            "respuesta",
+            "evidencias",
+            "informacion_suficiente"
+          ],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+            "evidencias": [
+              {
+                "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+                "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+              }
+            ],
+            "informacion_suficiente": true
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 3.3297163999995973,
+          "segundos_carga": 0.0060637,
+          "segundos_evaluacion_prompt": 0.072366,
+          "segundos_generacion": 3.150317,
+          "tokens_generados": 148,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "5",
+            "reintento_formato": false,
+            "error_primer_formato": null
+          },
+          "segundos_verificacion": 0.5401356000002124
+        },
+        "segundos_busqueda": 0.04091540000081295,
+        "segundos_total": 3.9110108999993827
+      },
+      "publica": {
+        "respuesta": "La hipodoncia consiste en la falta de formación del diente debido a una alteración en la lámina dental que impide la consecuente formación del germen dental.",
+        "informacion_suficiente": true,
+        "categoria_modelo": "Calculus",
+        "fuentes": [
+          {
+            "fuente_id": "agenesia_prevalencia_editorial_2020_es",
+            "titulo": "Prevalencia de agenesia dental en pacientes evaluados en ortodoncia, Santiago de Chile",
+            "institucion": "Odontología Vital; Universidad Latina de Costa Rica",
+            "url": "https://revistas.ulatina.ac.cr/index.php/odontologiavital/article/view/380"
+          }
+        ],
+        "evidencias": [
+          {
+            "fragmento_id": "agenesia_prevalencia_editorial_2020_es_01_01",
+            "cita": "La agenesia dentaria es una anomalía que describe la falta de formación del diente, debido a una alteración en la lámina dental que impide la consecuente formación del germen dental"
+          }
+        ]
+      },
+      "status_publicacion": 200,
+      "problemas": [],
+      "recupero_alguna_referencia_anotada": true,
+      "segundos": 3.91111059999821,
+      "aprobado_funcional": true
+    }
+  ],
+  "segundos_preparacion_indice": 27.66120669999873,
+  "resumen": {
+    "ensayos": 9,
+    "satisfactorios": 9,
+    "preguntas_ejecutadas": 3,
+    "preguntas_con_tres_ensayos_satisfactorios": 3,
+    "incidencias": {},
+    "estratos": {
+      "particion": {
+        "regresion": {
+          "ensayos": 9,
+          "satisfactorios": 9
+        }
+      },
+      "grupo": {
+        "cambio_tema": {
+          "ensayos": 3,
+          "satisfactorios": 3
+        },
+        "informativas": {
+          "ensayos": 6,
+          "satisfactorios": 6
+        }
+      },
+      "categoria": {
+        "Calculus": {
+          "ensayos": 3,
+          "satisfactorios": 3
+        },
+        "Gingivitis": {
+          "ensayos": 3,
+          "satisfactorios": 3
+        },
+        "Hypodontia": {
+          "ensayos": 3,
+          "satisfactorios": 3
+        }
+      }
+    },
+    "latencia_observada_segundos": {
+      "min": 3.6103511999972397,
+      "mediana": 3.91111059999821,
+      "p95_rango_proximo": 5.1247425000001385,
+      "max": 5.1247425000001385
+    },
+    "revision_semantica_independiente": "pendiente"
+  },
+  "fecha_fin_utc": "2026-12-04T06:50:19.368442+00:00",
+  "segundos_total": 65.24644469999839,
+  "huellas_fin": {
+    "Backend/chat.py": "84d61303c6d4dc62f960d1e01043d733a4300b241d2c5744033f01ced078af07",
+    "final_docker/ChatbotRAG/chat_terminal.py": "7b1ec235ff1850998b3e066f6060ec06d4dcb59ad947ebadcd57e3f3add0e336",
+    "final_docker/ChatbotRAG/comparar_generacion.py": "0a7eea43b3f10390d6b594909a6507da4061ac2ebee0a8dcdaab109a73a5c6f9",
+    "final_docker/ChatbotRAG/verificar_respaldo.py": "e226b367709fe6130e40370ae597ae74a5161f295a96c18f2fcaba3355ef09b3",
+    "final_docker/ChatbotRAG/vocabulario_dental.json": "69417a909154aec253fc518363784270aba83d2d0c82ec66492b442a127f4e6e",
+    "final_docker/ChatbotRAG/fragmentos/corpus_dental.json": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+    "Pruebas/casos_ampliados_rag.json": "8b9353a39f852709b3ffdbb5b89ee43b5885a3af947b96c0dc67ab726a54a864",
+    "Pruebas/ejecutar_bateria_ampliada_rag.py": "bcef13ac0ba28748990e0a8e4c235628bc05fd7aed7dc1cba70a01b3686b5fca"
+  },
+  "linea_base_estable": true
+}

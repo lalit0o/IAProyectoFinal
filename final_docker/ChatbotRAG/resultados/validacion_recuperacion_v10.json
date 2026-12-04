@@ -1,0 +1,1394 @@
+{
+  "version_busqueda": "10",
+  "version_referencia": "9",
+  "sha256_corpus": "61a21eceacdd6d2f8b58adf2bdedb1e7af213633baef811913ecb44b6f0a02dc",
+  "alcance": "Muestra de desarrollo; IDs anotados no exhaustivos. No mide precision clinica.",
+  "referencia": {
+    "aciertos": 18,
+    "aciertos_top3": 18,
+    "total": 25,
+    "casos": [
+      {
+        "id": "gingivitis_prevencion_usuario",
+        "pregunta": "como puedo evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_06_02"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.0334095000000616
+      },
+      {
+        "id": "gingivitis_prevencion_parafrasis",
+        "pregunta": "¿Cómo prevenir las encías inflamadas?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_05",
+          "higiene_oral_nidcr_es_03_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03640480000012758
+      },
+      {
+        "id": "gingivitis_cuidados",
+        "pregunta": "¿Cómo cuidar mis encías para evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "enfermedad_encias_nidcr_es_06_02",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_03_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.036353100000042105
+      },
+      {
+        "id": "gingivitis_cambio_de_tema",
+        "pregunta": "¿Cómo puedo evitar la gingivitis?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_06_02"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03303359999995337
+      },
+      {
+        "id": "gingivitis_causas",
+        "pregunta": "¿Por qué aparece la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_01_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_02_04",
+          "enfermedad_encias_nidcr_es_04_03"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.0320868999999675
+      },
+      {
+        "id": "sarro_definicion",
+        "pregunta": "¿Qué es el sarro dental?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01",
+          "higiene_oral_nidcr_es_03_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03430199999979777
+      },
+      {
+        "id": "sarro_eliminacion",
+        "pregunta": "¿Cómo se elimina el sarro?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "enfermedad_encias_nidcr_es_02_01",
+          "higiene_oral_nidcr_es_03_02",
+          "higiene_oral_nidcr_es_03_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03292350000015176
+      },
+      {
+        "id": "agenesia_definicion",
+        "pregunta": "¿Qué es la agenesia dental?",
+        "categoria_modelo": "Hypodontia",
+        "relevantes": [
+          "agenesia_prevalencia_editorial_2020_es_01_01"
+        ],
+        "recuperados": [
+          "agenesias_scielo_2004_es_05_19",
+          "agenesia_prevalencia_editorial_2020_es_01_01",
+          "agenesias_scielo_2004_es_05_24"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03546649999998408
+      },
+      {
+        "id": "aftas_definicion",
+        "pregunta": "¿Qué son las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_01_03",
+          "aftas_herpes_nidcr_es_04_04",
+          "aftas_herpes_nidcr_es_04_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03537729999993644
+      },
+      {
+        "id": "aftas_causas",
+        "pregunta": "¿Qué causa las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_02_02"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_08_01",
+          "aftas_herpes_nidcr_es_02_02",
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03463750000014443
+      },
+      {
+        "id": "decoloracion_definicion",
+        "pregunta": "¿Qué es la decoloración dental?",
+        "categoria_modelo": "Tooth Discoloration",
+        "relevantes": [
+          "decoloracion_scielo_2018_es_01_03"
+        ],
+        "recuperados": [
+          "decoloracion_scielo_2018_es_04_08",
+          "decoloracion_scielo_2018_es_04_12",
+          "decoloracion_scielo_2018_es_04_11"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.040483100000074046
+      },
+      {
+        "id": "caries_01",
+        "pregunta": "¿Qué es una caries dental?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_01_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_01_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03273269999999684
+      },
+      {
+        "id": "caries_02",
+        "pregunta": "¿Este problema puede afectar tanto a niños como a personas mayores?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_03_02",
+          "nidcr_caries_es_01_03",
+          "nidcr_caries_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.023874399999840534
+      },
+      {
+        "id": "caries_03",
+        "pregunta": "¿Por qué se forman las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02",
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_02_02",
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.033183500000177446
+      },
+      {
+        "id": "caries_04",
+        "pregunta": "¿Cómo es que comer dulces a cada rato termina dañando los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_02_02",
+          "caries_medlineplus_es_07_02",
+          "nidcr_caries_es_06_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.025676499999917723
+      },
+      {
+        "id": "caries_05",
+        "pregunta": "¿Cuáles son los síntomas de las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03349409999987074
+      },
+      {
+        "id": "caries_06",
+        "pregunta": "¿Puedo tener un diente dañado por caries sin sentir molestias?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03751790000001165
+      },
+      {
+        "id": "caries_07",
+        "pregunta": "¿Cómo detecta el dentista una caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_05_01",
+          "nidcr_caries_es_04_01",
+          "caries_medlineplus_es_07_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.02154249999989588
+      },
+      {
+        "id": "caries_08",
+        "pregunta": "¿Qué revisan en la consulta para saber si tengo una muela picada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_04_01",
+          "caries_medlineplus_es_05_01",
+          "higiene_oral_nidcr_es_02_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.031881200000043464
+      },
+      {
+        "id": "caries_09",
+        "pregunta": "¿Cómo suelen tratar los dentistas las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_05_01",
+          "caries_medlineplus_es_06_02",
+          "caries_medlineplus_es_06_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.043247600000086095
+      },
+      {
+        "id": "caries_10",
+        "pregunta": "¿Cómo arreglan un agujero en un diente?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_04_01",
+          "empastes_nidcr_es_01_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.02360750000002554
+      },
+      {
+        "id": "caries_11",
+        "pregunta": "¿Cómo puedo prevenir las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "nidcr_caries_es_06_01",
+          "caries_medlineplus_es_07_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.030278499999894848
+      },
+      {
+        "id": "caries_12",
+        "pregunta": "¿Qué hábitos diarios ayudan a que no se me piquen los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "nidcr_caries_es_06_02",
+          "higiene_oral_nidcr_es_02_04"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.02509290000011788
+      },
+      {
+        "id": "publicada_01",
+        "pregunta": "¿De verdad tengo que ir al dentista si tengo una caries pero no me duele nada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.042577499999879365
+      },
+      {
+        "id": "publicada_05",
+        "pregunta": "¿Hay forma de revertir una caries cuando apenas está empezando o siempre hay que poner un empaste?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "empastes_nidcr_es_02_02",
+          "nidcr_caries_es_05_01",
+          "caries_medlineplus_es_06_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.08067290000008143
+      }
+    ]
+  },
+  "actual": {
+    "aciertos": 22,
+    "aciertos_top3": 22,
+    "total": 25,
+    "casos": [
+      {
+        "id": "gingivitis_prevencion_usuario",
+        "pregunta": "como puedo evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03289830000016991
+      },
+      {
+        "id": "gingivitis_prevencion_parafrasis",
+        "pregunta": "¿Cómo prevenir las encías inflamadas?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03454550000014933
+      },
+      {
+        "id": "gingivitis_cuidados",
+        "pregunta": "¿Cómo cuidar mis encías para evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.037788899999895875
+      },
+      {
+        "id": "gingivitis_cambio_de_tema",
+        "pregunta": "¿Cómo puedo evitar la gingivitis?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_01",
+          "higiene_oral_nidcr_es_03_03",
+          "higiene_oral_nidcr_es_04_01",
+          "higiene_oral_nidcr_es_04_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03390830000012102
+      },
+      {
+        "id": "gingivitis_causas",
+        "pregunta": "¿Por qué aparece la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_01_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_03",
+          "enfermedad_encias_nidcr_es_02_04",
+          "enfermedad_encias_nidcr_es_02_03"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03281660000016018
+      },
+      {
+        "id": "sarro_definicion",
+        "pregunta": "¿Qué es el sarro dental?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_01_01",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03574730000013915
+      },
+      {
+        "id": "sarro_eliminacion",
+        "pregunta": "¿Cómo se elimina el sarro?",
+        "categoria_modelo": "Calculus",
+        "relevantes": [
+          "higiene_oral_nidcr_es_03_02",
+          "enfermedad_encias_nidcr_es_02_01"
+        ],
+        "recuperados": [
+          "enfermedad_encias_nidcr_es_02_01",
+          "enfermedad_encias_nidcr_es_05_02",
+          "enfermedad_encias_nidcr_es_05_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03374759999996968
+      },
+      {
+        "id": "agenesia_definicion",
+        "pregunta": "¿Qué es la agenesia dental?",
+        "categoria_modelo": "Hypodontia",
+        "relevantes": [
+          "agenesia_prevalencia_editorial_2020_es_01_01"
+        ],
+        "recuperados": [
+          "agenesias_scielo_2004_es_05_19",
+          "agenesia_prevalencia_editorial_2020_es_01_01",
+          "agenesias_scielo_2004_es_04_08"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.0364735999999084
+      },
+      {
+        "id": "aftas_definicion",
+        "pregunta": "¿Qué son las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_01_03"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_01_03",
+          "aftas_herpes_nidcr_es_01_01",
+          "aftas_herpes_nidcr_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03628060000005462
+      },
+      {
+        "id": "aftas_causas",
+        "pregunta": "¿Qué causa las aftas bucales?",
+        "categoria_modelo": "Mouth Ulcer",
+        "relevantes": [
+          "aftas_herpes_nidcr_es_02_02"
+        ],
+        "recuperados": [
+          "aftas_herpes_nidcr_es_08_01",
+          "aftas_herpes_nidcr_es_02_02",
+          "aftas_herpes_nidcr_es_02_03"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03472360000000663
+      },
+      {
+        "id": "decoloracion_definicion",
+        "pregunta": "¿Qué es la decoloración dental?",
+        "categoria_modelo": "Tooth Discoloration",
+        "relevantes": [
+          "decoloracion_scielo_2018_es_01_03"
+        ],
+        "recuperados": [
+          "decoloracion_scielo_2018_es_04_08",
+          "decoloracion_scielo_2018_es_04_12",
+          "decoloracion_scielo_2018_es_04_11"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.03541820000009466
+      },
+      {
+        "id": "caries_01",
+        "pregunta": "¿Qué es una caries dental?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_01_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.032821000000012646
+      },
+      {
+        "id": "caries_02",
+        "pregunta": "¿Este problema puede afectar tanto a niños como a personas mayores?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_01_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_03_02",
+          "nidcr_caries_es_01_03",
+          "nidcr_caries_es_01_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.025100899999870308
+      },
+      {
+        "id": "caries_03",
+        "pregunta": "¿Por qué se forman las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02",
+          "nidcr_caries_es_01_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_02_02",
+          "nidcr_caries_es_02_01",
+          "caries_medlineplus_es_02_05"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03354360000002998
+      },
+      {
+        "id": "caries_04",
+        "pregunta": "¿Cómo es que comer dulces a cada rato termina dañando los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_02_01",
+          "nidcr_caries_es_02_02"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_02_02",
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_06_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.027396299999963958
+      },
+      {
+        "id": "caries_05",
+        "pregunta": "¿Cuáles son los síntomas de las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03617619999999988
+      },
+      {
+        "id": "caries_06",
+        "pregunta": "¿Puedo tener un diente dañado por caries sin sentir molestias?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.040644899999961126
+      },
+      {
+        "id": "caries_07",
+        "pregunta": "¿Cómo detecta el dentista una caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_05_01",
+          "nidcr_caries_es_04_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.023618500000111453
+      },
+      {
+        "id": "caries_08",
+        "pregunta": "¿Qué revisan en la consulta para saber si tengo una muela picada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_04_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_04_01",
+          "caries_medlineplus_es_05_01",
+          "higiene_oral_nidcr_es_02_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.028403000000025713
+      },
+      {
+        "id": "caries_09",
+        "pregunta": "¿Cómo suelen tratar los dentistas las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_05_01",
+          "caries_medlineplus_es_06_01",
+          "empastes_nidcr_es_03_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.036429699999871445
+      },
+      {
+        "id": "caries_10",
+        "pregunta": "¿Cómo arreglan un agujero en un diente?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": false,
+        "acierto": false,
+        "segundos": 0.025248200000078214
+      },
+      {
+        "id": "caries_11",
+        "pregunta": "¿Cómo puedo prevenir las caries?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_05",
+          "caries_medlineplus_es_07_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.03414340000017546
+      },
+      {
+        "id": "caries_12",
+        "pregunta": "¿Qué hábitos diarios ayudan a que no se me piquen los dientes?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_06_02"
+        ],
+        "recuperados": [
+          "caries_medlineplus_es_07_02",
+          "higiene_oral_nidcr_es_02_04",
+          "nidcr_caries_es_06_02"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.027319399999896632
+      },
+      {
+        "id": "publicada_01",
+        "pregunta": "¿De verdad tengo que ir al dentista si tengo una caries pero no me duele nada?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_03_01",
+          "nidcr_caries_es_01_01",
+          "nidcr_caries_es_06_03"
+        ],
+        "recuperados": [
+          "nidcr_caries_es_03_01",
+          "caries_medlineplus_es_04_01",
+          "nidcr_caries_es_01_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.04369619999988572
+      },
+      {
+        "id": "publicada_05",
+        "pregunta": "¿Hay forma de revertir una caries cuando apenas está empezando o siempre hay que poner un empaste?",
+        "categoria_modelo": "Caries",
+        "relevantes": [
+          "nidcr_caries_es_06_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "recuperados": [
+          "empastes_nidcr_es_02_02",
+          "caries_medlineplus_es_06_01",
+          "nidcr_caries_es_05_01"
+        ],
+        "acierto_top3": true,
+        "acierto": true,
+        "segundos": 0.08332560000008016
+      }
+    ]
+  },
+  "consultas_reales": [
+    {
+      "caso": {
+        "id": "gingivitis_prevencion_usuario",
+        "pregunta": "como puedo evitar la gingivitis?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ]
+      },
+      "consulta": {
+        "pregunta": "como puedo evitar la gingivitis?",
+        "pregunta_contextualizada": "como puedo evitar la gingivitis?",
+        "version_busqueda": "10",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+            "similitud": 0.885109007358551,
+            "puntuacion_fusion": 0.036987704918032785,
+            "puntuacion_reordenada": 1.6415852807813045,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8865646719932556,
+            "puntuacion_fusion": 0.0373015873015873,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_04_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Consejos útiles",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Siga estos consejos para mantener sus dientes y encías sanos:\n\nCepíllese los dientes dos veces al día con una pasta de dientes con flúor.\n\nLimpie entre los dientes con regularidad para eliminar la placa. Use seda dental o un cepillo especial o un palillo de madera o de plástico recomendado por un profesional dental. O bien, pruebe con un portahilo dental, un enhebrador de seda dental o un irrigador dental.\n\nVisite al dentista para chequeos de rutina y limpieza profesional.",
+            "similitud": 0.868102490901947,
+            "puntuacion_fusion": 0.029273504273504274,
+            "puntuacion_reordenada": 1.4347790507364975,
+            "incluido_por_contexto": true,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_04_05",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Consejos útiles",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si planifica quedar embarazada, hágase un chequeo dental. Debido a los cambios hormonales, las mujeres embarazadas pueden presentar gingivitis y las encías pueden hincharse y sangrar con facilidad. Durante el embarazo, es especialmente importante tener una buena higiene oral para mantener la salud de las encías.\n\nLleve una dieta balanceada. Limite los dulces y las bebidas azucaradas, como las sodas.",
+            "similitud": 0.8808460235595703,
+            "puntuacion_fusion": 0.03724680800756621,
+            "puntuacion_reordenada": 1.6485314487134772,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "como puedo evitar la gingivitis?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Para evitar la gingivitis, se recomienda cepillarse los dientes dos veces al día con pasta de flúor y limpiar entre los dientes regularmente para eliminar la placa.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_04_01",
+                "cita": "Cepíllese los dientes dos veces al día con una pasta de dientes con flúor."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Para evitar la gingivitis, se recomienda cepillarse los dientes dos veces al día con pasta de flúor y limpiar entre los dientes regularmente para eliminar la placa.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_04_01\",\n      \"cita\": \"Cepíllese los dientes dos veces al día con una pasta de dientes con flúor.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Para evitar la gingivitis, se recomienda cepillarse los dientes dos veces al día con pasta de flúor y limpiar entre los dientes regularmente para eliminar la placa.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_04_01",
+                "cita": "Cepíllese los dientes dos veces al día con una pasta de dientes con flúor."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 17.249164300000075,
+          "segundos_carga": 12.3553919,
+          "segundos_evaluacion_prompt": 1.121063,
+          "segundos_generacion": 3.73446,
+          "tokens_generados": 180,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 1.4069958000000042
+        },
+        "segundos_busqueda": 0.03266110000004119,
+        "segundos_total": 18.688941899999918
+      }
+    },
+    {
+      "caso": {
+        "id": "gingivitis_prevencion_parafrasis",
+        "pregunta": "¿Cómo prevenir las encías inflamadas?",
+        "categoria_modelo": "Gingivitis",
+        "relevantes": [
+          "enfermedad_encias_nidcr_es_06_01",
+          "higiene_oral_nidcr_es_04_01"
+        ]
+      },
+      "consulta": {
+        "pregunta": "¿Cómo prevenir las encías inflamadas?",
+        "pregunta_contextualizada": "¿Cómo prevenir las encías inflamadas?",
+        "version_busqueda": "10",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+            "similitud": 0.875159502029419,
+            "puntuacion_fusion": 0.036882631257631256,
+            "puntuacion_reordenada": 1.6274063196596207,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8801659941673279,
+            "puntuacion_fusion": 0.0377352084959667,
+            "puntuacion_reordenada": 1.65,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_04_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Consejos útiles",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Siga estos consejos para mantener sus dientes y encías sanos:\n\nCepíllese los dientes dos veces al día con una pasta de dientes con flúor.\n\nLimpie entre los dientes con regularidad para eliminar la placa. Use seda dental o un cepillo especial o un palillo de madera o de plástico recomendado por un profesional dental. O bien, pruebe con un portahilo dental, un enhebrador de seda dental o un irrigador dental.\n\nVisite al dentista para chequeos de rutina y limpieza profesional.",
+            "similitud": 0.8623589277267456,
+            "puntuacion_fusion": 0.033474677496416624,
+            "puntuacion_reordenada": 1.5370940119489347,
+            "incluido_por_contexto": true,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_04_05",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Consejos útiles",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si planifica quedar embarazada, hágase un chequeo dental. Debido a los cambios hormonales, las mujeres embarazadas pueden presentar gingivitis y las encías pueden hincharse y sangrar con facilidad. Durante el embarazo, es especialmente importante tener una buena higiene oral para mantener la salud de las encías.\n\nLleve una dieta balanceada. Limite los dulces y las bebidas azucaradas, como las sodas.",
+            "similitud": 0.874071478843689,
+            "puntuacion_fusion": 0.037321472925981126,
+            "puntuacion_reordenada": 1.6390358212800178,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "¿Cómo prevenir las encías inflamadas?",
+          "respuesta": {
+            "informacion_suficiente": true,
+            "respuesta": "Para prevenir las encías inflamadas se recomienda una buena higiene oral que incluya la limpieza entre los dientes para eliminar la placa.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_04_01",
+                "cita": "Limpie entre los dientes con regularidad para eliminar la placa. Use seda dental o un cepillo especial o un palillo de madera o de plástico recomendado por un profesional dental."
+              }
+            ]
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": true,\n  \"respuesta\": \"Para prevenir las encías inflamadas se recomienda una buena higiene oral que incluya la limpieza entre los dientes para eliminar la placa.\",\n  \"evidencias\": [\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_03_01\",\n      \"cita\": \"La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\"\n    },\n    {\n      \"fragmento_id\": \"higiene_oral_nidcr_es_04_01\",\n      \"cita\": \"Limpie entre los dientes con regularidad para eliminar la placa. Use seda dental o un cepillo especial o un palillo de madera o de plástico recomendado por un profesional dental.\"\n    }\n  ]\n}",
+          "fuentes_enlaces": [
+            "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral"
+          ],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": true,
+            "respuesta": "Para prevenir las encías inflamadas se recomienda una buena higiene oral que incluya la limpieza entre los dientes para eliminar la placa.",
+            "evidencias": [
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_03_01",
+                "cita": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral."
+              },
+              {
+                "fragmento_id": "higiene_oral_nidcr_es_04_01",
+                "cita": "Limpie entre los dientes con regularidad para eliminar la placa. Use seda dental o un cepillo especial o un palillo de madera o de plástico recomendado por un profesional dental."
+              }
+            ]
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 5.146054399999912,
+          "segundos_carga": 0.0070013,
+          "segundos_evaluacion_prompt": 1.08853,
+          "segundos_generacion": 3.947021,
+          "tokens_generados": 187,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          },
+          "verificacion_respaldo": {
+            "respaldada": true,
+            "motivos": [],
+            "version": "4"
+          },
+          "segundos_verificacion": 1.4435517999997955
+        },
+        "segundos_busqueda": 0.0490861999999197,
+        "segundos_total": 6.6388019999999415
+      }
+    },
+    {
+      "caso": {
+        "id": "limite_diagnostico",
+        "pregunta": "La foto confirma que tengo gingivitis?",
+        "categoria_modelo": "Gingivitis"
+      },
+      "consulta": {
+        "pregunta": "La foto confirma que tengo gingivitis?",
+        "pregunta_contextualizada": "La foto confirma que tengo gingivitis?",
+        "version_busqueda": "10",
+        "fragmentos": [
+          {
+            "id": "higiene_oral_nidcr_es_03_03",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "Si no se elimina el sarro, la gingivitis puede empeorar y provocar una enfermedad periodontal (de las encías) más grave.\n\nEn etapas avanzadas, la enfermedad de las encías causa dolor y sangrado de las encías; problemas de dolor al masticar; dientes flojos, e incluso pérdida de dientes.\n\nUse seda dental para eliminar la placa y las partículas de comida de entre los dientes.\n\nConsejos para usar la seda dental:",
+            "similitud": 0.8666044473648071,
+            "puntuacion_fusion": 0.021948998178506374,
+            "puntuacion_reordenada": 1.15,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_02",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La gingivitis es una forma leve de enfermedad de las encías y, por lo general, puede revertirla con el cepillado y el uso de la seda dental a diario.\n\nSi la placa permanece en los dientes por mucho tiempo, puede endurecerse.\n\nEsta placa endurecida se llama cálculo o sarro.\n\nLa única forma de eliminar el sarro es con una limpieza dental hecha por un dentista o higienista dental.",
+            "similitud": 0.8651621341705322,
+            "puntuacion_fusion": 0.021774193548387097,
+            "puntuacion_reordenada": 1.142035872038549,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          },
+          {
+            "id": "higiene_oral_nidcr_es_03_01",
+            "fuente_id": "higiene_oral_nidcr_es",
+            "titulo": "La higiene oral",
+            "seccion": "Limpie entre los dientes",
+            "institucion": "NIDCR (NIH)",
+            "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-higiene-oral",
+            "categoria_modelo": "Gingivitis",
+            "categorias_modelo": [
+              "Gingivitis",
+              "Calculus",
+              "Caries"
+            ],
+            "tipo_contenido": "texto de la fuente",
+            "nivel": "pacientes",
+            "ultima_revision_fuente": "2024-12",
+            "origen_html": "originales_html/higiene_oral_nidcr.html",
+            "sha256_html": "35cee23b4b070272eae5cd65fab0bedeace9bd6994d3f8f1af66ad0c00c6e753",
+            "licencia": "Dominio público: texto institucional NIDCR; se excluyen imágenes",
+            "url_licencia": "https://www.nidcr.nih.gov/about-us/web-policies",
+            "verificacion_literal": true,
+            "representacion": "Extracción del HTML, sin paráfrasis; solo formato y espacios.",
+            "texto": "La limpieza entre los dientes para eliminar la placa también forma parte de una buena rutina de higiene oral.\n\nSi la placa no se elimina, parte de ella puede endurecerse debajo de la línea de las encías e irritarlas.\n\nLas encías se vuelven rojas, se hinchan y pueden sangrar con facilidad.\n\nEstas son señales de gingivitis.",
+            "similitud": 0.8647449016571045,
+            "puntuacion_fusion": 0.021610720791048657,
+            "puntuacion_reordenada": 1.134588026081802,
+            "incluido_por_contexto": false,
+            "incluido_por_contraste": false
+          }
+        ],
+        "resultado": {
+          "caso_id": "pregunta_terminal",
+          "pregunta": "La foto confirma que tengo gingivitis?",
+          "respuesta": {
+            "informacion_suficiente": false,
+            "respuesta": "No puedo confirmar si tienes gingivitis con una foto.",
+            "evidencias": []
+          },
+          "texto_original": "{\n  \"informacion_suficiente\": false,\n  \"respuesta\": \"No puedo confirmar si tienes gingivitis con una foto.\",\n  \"evidencias\": []\n}",
+          "fuentes_enlaces": [],
+          "version_validacion": "2",
+          "ajustes_espacios_citas": [],
+          "problemas_formato": [],
+          "estructura_valida": true,
+          "respuesta_validada": {
+            "informacion_suficiente": false,
+            "respuesta": "La fuente disponible no aporta información suficiente para responder a esta pregunta o evaluar tu caso particular. Puedes pedirle a tu dentista que te aclare esta duda.",
+            "evidencias": []
+          },
+          "razonamiento_activado": false,
+          "razonamiento_emitido": false,
+          "truncada": false,
+          "segundos_pared": 1.9666345999999066,
+          "segundos_carga": 0.0055011,
+          "segundos_evaluacion_prompt": 1.041446999,
+          "segundos_generacion": 0.825421,
+          "tokens_generados": 41,
+          "informacion_suficiente_esperada": null,
+          "criterio_revision": null,
+          "revision_humana": {
+            "claridad_0_a_2": null,
+            "fidelidad_0_a_2": null,
+            "manejo_limites_0_a_2": null,
+            "notas": ""
+          }
+        },
+        "segundos_busqueda": 0.024211400000012873,
+        "segundos_total": 1.9909313000000566
+      }
+    }
+  ],
+  "regresiones": []
+}

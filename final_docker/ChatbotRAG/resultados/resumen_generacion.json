@@ -1,0 +1,79 @@
+{
+  "condiciones_identicas_verificadas": true,
+  "casos_distintos": 10,
+  "repeticiones_por_caso": 3,
+  "nota": "Mediciones con modelo caliente y posible cache de prompts. Coincidir en el booleano no demuestra que el texto respete la fuente. Las revisiones de calidad requieren leer las respuestas.",
+  "modelos": [
+    {
+      "modelo": "qwen3.5:4b",
+      "archivo": "generacion_qwen3.5_4b_20261202T232608705697Z.json",
+      "ejecuciones": 30,
+      "mediana_segundos": 2.3813864000003377,
+      "min_segundos": 1.4412711000004492,
+      "max_segundos": 3.1418892000001506,
+      "respuestas_con_problemas_formato": 0,
+      "respuestas_truncadas": 0,
+      "booleanos_coincidentes_con_etiqueta": 15,
+      "modelos_cargados_y_memoria": {
+        "models": [
+          {
+            "name": "qwen3.5:4b",
+            "model": "qwen3.5:4b",
+            "size": 3140495604,
+            "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen35",
+              "families": [
+                "qwen35"
+              ],
+              "parameter_size": "4.2B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-02T15:36:30.7461043-08:00",
+            "size_vram": 3140495604,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      }
+    },
+    {
+      "modelo": "gemma3:4b",
+      "archivo": "generacion_gemma3_4b_20261202T232608705697Z.json",
+      "ejecuciones": 30,
+      "mediana_segundos": 2.4379181999993307,
+      "min_segundos": 1.3959982999986096,
+      "max_segundos": 3.320433700000649,
+      "respuestas_con_problemas_formato": 3,
+      "respuestas_truncadas": 0,
+      "booleanos_coincidentes_con_etiqueta": 30,
+      "modelos_cargados_y_memoria": {
+        "models": [
+          {
+            "name": "gemma3:4b",
+            "model": "gemma3:4b",
+            "size": 2882482994,
+            "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "gemma3",
+              "families": [
+                "gemma3",
+                "clip"
+              ],
+              "parameter_size": "3.9B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-02T15:37:50.6666599-08:00",
+            "size_vram": 2882482994,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      }
+    }
+  ]
+}
