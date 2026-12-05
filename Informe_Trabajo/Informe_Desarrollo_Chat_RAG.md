@@ -5,6 +5,8 @@
 **Finalidad:** conservar una memoria técnica y experimental que pueda utilizarse como insumo para un artículo científico.  
 **Naturaleza del documento:** informe de desarrollo y pruebas exploratorias; no es un estudio de validación clínica.
 
+**Antecedente de esta revisión:** la preparación de la primera fuente, la comparación de E5/MiniLM y Qwen/Gemma y la construcción del prototipo inicial se documentan en [Informe_Inicial_RAG.md](Informe_Inicial_RAG.md). Esa etapa precede al sistema descrito aquí como existente al comenzar la revisión.
+
 ## 1. Resumen ejecutivo
 
 Se revisó una aplicación web que combina un clasificador de imágenes dentales previamente entrenado y un chat educativo con generación aumentada por recuperación, o RAG. El alcance acordado quedó limitado al chat: explicar conceptos relacionados con la categoría predicha, utilizar los documentos disponibles y mostrar respuestas con citas verificables. El clasificador, sus pesos y su entrenamiento quedaron expresamente fuera del trabajo.
