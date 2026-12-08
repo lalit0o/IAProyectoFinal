@@ -18,11 +18,11 @@ from time import perf_counter
 import numpy as np
 
 if __package__:
-    from .comparar_generacion import OPCIONES, RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, api, generar, leer, limite_consulta
+    from .comparar_generacion import OPCIONES, RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, RESPUESTA_DECISION_INDIVIDUAL, api, generar, leer, limite_consulta
     from .verificar_respaldo import revisar_respaldo
     from .revisar_abstencion import revisar_abstencion
 else:
-    from comparar_generacion import OPCIONES, RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, api, generar, leer, limite_consulta
+    from comparar_generacion import OPCIONES, RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, RESPUESTA_DECISION_INDIVIDUAL, api, generar, leer, limite_consulta
     from verificar_respaldo import revisar_respaldo
     from revisar_abstencion import revisar_abstencion
 
@@ -30,7 +30,7 @@ else:
 CARPETA = Path(__file__).resolve().parent
 MODELO_BUSQUEDA = "intfloat/multilingual-e5-small"
 MODELO_RESPUESTA = "qwen3.5:4b"
-VERSION_BUSQUEDA = "16"
+VERSION_BUSQUEDA = "17"
 VERSION_GUARDIA_DIAGNOSTICO = "2"
 VOCABULARIO = leer(CARPETA / "vocabulario_dental.json")
 CONSULTAS_BASE = {
@@ -55,6 +55,10 @@ def contextualizar_pregunta(pregunta, categoria):
               r"(?:este|el|mi) resultado(?: del (?:modelo|analisis))?")
     if re.fullmatch(patron, texto):
         return f"¿Qué es {VOCABULARIO[categoria]['nombre']}?"
+    causas = (r"(?:que puede causar|que causa|cuales son las causas de) "
+              r"(?:este|el) (?:problema|resultado)")
+    if re.fullmatch(causas, texto):
+        return f"¿Cuáles son las causas o factores que contribuyen a {VOCABULARIO[categoria]['nombre']}?"
     return pregunta
 
 
@@ -326,20 +330,21 @@ class BuscadorDental:
         contexto = set()
         if indices:
             # Reservar primero la evidencia principal. Después completar una
-            # oración cortada o el inicio de una sección de cuidados, sin unir
+            # oración cortada o el inicio de una sección de causas/cuidados, sin unir
             # ni reescribir citas: máximo seis fragmentos/1800 tokens E5.
             ampliados_indices = []
             seleccionados = set(indices)
             tokens = sum(len(self.modelo.tokenizer.encode(self.fragmentos[i]["texto"], truncation=False))
                          for i in indices)
             prevencion = "prevención" in intenciones_busqueda(consulta)
+            causas = "causas" in intenciones_busqueda(consulta)
             for i in indices:
                 f = self.fragmentos[i]
                 inicio_seccion = next((j for j, otro in enumerate(self.fragmentos)
                                        if f.get("fuente_id")
                                        and otro.get("fuente_id") == f["fuente_id"]
                                        and otro["seccion"] == f["seccion"]), i)
-                apertura = inicio_seccion if prevencion and afinidad_intencion(consulta, f["seccion"]) else i
+                apertura = inicio_seccion if causas or (prevencion and afinidad_intencion(consulta, f["seccion"])) else i
                 siguiente = i
                 if (f.get("fuente_id") and i + 1 < len(self.fragmentos)
                         and not re.search(r"[.!?;:»”\)\]]$", f["texto"].rstrip())):
@@ -403,7 +408,7 @@ def responder(pregunta, buscador, *, revisar_abstenciones=False):
     diagnostico_personal = pide_diagnostico_personal(pregunta)
     if diagnostico_personal or pide_decision_individual(pregunta):
         validada = {"informacion_suficiente": False,
-                    "respuesta": RESPUESTA_DIAGNOSTICO_PERSONAL if diagnostico_personal else RESPUESTA_INSUFICIENTE,
+                    "respuesta": RESPUESTA_DIAGNOSTICO_PERSONAL if diagnostico_personal else RESPUESTA_DECISION_INDIVIDUAL,
                     "evidencias": []}
         return {"pregunta": pregunta, "pregunta_contextualizada": pregunta,
                 "version_busqueda": VERSION_BUSQUEDA, "version_guardia_diagnostico": VERSION_GUARDIA_DIAGNOSTICO, "fragmentos": [],
@@ -420,7 +425,7 @@ def responder(pregunta, buscador, *, revisar_abstenciones=False):
         "id": "pregunta_terminal",
         "pregunta": pregunta_contextualizada,
         "pregunta_original": pregunta,
-        "explicacion_general_resultado": contextualizar_pregunta(pregunta, buscador.categoria) != pregunta,
+        "explicacion_general_resultado": reformulada and pregunta_contextualizada.startswith("¿Qué es "),
         "definicion_general": not reformulada and es_definicion_general(pregunta),
         "preservar_etapa": requiere_preservar_etapa(pregunta, buscador.categoria),
         # Una intención de búsqueda no prueba que la consulta sea educativa:
@@ -428,6 +433,7 @@ def responder(pregunta, buscador, *, revisar_abstenciones=False):
         "comparacion_conceptual": reformulada and comparacion_conceptual(pregunta),
         "consulta_etapa_temprana": reformulada and consulta_etapa_temprana(pregunta, buscador.categoria) is not None,
         "categoria_modelo": buscador.categoria,
+        "temas_dentales_explicitos": temas_explicitos(pregunta),
         "fragmentos": fragmentos,
     }
     resultado = generar(
@@ -446,7 +452,8 @@ def responder(pregunta, buscador, *, revisar_abstenciones=False):
         resultado["primer_intento_formato"] = primer_intento
     validada = resultado.get("respuesta_validada")
     abstencion_original = None
-    if revisar_abstenciones and fragmentos and validada is not None and not validada["informacion_suficiente"]:
+    if (revisar_abstenciones and fragmentos and validada is not None
+            and not validada["informacion_suficiente"] and resultado.get("motivo_abstencion") != "fuera_de_tema"):
         try:
             revision = revisar_abstencion(MODELO_RESPUESTA, caso["pregunta"], fragmentos,
                                           categoria_modelo=buscador.categoria)

@@ -32,6 +32,42 @@ El backend lee `input_size`, `normalize_mean` y `normalize_std` del checkpoint y
 
 ## Chat educativo desde los resultados
 
+Las preguntas genéricas de causas, como «¿Qué puede causar este problema?»,
+se contextualizan con la categoría predicha y conservan su intención causal.
+El recuperador v17 incluye el inicio de las secciones recuperadas para no
+presentar solo consecuencias o factores secundarios sin su explicación de origen.
+Las instrucciones v25 y el revisor v6 distinguen causas de progresión y rechazan
+salvedades de causalidad única no solicitadas. Esta revisión con el mismo LLM
+no garantiza que todas las respuestas sean pertinentes o correctas.
+
+Las solicitudes explícitas de tratamiento personal detectadas por la guardia
+reciben un mensaje específico: el asistente no puede elegir medicamentos ni
+tratamientos y la predicción no confirma un diagnóstico. La falta de fuentes
+conserva su mensaje separado. Reiniciar Uvicorn para aplicar cambios al RAG.
+
+Validación focalizada: 148 pruebas automáticas satisfactorias; prueba real con
+Qwen de ambas preguntas y rechazo de la respuesta anterior. La recuperación
+en 25 casos de desarrollo pasó de 22 a 23 aciertos, sin regresiones observadas
+en el contexto completo ni en los tres primeros resultados. No equivale a una
+validación clínica ni a una evaluación exhaustiva del modelo.
+
+Las instrucciones v26 y el esquema interno v5 distinguen `fuera_de_tema` de
+falta de información dental. Una petición ajena al ámbito, como una receta sin
+relación dental, recibe el aviso de alcance del chat, sin fuentes ni remisión
+al dentista. Las consultas dentales sin evidencia conservan su abstención por
+falta de datos. Las preguntas mixtas con temas dentales explícitos no se marcan
+como completamente ajenas y conservan la solicitud completa. El indicador es
+interno: el contrato HTTP del frontend no cambia. La clasificación depende del
+modelo y no es exhaustiva. El revisor v7 aclara que un tema explícito en la
+pregunta prevalece sobre la categoría inicial del clasificador.
+
+Validación del ámbito: 154 pruebas automáticas satisfactorias y ocho consultas
+reales con clasificación de ámbito esperada, incluida la receta de huevo con
+jamón, programación, alimentación dental, falta de precios locales y una
+pregunta mixta. Es una muestra focalizada de clasificación, no una evaluación
+clínica de las explicaciones generadas. Informe local:
+`final_docker/ChatbotRAG/resultados/validacion_ambito_v26_revisada.json`.
+
 `POST /chat/` recibe `pregunta` y `categoria_modelo` (una de las seis etiquetas).
 Usa el mismo RAG que la terminal: E5, Qwen y una segunda revisión de respaldo.
 Solo devuelve `respuesta_validada`, citas y enlaces del corpus. No publica la
@@ -253,10 +289,13 @@ En esa etapa se conservó v13/instrucciones v22/esquema v4. Resultados,
 comandos, evidencias y pendientes:
 [Seguimiento de integración y contenido](../Informe_Trabajo/Seguimiento_Integracion_y_Contenido_RAG.md).
 
-### Configuración vigente: coherencia del contexto y diagnóstico personal
+### Antecedente v16/v24: coherencia del contexto y diagnóstico personal
 
-La búsqueda vigente es **v16**, con guardia diagnóstica **v2**, instrucciones
-v24, esquema v4, validación literal v2 y revisor v5. Al recuperar un contraste
+Esta etapa utilizó búsqueda **v16**, guardia diagnóstica **v2**, instrucciones
+v24, esquema v4, validación literal v2 y revisor v5. La configuración actual es
+búsqueda v17, guardia v2, instrucciones v26, esquema v5, validación literal v2
+y revisor v7, descrita al inicio de «Chat educativo desde los resultados».
+Al recuperar un contraste
 como «el otro grupo», se añaden hasta dos pasajes anteriores de la misma sección
 sin desplazar la evidencia principal ni superar seis fragmentos/1800 tokens E5.
 Solo cuando se añaden esos antecedentes se ordena el contexto por documento;

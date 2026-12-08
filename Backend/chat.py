@@ -79,7 +79,7 @@ def respuesta_publica(informe, categoria):
         else:
             detalle = "No se pudo comprobar el formato o las citas de la explicación. Inténtalo de nuevo."
         raise HTTPException(502, detalle)
-    from final_docker.ChatbotRAG.comparar_generacion import RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, validar_respuesta
+    from final_docker.ChatbotRAG.comparar_generacion import RESPUESTA_INSUFICIENTE, RESPUESTA_DIAGNOSTICO_PERSONAL, RESPUESTA_DECISION_INDIVIDUAL, RESPUESTA_FUERA_DE_TEMA, validar_respuesta
     fragmentos = informe["fragmentos"]
     if validar_respuesta(validada, fragmentos):
         raise HTTPException(502, "No se pudo verificar la explicación. Intenta con otra pregunta.")
@@ -99,6 +99,8 @@ def respuesta_publica(informe, categoria):
                 fuentes.append(Fuente(fuente_id=f["fuente_id"], titulo=f["titulo"],
                                       institucion=f["institucion"], url=f["url"]))
     abstencion = (RESPUESTA_DIAGNOSTICO_PERSONAL if resultado.get("motivo_abstencion") == "diagnostico_personal"
+                  else RESPUESTA_DECISION_INDIVIDUAL if resultado.get("motivo_abstencion") == "solicitud_explicita_de_decision_individual"
+                  else RESPUESTA_FUERA_DE_TEMA if resultado.get("motivo_abstencion") == "fuera_de_tema"
                   else RESPUESTA_INSUFICIENTE)
     return RespuestaChat(
         respuesta=validada["respuesta"] if validada["informacion_suficiente"] else abstencion,
