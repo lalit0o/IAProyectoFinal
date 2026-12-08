@@ -8,7 +8,7 @@ async function pedir(ruta: string, opciones: RequestInit): Promise<unknown> {
   try {
     res = await fetch(API_URL + ruta, opciones);
   } catch (error) {
-    if (error instanceof TypeError) throw new Error('No se pudo conectar con el servidor. Comprueba que esté disponible.');
+    if (error instanceof TypeError) throw new Error('No se pudo conectar con el servidor. Comprueba que esté disponible.', { cause: error });
     throw error;
   }
   const json = await res.json().catch(() => null);

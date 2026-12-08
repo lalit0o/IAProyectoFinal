@@ -22,6 +22,12 @@ Backend/.venv/Scripts/python.exe -m Backend.reconstruir_modelo
 
 Este comando conserva los originales y rechaza sobrescribir un destino existente. El entrenamiento de `final_docker/` utiliza otra arquitectura y sus pesos no son un reemplazo directo.
 
+La carpeta versionada `Modelo/oral_disease_model/` incluye los tensores y su
+archivo de metadatos `data.pkl`, necesario para reconstruir el checkpoint desde
+una copia nueva del repositorio. Solo ese `.pkl` tiene una excepción en
+`.gitignore`; el `.pth` reconstruido continúa siendo local. Su procedencia y
+los hashes originales se conservan en `oral_disease_model.procedencia.json`.
+
 Guardar el checkpoint en `Backend/oral_disease_model.pth` o indicar otra ruta antes de arrancar:
 
 ```powershell
@@ -31,6 +37,18 @@ $env:DENTAL_MODEL_PATH = 'D:\ruta\oral_disease_model.pth'
 El backend lee `input_size`, `normalize_mean` y `normalize_std` del checkpoint y comprueba su arquitectura. Lee el orden de `class_names` o `class_to_idx`; si aparecen ambas, deben coincidir. El checkpoint recuperado incluye `class_names`: Calculus, Caries, Gingivitis, Hypodontia, Tooth Discoloration y Ulcers. Solo se cambia el nombre de salida `Ulcers` a `Mouth Ulcer`, compatible con el RAG; no se cambia su posición. Para checkpoints antiguos sin metadatos se mantienen los valores anteriores del backend, cuyo orden debe confirmarse con quien los entrenó.
 
 ## Chat educativo desde los resultados
+
+El revisor vigente es **v8**. Cuando la pregunta nombra un tema dental, recibe
+esos temas y la pregunta completa; la categoría de la fotografía se conserva
+en el informe, pero se omite del contexto del revisor para no exigir una relación
+con un tema que el usuario no preguntó. Si no hay tema explícito, se conserva
+la categoría como contexto. Las citas, restricciones y revisión siguen siendo
+obligatorias; un rechazo válido no se convierte automáticamente en aceptación.
+
+La regresión v8 pasó 167 pruebas de componentes, 19 controles de transporte,
+seis revisiones focalizadas con Qwen y 26/26 controles del recorrido real con
+fotografía. El incidente anterior de flúor/caries y sus límites se conservan en
+[Corrección de entrega](../Informe_Trabajo/Correccion_Entrega_Revisor_v8.md).
 
 Las preguntas genéricas de causas, como «¿Qué puede causar este problema?»,
 se contextualizan con la categoría predicha y conservan su intención causal.
@@ -294,7 +312,7 @@ comandos, evidencias y pendientes:
 Esta etapa utilizó búsqueda **v16**, guardia diagnóstica **v2**, instrucciones
 v24, esquema v4, validación literal v2 y revisor v5. La configuración actual es
 búsqueda v17, guardia v2, instrucciones v26, esquema v5, validación literal v2
-y revisor v7, descrita al inicio de «Chat educativo desde los resultados».
+y revisor v8, descrita al inicio de «Chat educativo desde los resultados».
 Al recuperar un contraste
 como «el otro grupo», se añaden hasta dos pasajes anteriores de la misma sección
 sin desplazar la evidencia principal ni superar seis fragmentos/1800 tokens E5.

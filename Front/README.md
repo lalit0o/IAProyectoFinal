@@ -34,8 +34,23 @@ Si la API no está disponible, devuelve una respuesta incompleta o no tiene los
 pesos del modelo, se muestra el error y se permite reintentar. El chat necesita
 las dependencias de RAG, E5 y Ollama descritas en `Backend/README.md`.
 
-Para verificar TypeScript y generar la versión de producción:
+Para revisar lint, verificar TypeScript y generar la versión de producción:
 
 ```powershell
+npm run lint
 npm run build
 ```
+
+El ejecutor local `Pruebas/probar_interfaz_rag.cjs` comprueba el panel actual,
+sus fuentes, errores, reintentos, historial, cancelación y pantalla estrecha.
+Con Vite iniciado en `127.0.0.1:5173`, ejecutar desde la raíz:
+
+```powershell
+node Pruebas/probar_interfaz_rag.cjs
+```
+
+Por defecto simula clasificación y chat, sin necesitar API ni Ollama. La revisión
+del 8 de diciembre de 2026 pasó 19/19 comprobaciones en Edge headless.
+`--chat-real` conserva la clasificación simulada y consulta el chat real; ese modo
+no se repitió en esta revisión. El ejecutor y sus resultados siguen siendo
+material local ignorado por Git, según la política de entrega del repositorio.

@@ -479,7 +479,8 @@ def responder(pregunta, buscador, *, revisar_abstenciones=False):
         inicio_revision = perf_counter()
         try:
             revision = revisar_respaldo(MODELO_RESPUESTA, caso["pregunta"], validada, fragmentos,
-                                       categoria_modelo=buscador.categoria)
+                                       categoria_modelo=buscador.categoria,
+                                       temas_consulta=temas_explicitos(caso["pregunta"]))
             resultado["verificacion_respaldo"] = revision
             if not revision["respaldada"]:
                 resultado["respuesta_validada"] = None

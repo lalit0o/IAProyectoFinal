@@ -29,6 +29,8 @@ dataset/
 *.hdf5
 *.pkl
 *.pickle
+# Metadatos necesarios para reconstruir el checkpoint cuyos tensores se versionan.
+!/Modelo/oral_disease_model/data.pkl
 *.csv
 *.parquet
 # Backups de base de datos
