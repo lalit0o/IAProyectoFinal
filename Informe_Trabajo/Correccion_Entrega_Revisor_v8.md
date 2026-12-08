@@ -53,6 +53,13 @@ Los hashes de los 350 archivos coinciden con la procedencia original. No se
 entrenó el clasificador ni se alteraron pesos. El `.pth` reconstruido sigue
 excluido de Git; el comando está en `Backend/README.md`.
 
+La comprobación desde `git archive` reconstruyó el checkpoint y cargó el
+clasificador real. Detectó además que la conversión automática de fin de línea
+cambiaba el hash del archivo `version` al exportarlo. Se añadió una regla
+`-text` para preservar literalmente todos los archivos del checkpoint extraído.
+La comprobación reutiliza el entorno Python instalado: no representa una
+instalación completa de dependencias en otro equipo.
+
 Las pruebas, capturas y JSON permanecen como material local según la política
 de entrega. Evidencias de esta corrección:
 

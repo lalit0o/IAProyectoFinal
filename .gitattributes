@@ -2,5 +2,7 @@
 Informe_Trabajo/** -text -whitespace
 final_docker/ChatbotRAG/** -text whitespace=cr-at-eol
 Backend/chat.py -text whitespace=cr-at-eol
+# El checkpoint extraído debe conservar todos sus bytes, incluidos sus metadatos.
+Modelo/oral_disease_model/** -text -whitespace
 # Conservar literalmente los fragmentos utilizados por la aplicación.
 final_docker/ChatbotRAG/fragmentos/** -text -whitespace
